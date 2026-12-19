@@ -11,5 +11,12 @@
   "story": "Charles Ponzi's 1920 Boston postal-reply-coupon scheme (50% in 45 days) undone by Clarence Barron's coupon count: 160 million needed, ~27,000 existed",
   "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2026-12-19T17:44:00+02:00",
+  "slug": "2026-12-19-1744",
+  "story": "Charles Ponzi's 1920 Boston postal-reply-coupon scheme (50% in 45 days): the Boston Post's math, ~160 million coupons needed vs ~27,000 in circulation; new money paid the old",
+  "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud)",
+  "theme_kind": "market"
  }
 ]
