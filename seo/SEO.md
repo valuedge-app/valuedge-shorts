@@ -199,3 +199,11 @@ choosing the next topic, and note the lesson in the entry.
 Short Hebrew summary + push notification: title, primary keyword and the demand evidence, the slot and Buffer status
 (never say "live" unless Buffer says sent), raw video URL, destination + UTM, QA result, what was verified and from
 where, any performance checkpoint recorded, and anything skipped or failed with the exact reason.
+
+## Weekly learnings (auto-updated)
+Window: posts sent 2026-12-12 to 2026-12-19 18:00 (Asia/Jerusalem) vs 2026-12-05 to 2026-12-12; Buffer metrics read 2026-12-19. These steer topic choice inside the rules above and never override them.
+- Previous changes and result: first learnings section in this file; the daily ledger-design videos (since 2026-12-15/16) got 2 views (Congress trades), 2 (Claude as a stock screener) and 0 (ETF overlap, published 2026-12-19).
+- Buffer returns only views, likes and comments for YouTube, so the GA4/GSC feed and the UTM checks in section 9 are the only way to measure qualified users.
+- Do not change clusters because of views yet: the whole YouTube channel got 6 views from 6 posts in the window (49 the week before).
+- Before repeating the Congress-trades cluster or VOO vs QQQ, read their 7-day checkpoint.
+- Baseline for next week: 2, 2 and 0 views.

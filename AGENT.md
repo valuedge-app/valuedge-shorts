@@ -297,3 +297,16 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
 3. Append the story to `posted.json` (date, slug, title, sources, Buffer post ids, `sets` = the set ideas you built (short
    descriptions such as "nursery playroom", "pink candy stage", "mind control room"), `shots` and `avg_shot_s` from
    out/<slug>.json, narrator, `cta` = the follow line) and commit the script, `web/films/<slug>.js`, its timing JSON and posted.json to `main`.
+
+## Weekly learnings (auto-updated)
+Window: posts sent 2026-12-12 to 2026-12-19 18:00 (Asia/Jerusalem) vs 2026-12-05 to 2026-12-12; Buffer metrics read 2026-12-19. These steer story choice and wording inside the rules above and never override them.
+- Previous changes and result: the 2026-12-16 reach rules are 3 days old. Hooks without a date: Instagram median 293 views vs 194 with a date; TikTok 132 vs 130. Too early to judge, re-check next week. End questions: 0 comments on all 50 posts across the three channels (0 the week before too).
+- Prefer market myths with a twist and famous frauds: they were the top 4 Instagram reels (1958 stock vs bond yield flip 1,457 views; Bachelier and the random walk, Paris 1900, 1,222; Poyais bonds 1822, 1,140; the "25 years to recover from 1929" myth 1,127).
+- Avoid trivia about the exchange itself: the weakest Instagram reels were the 1968 Wednesday closures 153, the 1929 seat price 140, the 1907 split 131 and the 1774 fund 131.
+- A famous (deceased) investor hurt by leverage or a bias works on TikTok: Graham and 1929 leverage 367 views vs the TikTok median of 132.
+- End question (Reach rule 3): ask what the viewer would do with their own money ("Would you have sold? Yes or no."), not a quiz on the story's facts.
+- TikTok viewers stay 8.7 s on average on cartoon videos, so the hook title and first beat must carry the story. The same video can split by platform: 1929, the Dow at 381, got 1,127 views on Instagram and 14 on TikTok.
+- Totals: Instagram 8,379 views vs 11,395 (-26%), TikTok 3,964 vs 4,515 (-12%); average watch Instagram 16.8 s vs 25.6 s, TikTok 7.2 s vs 9.6 s. Older posts had more days to collect views.
+- Instagram saves rose 13 vs 11 and shares 9 vs 1 despite fewer views; 0 new Instagram followers in both weeks.
+- YouTube Shorts: 3 posted in the window, 0-1 views each.
+- Baseline for next week: cartoon reels median 195 views on Instagram (17 reels, 16.7 s average watch), 132 on TikTok (16 videos).

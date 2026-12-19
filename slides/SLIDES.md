@@ -84,3 +84,13 @@ Each run first reads the Buffer metrics of the slideshows 2–14 days old (`list
 `includeMetrics: true`), writes `stats` {views, reactions, comments, shares, updated} into their `slides/posted.json`
 entries, and lets the top three vs. bottom three steer today's format and hook. Report numbers with their date; a
 missing number is "not reported", not zero.
+
+## Weekly learnings (auto-updated)
+Window: posts sent 2026-12-12 to 2026-12-19 18:00 (Asia/Jerusalem) vs 2026-12-05 to 2026-12-12; Buffer metrics read 2026-12-19. These steer format and wording inside the rules above and never override them.
+- Previous changes and result: the 2026-12-16 reach rules (slide 1 at most 8 words with no date; Instagram carousel). TikTok slideshows median 148 views and 4.2 s average watch (5 posts), close to the ~140 views the rules were written against. Too early to judge, re-check next week.
+- Prefer a ranked list of drops or prices of a famous name: Berkshire drawdowns 312 views, Dow 1,000 234.
+- Avoid opening on an academic study: study-led slideshows got 96-138 views (disposition effect 96 views and 2.3 s watch on 2026-12-18; SPIVA 115 views and 3.9 s on 2026-12-13).
+- Put the famous name on slide 1 (within the 8-word rule) and give the first number on slide 2: average watch was 2.3-5.8 s, so slides 1-2 carry the story.
+- Last slide: ask what the viewer would do with their own money, not a quiz on the facts. 0 comments on all 50 ValuEdge posts this week.
+- Instagram carousels: 2 and 9 views (2 posts; the Dow 1,000 carousel on 2026-12-16 got 2). Keep publishing them under Reach rule 2 and re-check next week.
+- Baseline for next week: TikTok slideshow median 148 views, 4.2 s average watch.
