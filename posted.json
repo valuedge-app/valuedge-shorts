@@ -5519,5 +5519,46 @@
   "avg_shot_s": 2.01,
   "duration_s": 54.366667,
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-19/2026-12-19-0944.mp4"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-1744",
+  "title": "The Next Investor",
+  "yt_title": "The Original Ponzi Scheme: 160 Million Coupons Needed, Only 27,000 Existed",
+  "story": "Charles Ponzi, Boston 1920: promised 50% profit in 45 days from international postal reply coupons bought cheaply abroad and swapped for pricier US stamps; long lines on School Street stopped traffic, clerks stuffed cash into (waste)baskets and closets; a newspaper analysis (Boston Post / Clarence Barron): ~160 million coupons needed vs ~27,000 in circulation; new investors' money paid the old; questions began 26 July 1920 and new money stopped; arrested August 1920. Lucky Lou (neighbour), 'you', the clerks, reporter, policeman, bathtub and tank are illustrations.",
+  "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud: new money pays the old)",
+  "theme_kind": "market",
+  "hook": "Everyone got rich fast, until somebody counted the coupons.",
+  "sources": [
+   "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+   "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file",
+   "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme",
+   "https://en.wikipedia.org/wiki/Ponzi",
+   "https://www.americanheritage.com/bubble-bubble-no-toil-no-trouble?issue=52960",
+   "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme",
+   "https://www.mentalfloss.com/crime/charles-ponzi-scheme-facts",
+   "https://newenglandhistoricalsociety.com/charles-ponzi-the-financial-idiot-who-drove-boston-money-mad-in-1920/",
+   "https://time.com/5877434/first-ponzi-scheme/"
+  ],
+  "buffer": {
+   "instagram": "6b26b1a07e60991f2d61a203",
+   "tiktok": "6b26b1a0c7a6e541bdd51e2f (30 s cut, 28.0 s)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-20T16:30:00+02:00",
+  "voice": "eleven:jackson-v4 (eleven_v4, tempo 1.08, transcript matched 137/137)",
+  "cta": "Would you have joined that line? Yes or no.",
+  "sets": [
+   "Boston School Street at noon: victorian/shop/brick facades, SECURITIES EXCHANGE CO. sign, a long queue on the sidewalk; frame 0 an INTERNATIONAL REPLY COUPON flutters down the street toward camera under a 50% IN 45 DAYS? title, bills flying; a black car brakes (HONK!); sunset version with a policeman leading Ponzi past a PONZI ARRESTED paper; calm noon question shot",
+   "Ponzi's office: brown wallpaper, long counter, three wastebaskets filling with cash, a closet door bursting with bills (STUFFED!), a DAY 1-45 wall calendar",
+   "marble U.S. post office: brass-grille counter, spinning globe (ABROAD), a giant reply coupon that flips into a sheet of U.S. stamps (PROFIT?)",
+   "night newsroom (CITY DESK): typewriter desk, green lamp, reporter Mac ('Let's count.'), a tally board racing to 160,000,000 NEEDED vs a 27,000 EXISTED sliver",
+   "Lou's tiled bathroom (analogy): claw-foot tub, open drain swirling (GLUG), Lou and family pouring buckets",
+   "indigo stage (mechanism, push-through): PONZI'S TANK, a glass money tank fed by a funnel where YOU deposit and drained by a tap where Lou collects (LOU'S PROFIT / YOUR DEPOSIT / COUPONS: NONE); level sinks when the pouring stops; Ponzi with a coupon (COUPON TRADING) flicks it away; payoff: NEXT INVESTOR tag and a giant SOLD stamp slams down (THUD!)"
+  ],
+  "shots": 28,
+  "avg_shot_s": 2.07,
+  "duration": 58.033333,
+  "tt_seconds": 28.0
  }
 ]

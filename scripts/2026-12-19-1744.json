@@ -1,0 +1,167 @@
+{
+ "slug": "2026-12-19-1744",
+ "title": "The Next Investor",
+ "film": true,
+ "seed": 1744,
+ "tempo": 1.08,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Lucky Lou (the neighbour), the clerks, the reporter and all sets, signs, the bathtub and props are invented illustrations; Charles Ponzi is shown as a generic cartoon man in 1920 dress (straw boater, cane), not a likeness. Facts come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  5,
+  6,
+  7,
+  9,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "Everyone got rich fast, until somebody counted the coupons."
+  },
+  {
+   "text": "Imagine Boston, nineteen twenty. Lucky Lou next door made fifty percent in forty-five days."
+  },
+  {
+   "text": "Charles Ponzi says it's postal coupons, bought cheap abroad, swapped here for pricier stamps."
+  },
+  {
+   "text": "So you join the School Street line. Traffic stops."
+  },
+  {
+   "text": "Clerks stuff cash into baskets and closets."
+  },
+  {
+   "text": "But how do little coupons pay millions?"
+  },
+  {
+   "text": "A newspaper did the math: about one hundred sixty million coupons needed."
+  },
+  {
+   "text": "About twenty-seven thousand existed."
+  },
+  {
+   "text": "You see, it's a bathtub with the drain open. It's full only while someone pours."
+  },
+  {
+   "text": "Lou's profit wasn't coupons. It was your deposit."
+  },
+  {
+   "text": "Then the questions started, and the pouring stopped."
+  },
+  {
+   "text": "In August, Ponzi was arrested."
+  },
+  {
+   "text": "He promised profits from trading coupons.",
+   "twist": true
+  },
+  {
+   "text": "The only thing he ever traded was the next investor.",
+   "finale": true
+  },
+  {
+   "text": "Would you have joined that line? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Boston, 1920: Charles Ponzi's scheme (Securities Exchange Company, School Street)",
+   "sources": [
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+    "https://en.wikipedia.org/wiki/Ponzi",
+    "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file"
+   ]
+  },
+  {
+   "claim": "Promised 50% profit in 45 days (earlier 50% in 90 days)",
+   "sources": [
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+    "https://en.wikipedia.org/wiki/Ponzi",
+    "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme",
+    "https://www.americanheritage.com/bubble-bubble-no-toil-no-trouble?issue=52960",
+    "https://time.com/5877434/first-ponzi-scheme/"
+   ]
+  },
+  {
+   "claim": "Claimed profit: international postal reply coupons bought cheaply abroad (e.g. Spain) and exchanged for higher-value US stamps",
+   "sources": [
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+    "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme",
+    "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file",
+    "https://time.com/5877434/first-ponzi-scheme/"
+   ]
+  },
+  {
+   "claim": "Long lines outside the School Street office; traffic in School Street came to a standstill",
+   "sources": [
+    "https://www.americanheritage.com/bubble-bubble-no-toil-no-trouble?issue=52960",
+    "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme",
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/"
+   ]
+  },
+  {
+   "claim": "Clerks stored the cash in (waste)baskets and closets",
+   "sources": [
+    "https://www.americanheritage.com/bubble-bubble-no-toil-no-trouble?issue=52960",
+    "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme"
+   ]
+  },
+  {
+   "claim": "Millions taken in (about $15 million in eight months)",
+   "sources": [
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+    "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file",
+    "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme"
+   ]
+  },
+  {
+   "claim": "Newspaper analysis (Boston Post / Clarence Barron): about 160 million reply coupons would be needed to cover the investments; only about 27,000 were in circulation",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ponzi",
+    "https://www.mentalfloss.com/crime/charles-ponzi-scheme-facts",
+    "https://newenglandhistoricalsociety.com/charles-ponzi-the-financial-idiot-who-drove-boston-money-mad-in-1920/"
+   ]
+  },
+  {
+   "claim": "Early investors were paid with later investors' money, not coupon profits",
+   "sources": [
+    "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file",
+    "https://time.com/5877434/first-ponzi-scheme/",
+    "https://www.mentalfloss.com/crime/charles-ponzi-scheme-facts",
+    "https://newenglandhistoricalsociety.com/charles-ponzi-the-financial-idiot-who-drove-boston-money-mad-in-1920/"
+   ]
+  },
+  {
+   "claim": "July 26, 1920: Boston Post began critical articles and Ponzi stopped accepting new investments; a run followed",
+   "sources": [
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+    "https://en.wikipedia.org/wiki/Ponzi",
+    "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme"
+   ]
+  },
+  {
+   "claim": "Ponzi was arrested in August 1920 (Aug 12; surrendered to federal authorities)",
+   "sources": [
+    "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+    "https://en.wikipedia.org/wiki/Ponzi"
+   ]
+  }
+ ],
+ "caption": "Everyone got rich fast, until somebody counted the coupons.\nBoston, 1920: Charles Ponzi promised 50% profit in 45 days from trading international postal reply coupons. Crowds jammed School Street and clerks stuffed the cash into baskets and closets. Then the newspapers did the math: covering the money needed about 160 million coupons, while only about 27,000 existed. New investors had been paying the old ones.\n\n#stockmarkethistory #investing #ponzi #longterminvesting #investorprotection #1920\n\nWould you have joined that line? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The Original Ponzi Scheme: 160 Million Coupons Needed, Only 27,000 Existed",
+ "sources": [
+  "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+  "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file",
+  "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme",
+  "https://en.wikipedia.org/wiki/Ponzi",
+  "https://www.americanheritage.com/bubble-bubble-no-toil-no-trouble?issue=52960",
+  "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme",
+  "https://www.mentalfloss.com/crime/charles-ponzi-scheme-facts",
+  "https://newenglandhistoricalsociety.com/charles-ponzi-the-financial-idiot-who-drove-boston-money-mad-in-1920/",
+  "https://time.com/5877434/first-ponzi-scheme/"
+ ]
+}
