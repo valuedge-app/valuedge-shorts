@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-20-0944",
+  "title": "The Fog Sold You the News",
+  "film": true,
+  "seed": 7,
+  "tempo": 1.05,
+  "voice_label": "eleven:jackson-v4",
+  "theme_kind": "market",
+  "illustrative": "The colonel, the investor 'you' (Bond Buyer Bill), the fake French officers, the judge and all sets, signs and props are invented cartoon illustrations; no real person is shown as a likeness and no logos are drawn. Facts come from the sources listed.",
+  "tiktok_beats": [0, 4, 5, 6, 7, 10, 11, 12],
+  "beats": [
+    {"text": "Napoleon died one Monday morning. By teatime, he was alive again."},
+    {"text": "February eighteen fourteen. A colonel in scarlet storms into a Dover inn."},
+    {"text": "Napoleon's dead, he says, killed by Cossacks."},
+    {"text": "Fog blinds the signal towers, so he rides to London himself."},
+    {"text": "Imagine you're a London investor. Bonds leap. You buy."},
+    {"text": "Then fake French officers parade over London Bridge, their horses wearing laurel."},
+    {"text": "By afternoon it's denied. Prices slide back. So who got rich?"},
+    {"text": "The Exchange finds a million pounds of bonds sold that morning, most bought days earlier."},
+    {"text": "You see, it's a neighbour swearing a movie star's moving in, the morning he lists his house."},
+    {"text": "A rumour only has to beat the facts, and the facts were stuck in fog."},
+    {"text": "The colonel was an impostor.", "twist": true},
+    {"text": "The court found the men selling you bonds had sent him.", "finale": true},
+    {"text": "Would you have bought on that news? Yes or no.", "cta": true}
+  ],
+  "facts": [
+    {"claim": "Monday 21 February 1814: a uniformed man calling himself Colonel du Bourg arrived at the Ship Inn, Dover, in the early hours (letter dated one o'clock a.m.)", "sources": ["https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814", "https://gutenberg.org/files/21027/21027-h/21027-h.htm", "https://www.ianvisits.co.uk/articles/napoleons-death-and-the-200th-anniversary-of-the-great-stock-exchange-fraud-10755/", "https://content.time.com/time/specials/packages/article/0,28804,1931133_1931132_1931126,00.html"]},
+    {"claim": "He wore a red/scarlet officer's uniform", "sources": ["https://gutenberg.org/files/21027/21027-h/21027-h.htm", "https://www.historytoday.com/node/48705"]},
+    {"claim": "His news: Napoleon had been killed by the Cossacks and the allies had won", "sources": ["https://www.historytoday.com/node/48705", "https://hoaxes.org/archive/permalink/the_great_stock_exchange_hoax_of_1814", "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814"]},
+    {"claim": "Fog/haze that morning kept the hill (semaphore) telegraph from working, so the news could not be signalled to the Admiralty", "sources": ["https://gutenberg.org/files/21027/21027-h/21027-h.htm", "https://djo.org.uk/all-the-year-round/volume-v/page-343.html"]},
+    {"claim": "He travelled to London himself by post-chaise", "sources": ["https://gutenberg.org/files/21027/21027-h/21027-h.htm", "https://www.historytoday.com/node/48705", "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814"]},
+    {"claim": "Government securities (Omnium) rose sharply that morning (Omnium opened at 27 1/2 and rose above 32)", "sources": ["https://gutenberg.org/files/21027/21027-h/21027-h.htm", "https://shannonselin.com/?p=5587", "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814"]},
+    {"claim": "Men dressed as French officers drove a post-chaise over London Bridge; the horses were decorated with laurel", "sources": ["https://gutenberg.org/files/21027/21027-h/21027-h.htm", "https://djo.org.uk/all-the-year-round/volume-v/page-343.html", "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814"]},
+    {"claim": "The government denied the news that afternoon and prices fell back", "sources": ["https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814", "https://djo.org.uk/all-the-year-round/volume-v/page-343.html", "https://www.ianvisits.co.uk/articles/napoleons-death-and-the-200th-anniversary-of-the-great-stock-exchange-fraud-10755/"]},
+    {"claim": "The Stock Exchange committee found a sale of more than 1.1 million pounds of government stock that Monday, most of it bought the previous week", "sources": ["https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814", "https://content.time.com/time/specials/packages/article/0,28804,1931133_1931132_1931126,00.html", "https://djo.org.uk/all-the-year-round/volume-v/page-343.html"]},
+    {"claim": "'Colonel du Bourg' was the impostor Charles Random de Berenger", "sources": ["https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814", "https://moneyweek.com/investments/investment-strategy/600903/great-frauds-in-history-andrew-cochrane-johnstone"]},
+    {"claim": "The court (King's Bench, June 1814) convicted de Berenger and the men who had bought and sold the stock (Cochrane-Johnstone, Butt, Lord Cochrane and others) of conspiracy; twelve months' prison, fines, pillory (remitted for Cochrane). Lord Cochrane's own guilt is still disputed and he was later pardoned, so the narration names no one but the impostor", "sources": ["https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814", "https://djo.org.uk/all-the-year-round/volume-v/page-343.html", "https://www.ianvisits.co.uk/articles/napoleons-death-and-the-200th-anniversary-of-the-great-stock-exchange-fraud-10755/"]}
+  ],
+  "caption": "Napoleon died one Monday morning. By teatime, he was alive again.\nLondon, February 1814: a fake colonel in scarlet brought news of Napoleon's death to Dover, fog stopped the signal telegraph from checking it, and government bonds jumped. By afternoon the news was denied. The Stock Exchange found over a million pounds of bonds sold that morning, most bought the week before, and a court convicted the impostor and the men behind the trades.\n#stockmarkethistory #investing #napoleon #marketmanipulation #longterminvesting\nWould you have bought on that news? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "Napoleon 'Died' for One Morning in 1814 and London Bonds Jumped. Who Was Selling?",
+  "sources": [
+    "https://gutenberg.org/files/21027/21027-h/21027-h.htm",
+    "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814",
+    "https://djo.org.uk/all-the-year-round/volume-v/page-343.html",
+    "https://www.historytoday.com/node/48705",
+    "https://content.time.com/time/specials/packages/article/0,28804,1931133_1931132_1931126,00.html",
+    "https://shannonselin.com/?p=5587",
+    "https://www.ianvisits.co.uk/articles/napoleons-death-and-the-200th-anniversary-of-the-great-stock-exchange-fraud-10755/"
+  ]
+}

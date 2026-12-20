@@ -5600,5 +5600,73 @@
   "avg_shot_s": 2.07,
   "duration": 57.966667,
   "tt_seconds": 35.0
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "2026-12-20-0944",
+  "title": "The Fog Sold You the News",
+  "yt_title": "Napoleon 'Died' for One Morning in 1814 and London Bonds Jumped. Who Was Selling?",
+  "story": "Great Stock Exchange Fraud of 1814: in the early hours of Monday 21 Feb 1814 a man in scarlet calling himself Colonel du Bourg arrived at the Ship Inn, Dover, saying Napoleon had been killed by Cossacks; fog/haze stopped the hill telegraph; he went to London by post-chaise; government stock (Omnium, opened 27 1/2) rose above 32; men dressed as French officers crossed London Bridge in a laurel-decked chaise; denied that afternoon, prices fell back; the Stock Exchange found over GBP 1.1m sold that Monday, most bought the week before; the impostor (de Berenger) and the men behind the trades were convicted.",
+  "theme": "false rumour / market manipulation",
+  "theme_kind": "market",
+  "hook": "Napoleon died one Monday morning. By teatime, he was alive again.",
+  "sources": [
+   "https://gutenberg.org/files/21027/21027-h/21027-h.htm",
+   "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814",
+   "https://djo.org.uk/all-the-year-round/volume-v/page-343.html",
+   "https://www.historytoday.com/node/48705",
+   "https://content.time.com/time/specials/packages/article/0,28804,1931133_1931132_1931126,00.html",
+   "https://shannonselin.com/?p=5587",
+   "https://www.ianvisits.co.uk/articles/napoleons-death-and-the-200th-anniversary-of-the-great-stock-exchange-fraud-10755/"
+  ],
+  "buffer": {
+   "instagram": "6b279113425e7504c48f541d",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-21T08:30:00+02:00",
+  "voice": "ElevenLabs Jackson eleven_v4 (tempo 1.05), transcript matched 146/146 words",
+  "cta": "Would you have bought on that news? Yes or no.",
+  "sets": [
+   "foggy Dover harbour square at night: THE SHIP INN sign, a plank door that bangs open, lamp posts, barrels, a ship in the fog; frame-0 of the film is NOT here (see Exchange); a scarlet colonel in a shako marches out of the fog, an innkeeper in nightcap and nightshirt ('Napoleon is dead!')",
+   "fog-blinded hill: a white semaphore signal tower with black shutters half lost in grey fog over a meadow, a dirt road, a dark post-chaise with two cartoon horses galloping, a LONDON signpost",
+   "1814 Stock Exchange hall: marble walls, checkered floor, columns, STOCK EXCHANGE sign, a green OMNIUM price board (27½ -> 32½ -> FALSE! -> 27½), wall clock racing to teatime, a clerk's ledger desk (SOLD · MONDAY), money bags; frame 0 a spinning LONDON EXTRA 'NAPOLEON DEAD!' newspaper flies out of the hall's depth under a NAPOLEON 'DIED' FOR ONE MORNING title; Bill (you) in a green coat and top hat",
+   "London Bridge at noon: stone deck and piers over a blue river, riverside houses, a navy chaise with two fake French officers in blue and shakos, horses crowned with green laurel, cheering crowd (top hat, bonnet, kid)",
+   "sunset cul-de-sac (analogy): blue flat-roof house with orange door, hedges, a neighbour shouting 'Movie star moving in!', a FOR SALE sign popping out of the lawn, SOLD! slapped on",
+   "teal race-track stage (mechanism, push-through): a red RUMOUR cart with a gold megaphone vs a grey FACTS snail, a fog bank of white balls swallowing the snail, a BUYERS finish banner",
+   "panelled courtroom: bookshelves, THE COURT · 1814 plaque, tall bench, wigged judge, the colonel stamped IMPOSTOR in a spotlight, two top-hatted sellers; gavel crashes on 'him.' (GUILTY!, coins)"
+  ],
+  "shots": [
+   "exch:cut",
+   "exch:cut",
+   "dover:whip",
+   "dover:cut",
+   "dover:cut",
+   "dover:cut",
+   "dover:cut",
+   "road:dissolve",
+   "road:whip",
+   "exch:whip",
+   "exch:cut",
+   "exch:cut",
+   "bridge:whip",
+   "bridge:cut",
+   "bridge:cut",
+   "exch:smash",
+   "exch:cut",
+   "exch:cut",
+   "exch:dissolve",
+   "exch:cut",
+   "nbr:whip",
+   "nbr:cut",
+   "race:zoom",
+   "race:cut",
+   "court:cut",
+   "court:cut",
+   "court:cut",
+   "exch:cut"
+  ],
+  "avg_shot_s": 2.0,
+  "duration": 56.1
  }
 ]
