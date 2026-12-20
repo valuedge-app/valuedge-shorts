@@ -5560,5 +5560,45 @@
   "avg_shot_s": 2.07,
   "duration": 58.033333,
   "tt_seconds": 28.0
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "2026-12-20-0144",
+  "title": "The Prize Was Free Photos",
+  "yt_title": "Kodak Was No. 1 in Digital Cameras in 2005. Why Did It Still Go Bankrupt?",
+  "story": "Kodak: a Kodak engineer in Rochester built the first digital camera in 1975 (toaster-sized, 100x100 black-and-white image, 23 s to record to cassette tape; executives saw no market); shares topped $80 (1996)/$94 (1997); Kodak was No. 1 in U.S. digital camera sales in 2005; but film carried its profit (2000: 66% of operating income) and digital earned far less, phones took the camera market; shares fell below $1 and Kodak filed for Chapter 11 on 19 Jan 2012. Shutter Sam ('you'), bosses, shop and props are illustrations; the engineer is never shown.",
+  "theme": "business model / where the profit comes from: winning a new market that earns far less (film's repeat profits vs free digital photos)",
+  "theme_kind": "market",
+  "hook": "Kodak won the digital camera war. Then it went bankrupt.",
+  "sources": [
+   "https://spectrum.ieee.org/first-digital-camera-history",
+   "https://petapixel.com/2010/08/05/the-worlds-first-digital-camera-by-kodak-and-steve-sasson/",
+   "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
+   "https://phys.org/news/2012-01-trailblazer-kodak-chapter.pdf",
+   "https://www.industryweek.com/regulations/photography-pioneer-eastman-kodak-files-bankruptcy",
+   "https://www.nbcnews.com/id/wbna11258928",
+   "https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/",
+   "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+  ],
+  "buffer": {
+   "instagram": "6b272209c7a6e541bdfcd295",
+   "tiktok": "6b272209cdca2b4c2a4bd84a (30 s cut, 35.0 s)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-21T00:30:00+02:00",
+  "voice": "eleven:jackson-v4 (eleven_v4, tempo 1.08, pauses over 0.3 s trimmed to 0.3 s, transcript matched 149/149)",
+  "cta": "Would you have held Kodak? Yes or no.",
+  "sets": [
+   "2005 electronics superstore: blue tiled floor, camera shelves, DIGITAL CAMERAS and #1 IN AMERICA · 2005 banners, a silver compact on a pedestal that fires its flash into the lens on frame 0 under a KODAK WON... THEN BUST? title; a BANKRUPT stamp slams onto it in red light; a swelling pile of cameras (No. 1)",
+   "snowy Rochester street: cold 1975 morning with a KODAK RESEARCH · 1975 sign; dusk 2012 with a tall EASTMAN KODAK tower, walkers raising camera phones (flashes), a ROCHESTER DAILY paper KODAK FILES BANKRUPTCY",
+   "1975 apparatus lab: grey concrete, metal bench, the toaster-sized camera assembling from flying parts, a chrome toaster beside it, a cassette recorder with spinning reels and a 00->23 counter, a wooden TV resolving a blocky 100 x 100 picture",
+   "wood-panelled boardroom: long table, film-box trophies, yellow FILM poster, three bosses ('Film pays the bills!')",
+   "Shutter Sam's 1990s 1-HOUR PHOTO shop: teal/purple striped walls, a wall of yellow film boxes, purple counter, KODAK SHARE price board ($20 -> $80+, then crashing to $0.37 in red night light); calm follow shot facing the stripes",
+   "magenta mechanism stage (push-through): giant printer with a $49 tag, a pricey ink cartridge ($$$) that spins into a yellow film roll (FILM = INK), a cash register that rings on roll/prints but reads $0 for digital photos flying out FREE; a gold WINNER · DIGITAL WAR trophy and a PRIZE box that erupts with free photos while the register drawer slams on $0 (SLAM!)"
+  ],
+  "shots": 28,
+  "avg_shot_s": 2.07,
+  "duration": 57.966667,
+  "tt_seconds": 35.0
  }
 ]

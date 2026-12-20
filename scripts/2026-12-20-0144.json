@@ -1,0 +1,166 @@
+{
+ "slug": "2026-12-20-0144",
+ "title": "The Prize Was Free Photos",
+ "film": true,
+ "seed": 2012,
+ "tempo": 1.08,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Shutter Sam (the shareholder 'you'), the generic engineer seen from behind, the bosses, all sets, signs and props are invented illustrations; no real person is shown as a likeness and no logos are drawn. Facts come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  5,
+  6,
+  7,
+  8,
+  9,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "Kodak won the digital camera war. Then it went bankrupt."
+  },
+  {
+   "text": "Rochester, nineteen seventy-five: a Kodak engineer builds the first digital camera."
+  },
+  {
+   "text": "It's toaster-sized. One black-and-white photo takes twenty-three seconds to reach a cassette tape."
+  },
+  {
+   "text": "The bosses ask: who'd want that?"
+  },
+  {
+   "text": "By the nineties, you, Shutter Sam, hold Kodak shares at over eighty dollars."
+  },
+  {
+   "text": "By two thousand five, Kodak sells more digital cameras than anyone in America."
+  },
+  {
+   "text": "So why are your shares worth under a dollar seven years later?"
+  },
+  {
+   "text": "You see, it's a printer: cheap printer, pricey ink."
+  },
+  {
+   "text": "Film was Kodak's ink. Every snapshot meant a roll to buy and prints to pay for."
+  },
+  {
+   "text": "A digital camera, you buy once. Every photo after that is free."
+  },
+  {
+   "text": "Then phones grew cameras, too."
+  },
+  {
+   "text": "In twenty twelve, Kodak filed for bankruptcy."
+  },
+  {
+   "text": "Kodak didn't lose the digital war.",
+   "twist": true
+  },
+  {
+   "text": "It won, and the prize was free photos.",
+   "finale": true
+  },
+  {
+   "text": "Would you have held Kodak? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Kodak engineer built the first (self-contained) digital camera in 1975 in Rochester, New York",
+   "sources": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://petapixel.com/2010/08/05/the-worlds-first-digital-camera-by-kodak-and-steve-sasson/",
+    "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/"
+   ]
+  },
+  {
+   "claim": "It was about the size of a toaster (3.6 kg / 8 lb)",
+   "sources": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
+    "https://petapixel.com/2010/08/05/the-worlds-first-digital-camera-by-kodak-and-steve-sasson/"
+   ]
+  },
+  {
+   "claim": "Black-and-white image (100x100 pixels, 0.01 MP); recording one image to a cassette tape took 23 seconds",
+   "sources": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://petapixel.com/2010/08/05/the-worlds-first-digital-camera-by-kodak-and-steve-sasson/",
+    "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/"
+   ]
+  },
+  {
+   "claim": "Executives saw no market / asked why anyone would want to take pictures that way",
+   "sources": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/"
+   ]
+  },
+  {
+   "claim": "Kodak shares topped $80 (1996) / $94 (1997)",
+   "sources": [
+    "https://phys.org/news/2012-01-trailblazer-kodak-chapter.pdf",
+    "https://www.industryweek.com/regulations/photography-pioneer-eastman-kodak-files-bankruptcy"
+   ]
+  },
+  {
+   "claim": "Kodak was No. 1 in U.S. digital camera sales in 2005 (IDC 24.9%; 21.3% in another count)",
+   "sources": [
+    "https://www.nbcnews.com/id/wbna11258928",
+    "https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/"
+   ]
+  },
+  {
+   "claim": "Shares fell below $1 (all-time closing low 37 cents by Jan 6, 2012; NYSE delisting warning for trading below $1)",
+   "sources": [
+    "https://phys.org/news/2012-01-trailblazer-kodak-chapter.pdf",
+    "https://www.industryweek.com/regulations/photography-pioneer-eastman-kodak-files-bankruptcy"
+   ]
+  },
+  {
+   "claim": "Most of Kodak's profit came from film (2000: film 72% of revenue, 66% of operating income); digital businesses had lower margins / the digital camera unit lost money",
+   "sources": [
+    "https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/",
+    "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+   ]
+  },
+  {
+   "claim": "Smartphones / camera phones overtook the digital camera market",
+   "sources": [
+    "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/",
+    "https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/"
+   ]
+  },
+  {
+   "claim": "Kodak filed for Chapter 11 bankruptcy on January 19, 2012",
+   "sources": [
+    "https://phys.org/news/2012-01-trailblazer-kodak-chapter.pdf",
+    "https://www.industryweek.com/regulations/photography-pioneer-eastman-kodak-files-bankruptcy",
+    "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+   ]
+  },
+  {
+   "claim": "Kodak did not simply ignore digital (myth corrected)",
+   "sources": [
+    "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
+    "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+   ]
+  }
+ ],
+ "caption": "Kodak won the digital camera war. Then it went bankrupt.\nIt built the first digital camera in 1975 and sold the most digital cameras in America in 2005. But its profit came from film and prints, and digital photos are free.\n#investing #stocks #kodak #businessmodel #longterminvesting\nWould you have held Kodak? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Kodak Was No. 1 in Digital Cameras in 2005. Why Did It Still Go Bankrupt?",
+ "sources": [
+  "https://spectrum.ieee.org/first-digital-camera-history",
+  "https://petapixel.com/2010/08/05/the-worlds-first-digital-camera-by-kodak-and-steve-sasson/",
+  "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
+  "https://phys.org/news/2012-01-trailblazer-kodak-chapter.pdf",
+  "https://www.industryweek.com/regulations/photography-pioneer-eastman-kodak-files-bankruptcy",
+  "https://www.nbcnews.com/id/wbna11258928",
+  "https://petapixel.com/2018/10/19/why-kodak-died-and-fujifilm-thrived-a-tale-of-two-film-companies/",
+  "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+ ]
+}
