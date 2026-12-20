@@ -1,0 +1,190 @@
+{
+ "tool": "Dividend Tracker Data by ValuEdge: compare_dividends(KO,VZ,PFE,T,MO,JNJ) + analyze_dividend_safety(PFE), analyze_dividend_safety(KO)",
+ "retrieved_at": "2026-12-20T02:58:43Z / 02:59:01Z",
+ "source_note": "FMP dividends; FCF coverage = annual free cash flow / absolute dividends paid; trailing metrics in percentage points",
+ "rows": {
+  "KO": {
+   "company": "The Coca-Cola Company",
+   "yield_ttm_pct": 2.2702934247162134,
+   "payout_ttm_pct": 76.76532914074782,
+   "metrics_as_of": "2026-12-16T12:45:03.15+00:00",
+   "flags": [
+    "Latest annual free cash flow below dividends paid"
+   ],
+   "cagr_5y_pct": 4.46174201,
+   "annual_dps": {
+    "2020": 1.64,
+    "2021": 1.68,
+    "2022": 1.76,
+    "2023": 1.84,
+    "2024": 1.94,
+    "2025": 2.04
+   },
+   "annual_cash_flow": [
+    {
+     "year_end": "2025-12-31",
+     "fcf": 5296000000,
+     "dividends_paid": 8779000000,
+     "fcf_coverage_x": 0.60325777
+    },
+    {
+     "year_end": "2024-12-31",
+     "fcf": 4741000000,
+     "dividends_paid": 8359000000,
+     "fcf_coverage_x": 0.56717311
+    },
+    {
+     "year_end": "2023-12-31",
+     "fcf": 9747000000,
+     "dividends_paid": 7952000000,
+     "fcf_coverage_x": 1.22572938
+    }
+   ],
+   "latest_paid": {
+    "amount": 0.53,
+    "ex_date": "2026-12-01",
+    "payment_date": "2026-12-15"
+   }
+  },
+  "VZ": {
+   "company": "Verizon Communications Inc.",
+   "yield_ttm_pct": 5.61265216523648,
+   "payout_ttm_pct": 71.35200974421437,
+   "metrics_as_of": "2026-12-16T12:47:41.169+00:00",
+   "flags": [],
+   "cagr_5y_pct": 1.94509094,
+   "annual_cash_flow": [
+    {
+     "year_end": "2025-12-31",
+     "fcf": 19676000000,
+     "dividends_paid": 11481000000,
+     "fcf_coverage_x": 1.713788
+    },
+    {
+     "year_end": "2024-12-31",
+     "fcf_coverage_x": 1.68210508
+    },
+    {
+     "year_end": "2023-12-31",
+     "fcf_coverage_x": 1.69687075
+    }
+   ],
+   "next_ex": "2027-01-08"
+  },
+  "PFE": {
+   "company": "Pfizer Inc.",
+   "yield_ttm_pct": 6.669251647925553,
+   "payout_ttm_pct": 242.7969253657327,
+   "metrics_as_of": "2026-12-16T12:46:08.06+00:00",
+   "flags": [
+    "Payout exceeds trailing earnings",
+    "Latest annual free cash flow below dividends paid"
+   ],
+   "cagr_5y_pct": 2.50309335,
+   "annual_dps": {
+    "2020": 1.52,
+    "2021": 1.56,
+    "2022": 1.6,
+    "2023": 1.64,
+    "2024": 1.68,
+    "2025": 1.72
+   },
+   "annual_cash_flow": [
+    {
+     "year_end": "2025-12-31",
+     "fcf": 9076000000,
+     "dividends_paid": 9771000000,
+     "fcf_coverage_x": 0.92887115
+    },
+    {
+     "year_end": "2024-12-31",
+     "fcf": 9835000000,
+     "dividends_paid": 9512000000,
+     "fcf_coverage_x": 1.03395711
+    },
+    {
+     "year_end": "2023-12-31",
+     "fcf": 4793000000,
+     "dividends_paid": 9247000000,
+     "fcf_coverage_x": 0.51833027
+    }
+   ],
+   "upcoming": {
+    "amount": 0.43,
+    "ex_date": "2027-01-22",
+    "payment_date": "2027-03-05",
+    "declaration_date": "2026-12-10"
+   }
+  },
+  "T": {
+   "company": "AT&T Inc.",
+   "yield_ttm_pct": 4.6994072819644375,
+   "payout_ttm_pct": 60.4111153406928,
+   "metrics_as_of": "2026-12-16T12:46:49.289+00:00",
+   "flags": [
+    "Annual distributions declined in at least one year"
+   ],
+   "cagr_5y_pct": -6.71123177,
+   "annual_dps_adjusted": {
+    "2020": 1.571,
+    "2021": 1.571,
+    "2022": 1.22525,
+    "2023": 1.11,
+    "2024": 1.11,
+    "2025": 1.11
+   },
+   "annual_cash_flow": [
+    {
+     "year_end": "2025-12-31",
+     "fcf": 19442000000,
+     "dividends_paid": 8180000000,
+     "fcf_coverage_x": 2.37677262
+    },
+    {
+     "year_end": "2024-12-31",
+     "fcf_coverage_x": 2.25487329
+    },
+    {
+     "year_end": "2023-12-31",
+     "fcf_coverage_x": 2.51487217
+    }
+   ],
+   "latest_paid": {
+    "amount": 0.2775,
+    "ex_date": "2026-10-09"
+   }
+  },
+  "MO": {
+   "company": "Altria Group, Inc.",
+   "yield_ttm_pct": 5.615550755939525,
+   "payout_ttm_pct": 87.66633809758501,
+   "metrics_as_of": "2026-12-16T12:45:41.193+00:00",
+   "flags": [],
+   "cagr_5y_pct": 4.1172965,
+   "annual_cash_flow": [
+    {
+     "year_end": "2025-12-31",
+     "fcf": 9074000000,
+     "dividends_paid": 6960000000,
+     "fcf_coverage_x": 1.30373563
+    }
+   ]
+  },
+  "JNJ": {
+   "company": "Johnson & Johnson",
+   "yield_ttm_pct": 2.0935815198142538,
+   "payout_ttm_pct": 79.00590245417831,
+   "metrics_as_of": "2026-12-16T12:45:03.15+00:00",
+   "flags": [],
+   "cagr_5y_pct": 5.24852288,
+   "annual_cash_flow": [
+    {
+     "year_end": "2025-12-28",
+     "fcf": 19698000000,
+     "dividends_paid": 12381000000,
+     "fcf_coverage_x": 1.59098619
+    }
+   ]
+  }
+ }
+}

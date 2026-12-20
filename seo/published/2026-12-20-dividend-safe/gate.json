@@ -1,0 +1,77 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 82,
+  "band": "STRONG",
+  "formula": "The Statistic",
+  "parts": {
+   "SPECIFICITY": 90,
+   "ADDRESS": 76,
+   "STAKES": 88,
+   "CURIOSITY": 76,
+   "BREVITY": 100
+  },
+  "text": "Before you trust a 6.7% yield, check this: Pfizer paid out 243% of its profit. What's the risk?"
+ },
+ "package": {
+  "ok": true,
+  "score": 98,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"How to Tell if a Dividend Is Safe: 6...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "58 characters, inside the 60-character desktop cut",
+   "carries a concrete figure (6)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Paid out"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "how to tell if a dividend is safe",
+   "dividend safety",
+   "dividend trap"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 60,
+  "names_subject": true,
+  "starts_s": 18.715
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 6,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 9.918,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

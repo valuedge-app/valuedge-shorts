@@ -1,0 +1,817 @@
+{
+ "slug": "2026-12-20-dividend-safe",
+ "title": "How to Tell if a Dividend Is Safe: 6 Checks With Real Data",
+ "primary_keyword": "how to tell if a dividend is safe",
+ "secondary_keywords": [
+  "dividend safety",
+  "dividend trap",
+  "dividend payout ratio",
+  "free cash flow dividend coverage",
+  "is my dividend safe"
+ ],
+ "queries": [
+  "how to tell if a dividend is safe",
+  "dividend safety",
+  "dividend trap"
+ ],
+ "intent": "informational / how-to, with tool sub-intent (dividend safety check)",
+ "cluster": "Dividend research",
+ "destination": "https://valuedge.app/features/dividend-safety",
+ "destination_label": "ValuEdge Dividend Safety Score page (free payout and coverage check; checked 20 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "Paid out",
+  "figure": "243%",
+  "figure_note": "of Pfizer's trailing earnings",
+  "tag": "Data as of 16 Dec 2026",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "A 6.7% yield, paid with 243% of earnings",
+   "rows": [
+    {
+     "label": "Pfizer (PFE), trailing yield",
+     "value": "6.7%",
+     "head": true
+    },
+    {
+     "label": "Dividends as a share of trailing earnings",
+     "value": "243%",
+     "cls": "warn",
+     "mark_at": [
+      0,
+      11
+     ]
+    }
+   ],
+   "note": "ValuEdge dividend data, metrics as of 16 Dec 2026, from valuedge.app."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "How to tell if a dividend is safe",
+   "text": "Check that earnings and free cash flow cover the dividend, over several years, then check its history.",
+   "items": [
+    {
+     "text": "Dividend vs earnings",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "text": "Dividend vs free cash flow",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "text": "At least three years",
+     "at": [
+      1,
+      13
+     ]
+    },
+    {
+     "text": "The dividend history",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "text": "Dated data, like valuedge.app",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  "yield": {
+   "type": "bars",
+   "kicker": "Step 1 of 6",
+   "title": "Trailing dividend yield",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Pfizer",
+     "value": 6.67,
+     "display": "6.7%",
+     "cls": "hl",
+     "at": [
+      2,
+      6
+     ],
+     "mark_at": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Altria",
+     "value": 5.62,
+     "display": "5.6%",
+     "at": [
+      2,
+      9
+     ]
+    },
+    {
+     "label": "Verizon",
+     "value": 5.61,
+     "display": "5.6%",
+     "at": [
+      2,
+      10
+     ]
+    },
+    {
+     "label": "AT&T",
+     "value": 4.7,
+     "display": "4.7%",
+     "at": [
+      2,
+      11
+     ]
+    },
+    {
+     "label": "Coca-Cola",
+     "value": 2.27,
+     "display": "2.3%",
+     "at": [
+      2,
+      16
+     ]
+    },
+    {
+     "label": "Johnson & Johnson",
+     "value": 2.09,
+     "display": "2.1%",
+     "at": [
+      2,
+      17
+     ]
+    }
+   ],
+   "formula": "Yield = yearly dividend / share price",
+   "formula_at": [
+    1,
+    0
+   ],
+   "source": "ValuEdge Dividend Tracker connector (compare_dividends, analyze_dividend_safety), FMP data, metrics as of 16 Dec 2026, annual cash flow to FY2025. Retrieved 20 Dec 2026.",
+   "ch": 520,
+   "aside": {
+    "value": "6.7%",
+    "label": "Pfizer, the highest of the six",
+    "at": [
+     2,
+     1
+    ]
+   }
+  },
+  "payout": {
+   "type": "prompt",
+   "kicker": "Step 2 of 6",
+   "title": "Dividend vs earnings",
+   "prompt": "Compare the dividends of KO, VZ, PFE, T, MO and JNJ. Show the payout ratio and free cash flow coverage.",
+   "result_label": "Payout ratio = dividends / trailing earnings",
+   "rows": [
+    {
+     "label": "AT&T",
+     "value": "60%",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Verizon",
+     "value": "71%",
+     "at": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Coca-Cola",
+     "value": "77%",
+     "at": [
+      2,
+      5
+     ]
+    },
+    {
+     "label": "Johnson & Johnson",
+     "value": "79%",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "label": "Altria",
+     "value": "88%",
+     "at": [
+      2,
+      8
+     ]
+    },
+    {
+     "label": "Pfizer",
+     "value": "243%",
+     "note": "Flag: payout exceeds trailing earnings",
+     "cls": "warn",
+     "at": [
+      3,
+      0
+     ],
+     "mark_at": [
+      3,
+      3
+     ]
+    }
+   ],
+   "source": "ValuEdge Dividend Tracker connector (compare_dividends, analyze_dividend_safety), FMP data, metrics as of 16 Dec 2026, annual cash flow to FY2025. Retrieved 20 Dec 2026.",
+   "aside": {
+    "value": "243%",
+    "label": "Pfizer's dividends vs its trailing earnings",
+    "at": [
+     3,
+     3
+    ]
+   }
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it on your own stocks",
+   "title": "Check a dividend yourself",
+   "steps": [
+    {
+     "text": "Open the dividend safety page",
+     "small": "Free payout and coverage check",
+     "at": [
+      0,
+      9
+     ]
+    },
+    {
+     "text": "Or connect it to your AI chat",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "text": "Ask if a dividend is covered",
+     "small": "Free plan: 3 uses per 7 days",
+     "at": [
+      0,
+      22
+     ]
+    }
+   ],
+   "url": "valuedge.app",
+   "url_label": "Dividend safety check",
+   "note": "Link in the description: valuedge.app/features/dividend-safety. Free plan $0, 3 shared research uses per 7 days. Checked 20 Dec 2026.",
+   "box_at": [
+    1,
+    1
+   ]
+  },
+  "fcf": {
+   "type": "bars",
+   "kicker": "Step 3 of 6",
+   "title": "Free cash flow coverage, 2025",
+   "compact": true,
+   "bars": [
+    {
+     "label": "AT&T",
+     "value": 2.38,
+     "display": "2.38x",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "label": "Verizon",
+     "value": 1.71,
+     "display": "1.71x",
+     "at": [
+      2,
+      18
+     ]
+    },
+    {
+     "label": "Johnson & Johnson",
+     "value": 1.59,
+     "display": "1.59x",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Altria",
+     "value": 1.3,
+     "display": "1.30x",
+     "at": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Pfizer",
+     "value": 0.93,
+     "display": "0.93x",
+     "cls": "warn",
+     "at": [
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Coca-Cola",
+     "value": 0.6,
+     "display": "0.60x",
+     "cls": "warn",
+     "at": [
+      3,
+      8
+     ],
+     "mark_at": [
+      3,
+      10
+     ]
+    }
+   ],
+   "formula": "Coverage = free cash flow / dividends paid. Above 1x, cash covers it.",
+   "formula_at": [
+    1,
+    15
+   ],
+   "source": "ValuEdge Dividend Tracker connector (compare_dividends, analyze_dividend_safety), FMP data, metrics as of 16 Dec 2026, annual cash flow to FY2025. Retrieved 20 Dec 2026. Fiscal year 2025 (Johnson & Johnson year ended 28 Dec 2025).",
+   "ch": 520,
+   "aside": {
+    "value": "1x",
+    "label": "the line where cash just covers the dividend",
+    "at": [
+     2,
+     0
+    ]
+   }
+  },
+  "years": {
+   "type": "prompt",
+   "kicker": "Step 4 of 6",
+   "title": "Three years, and the reason",
+   "prompt": "Show free cash flow coverage for Pfizer and Coca-Cola for the last three years. Why did Coca-Cola's drop?",
+   "result_label": "Free cash flow / dividends paid",
+   "rows": [
+    {
+     "label": "Pfizer, 2023 / 2024 / 2025",
+     "value": "0.52 / 1.03 / 0.93",
+     "cls": "warn",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Coca-Cola, 2023",
+     "value": "1.23x",
+     "at": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "Coca-Cola, 2024",
+     "value": "0.57x",
+     "note": "$6.0B IRS tax deposit",
+     "at": [
+      3,
+      6
+     ]
+    },
+    {
+     "label": "Coca-Cola, 2025",
+     "value": "0.60x",
+     "note": "$6.1B fairlife payment",
+     "at": [
+      3,
+      31
+     ]
+    },
+    {
+     "label": "Coca-Cola, 2025 without fairlife",
+     "value": "1.30x",
+     "note": "$11.4B free cash flow",
+     "at": [
+      4,
+      11
+     ],
+     "mark_at": [
+      4,
+      16
+     ]
+    }
+   ],
+   "source": "ValuEdge Dividend Tracker connector (compare_dividends, analyze_dividend_safety), FMP data, metrics as of 16 Dec 2026, annual cash flow to FY2025. Retrieved 20 Dec 2026. Reasons and the $11.4B figure: Coca-Cola full year 2024 and 2025 results releases (11 Feb 2025, 10 Feb 2026).",
+   "aside": {
+    "value": "1.30x",
+    "label": "Coca-Cola's 2025 coverage without the one-off payment",
+    "at": [
+     4,
+     16
+    ]
+   }
+  },
+  "history": {
+   "type": "prompt",
+   "kicker": "Step 5 of 6",
+   "title": "A past cut, and today",
+   "prompt": "Has AT&T ever cut its dividend? How well is it covered now?",
+   "result_label": "AT&T, dividend per share",
+   "rows": [
+    {
+     "label": "Annual dividend before",
+     "value": "$2.08",
+     "at": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Annual dividend after the 2022 spin-off",
+     "value": "$1.11",
+     "cls": "warn",
+     "at": [
+      1,
+      22
+     ],
+     "mark_at": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "ValuEdge flag",
+     "value": "Declined",
+     "note": "Annual distributions declined in at least one year",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "label": "Free cash flow coverage, 2025",
+     "value": "2.38x",
+     "at": [
+      3,
+      9
+     ]
+    }
+   ],
+   "source": "AT&T release on the WarnerMedia transaction (SEC 8-K exhibit 99.1, Feb 2022): annual dividend changed from $2.08 to $1.11. Coverage and flag: ValuEdge Dividend Tracker connector (compare_dividends, analyze_dividend_safety), FMP data, metrics as of 16 Dec 2026, annual cash flow to FY2025. Retrieved 20 Dec 2026.",
+   "aside": {
+    "value": "-47%",
+    "label": "AT&T's annual dividend cut in 2022",
+    "at": [
+     2,
+     4
+    ]
+   }
+  },
+  "growth": {
+   "type": "prompt",
+   "kicker": "Step 6 of 6",
+   "title": "Growth, then recheck",
+   "prompt": "How fast did each dividend grow over five years? When is Pfizer's next payment?",
+   "result_label": "Five-year dividend growth, per year (adjusted)",
+   "rows": [
+    {
+     "label": "Johnson & Johnson",
+     "value": "5.2%",
+     "at": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Coca-Cola",
+     "value": "4.5%",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "Pfizer",
+     "value": "2.5%",
+     "at": [
+      1,
+      20
+     ]
+    },
+    {
+     "label": "AT&T",
+     "value": "-6.7%",
+     "cls": "warn",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Pfizer, next declared dividend",
+     "value": "$0.43",
+     "note": "Ex-date 22 Jan 2027, paid 5 Mar 2027",
+     "at": [
+      3,
+      0
+     ],
+     "mark_at": [
+      3,
+      3
+     ]
+    }
+   ],
+   "source": "ValuEdge Dividend Tracker connector (compare_dividends, analyze_dividend_safety), FMP data, metrics as of 16 Dec 2026, annual cash flow to FY2025. Retrieved 20 Dec 2026. Growth = compound annual change in adjusted dividends per share, 2020 to 2025.",
+   "aside": {
+    "value": "$0.43",
+    "label": "Pfizer's next declared quarterly dividend",
+    "at": [
+     3,
+     3
+    ]
+   }
+  },
+  "end": {
+   "type": "end",
+   "line": "Check a dividend's cover before you count on it.",
+   "url": "valuedge.app/features/dividend-safety",
+   "fine": "Research only. Not financial advice. Dividends are never guaranteed."
+  }
+ },
+ "beats": [
+  {
+   "scene": "hook",
+   "chapter": "Why a high yield can fool you",
+   "text": "Before you trust a 6.7% yield, check this: Pfizer paid out 243% of its profit. What's the risk?"
+  },
+  {
+   "scene": "hook",
+   "text": "I pulled these numbers with valuedge dot app, the tool we make, and I'd start there. Here's how to tell if a dividend is safe, in six checks."
+  },
+  {
+   "scene": "answer",
+   "chapter": "The short answer",
+   "text": "The short answer: to tell if a dividend is safe, check whether the company earns, and brings in as cash, more than it pays out."
+  },
+  {
+   "scene": "answer",
+   "text": "Compare the dividend with earnings, then with free cash flow, over at least three years, and look at its history."
+  },
+  {
+   "scene": "answer",
+   "text": "ValuEdge runs these checks on dated data, and you can do them by hand too."
+  },
+  {
+   "scene": "yield",
+   "chapter": "Step 1: Treat a high yield as a question",
+   "step": 1,
+   "text": "Step one. Treat a high yield as a question."
+  },
+  {
+   "scene": "yield",
+   "text": "Yield is the yearly dividend divided by the share price, so it goes up when the price falls."
+  },
+  {
+   "scene": "yield",
+   "text": "Of six well known dividend payers, Pfizer has the highest trailing yield, six point seven percent. Coca-Cola is at two point three."
+  },
+  {
+   "scene": "yield",
+   "text": "A high yield can mean the market doubts the payout, so check what pays for it."
+  },
+  {
+   "scene": "payout",
+   "chapter": "Step 2: Compare the dividend with earnings",
+   "step": 2,
+   "text": "Step two. Compare the dividend with earnings."
+  },
+  {
+   "scene": "payout",
+   "text": "The payout ratio is dividends divided by earnings. Under one hundred percent, profit covers the dividend."
+  },
+  {
+   "scene": "payout",
+   "text": "AT&T is at sixty percent, Coca-Cola at seventy-seven, Altria at eighty-eight.",
+   "say": "A T and T is at sixty percent, Coca-Cola at seventy-seven, Altria at eighty-eight."
+  },
+  {
+   "scene": "payout",
+   "text": "Pfizer is at two hundred forty-three percent. It paid out more than twice its trailing earnings."
+  },
+  {
+   "scene": "payout",
+   "text": "Earnings include accounting charges, though, so check the cash next."
+  },
+  {
+   "scene": "cta",
+   "text": "You can run these checks on your own stocks. ValuEdge has a free payout and coverage check, and a free plan with three shared research uses every seven days."
+  },
+  {
+   "scene": "cta",
+   "text": "The link is in the description."
+  },
+  {
+   "scene": "fcf",
+   "chapter": "Step 3: Compare the dividend with free cash flow",
+   "step": 3,
+   "text": "Step three. Compare the dividend with free cash flow."
+  },
+  {
+   "scene": "fcf",
+   "text": "Free cash flow is the cash left after running the business and investing in it. Divide it by the dividends paid."
+  },
+  {
+   "scene": "fcf",
+   "text": "Above one, the cash covers the dividend. AT&T covered it two point four times in twenty twenty-five, and Verizon one point seven.",
+   "say": "Above one, the cash covers the dividend. A T and T covered it two point four times in twenty twenty-five, and Verizon one point seven."
+  },
+  {
+   "scene": "fcf",
+   "text": "Pfizer came in at zero point nine three. Coca-Cola, at only zero point six."
+  },
+  {
+   "scene": "years",
+   "chapter": "Step 4: Look at three years, and ask why",
+   "step": 4,
+   "text": "Step four. Look at three years, and read why a number moved."
+  },
+  {
+   "scene": "years",
+   "text": "Pfizer fell short in two of the last three years, at zero point five two and zero point nine three."
+  },
+  {
+   "scene": "years",
+   "text": "Coca-Cola covered its dividend one point two times in twenty twenty-three, then dropped below one."
+  },
+  {
+   "scene": "years",
+   "text": "In twenty twenty-four it made a six billion dollar deposit with the IRS over a tax case. In twenty twenty-five it made a six point one billion dollar payment for its fairlife milk business.",
+   "say": "In twenty twenty-four it made a six billion dollar deposit with the I R S over a tax case. In twenty twenty-five it made a six point one billion dollar payment for its fairlife milk business."
+  },
+  {
+   "scene": "years",
+   "text": "Leave out the fairlife payment, and its free cash flow was eleven point four billion, about one point three times the dividend."
+  },
+  {
+   "scene": "history",
+   "chapter": "Step 5: Check the dividend history",
+   "step": 5,
+   "text": "Step five. Check the dividend history."
+  },
+  {
+   "scene": "history",
+   "text": "AT&T paid two dollars and eight cents a share each year. In twenty twenty-two, with the WarnerMedia spin-off, it cut that to one dollar eleven.",
+   "say": "A T and T paid two dollars and eight cents a share each year. In twenty twenty-two, with the Warner Media spin-off, it cut that to one dollar eleven."
+  },
+  {
+   "scene": "history",
+   "text": "That's a cut of forty-seven percent, and ValuEdge flags it."
+  },
+  {
+   "scene": "history",
+   "text": "Today its free cash flow covers the smaller dividend two point four times. A past cut is worth knowing, and a smaller dividend can be better covered."
+  },
+  {
+   "scene": "growth",
+   "chapter": "Step 6: Check growth, then recheck",
+   "step": 6,
+   "text": "Step six. Check growth, and recheck after every report."
+  },
+  {
+   "scene": "growth",
+   "text": "Over five years, Johnson and Johnson grew its dividend five point two percent a year, Coca-Cola four point five, and Pfizer two point five."
+  },
+  {
+   "scene": "growth",
+   "text": "AT&T's adjusted dividend shrank six point seven percent a year, because of the cut.",
+   "say": "A T and T's adjusted dividend shrank six point seven percent a year, because of the cut."
+  },
+  {
+   "scene": "growth",
+   "text": "Pfizer has declared forty-three cents for its next payment. A declared dividend doesn't promise the one after it, so run the checks again after each earnings report."
+  },
+  {
+   "scene": "end",
+   "chapter": "Try it yourself",
+   "text": "To check your own dividend stocks, start on the ValuEdge dividend safety page. The link is in the description."
+  },
+  {
+   "scene": "end",
+   "text": "This is research, not a recommendation, and dividends are never guaranteed."
+  }
+ ],
+ "description": "How to tell if a dividend is safe and avoid a dividend trap: check payout ratio, free cash flow and history with ValuEdge (valuedge.app).\nCheck a dividend's safety free: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six checks\n1. Treat a high yield as a question. Yield = yearly dividend / share price, so it rises when the price falls.\n2. Compare the dividend with earnings (payout ratio). Above 100% means the dividend is bigger than trailing profit.\n3. Compare the dividend with free cash flow (free cash flow / dividends paid). Above 1x, cash covers it.\n4. Look at three years, and read why a number moved before you judge it.\n5. Check the dividend history for cuts.\n6. Check dividend growth, and run the checks again after each earnings report.\n\nPrompts used\n\"Compare the dividends of KO, VZ, PFE, T, MO and JNJ. Show the payout ratio and free cash flow coverage.\"\n\"Show free cash flow coverage for Pfizer and Coca-Cola for the last three years. Why did Coca-Cola's drop?\"\n\"Has AT&T ever cut its dividend? How well is it covered now?\"\n\"How fast did each dividend grow over five years? When is Pfizer's next payment?\"\n\nData shown (ValuEdge Dividend Tracker connector, FMP data; trailing metrics as of 16 Dec 2026; annual cash flow for fiscal 2023 to 2025; retrieved 20 Dec 2026):\nTrailing yield: Pfizer 6.7%, Altria 5.6%, Verizon 5.6%, AT&T 4.7%, Coca-Cola 2.3%, Johnson & Johnson 2.1%.\nPayout ratio (dividends / trailing earnings): AT&T 60%, Verizon 71%, Coca-Cola 77%, Johnson & Johnson 79%, Altria 88%, Pfizer 243%.\nFree cash flow coverage, fiscal 2025: AT&T 2.38x, Verizon 1.71x, Johnson & Johnson 1.59x, Altria 1.30x, Pfizer 0.93x, Coca-Cola 0.60x.\nPfizer coverage 2023 / 2024 / 2025: 0.52x / 1.03x / 0.93x. Coca-Cola: 1.23x / 0.57x / 0.60x.\nCoca-Cola 2024 free cash flow ($4.7B) reflects a $6.0B deposit with the IRS over tax litigation; 2025 free cash flow ($5.3B) reflects a $6.1B fairlife contingent payment. Excluding that payment, 2025 free cash flow was $11.4B, about 1.30x dividends paid ($8.78B).\nAT&T changed its annual dividend from $2.08 to $1.11 per share with the 2022 WarnerMedia spin-off (a 47% cut). 2025 coverage: 2.38x.\nFive-year dividend growth per year (adjusted, 2020 to 2025): Johnson & Johnson 5.2%, Coca-Cola 4.5%, Altria 4.1%, Pfizer 2.5%, Verizon 1.9%, AT&T -6.7%.\nPfizer declared $0.43 on 10 Dec 2026, ex-date 22 Jan 2027, payable 5 Mar 2027.\n\nPlans checked 20 Dec 2026 on valuedge.app/pricing: Free $0 with 3 shared research uses per 7 days.\n\nSources\nCoca-Cola full year 2024 results: https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm\nCoca-Cola full year 2025 results: https://investors.coca-colacompany.com/news-events/press-releases/detail/1151/coca-cola-reports-fourth-quarter-and-full-year-2025-results\nAT&T dividend change with the WarnerMedia transaction: https://www.sec.gov/Archives/edgar/data/732717/000119312522023926/d297230dex991.htm\n\nDisclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security, and dividends are never guaranteed.\n\n#Dividends #DividendInvesting #Investing",
+ "facts": [
+  {
+   "claim": "Trailing yield (pct): PFE 6.6693, MO 5.6156, VZ 5.6127, T 4.6994, KO 2.2703, JNJ 2.0936. Payout ratio TTM (pct): PFE 242.80, MO 87.67, JNJ 79.01, KO 76.77, VZ 71.35, T 60.41. PFE flag 'Payout exceeds trailing earnings'.",
+   "sources": [
+    "seo/data/dividend-safety-6-2026-12-20.json (ValuEdge Dividend Tracker compare_dividends + analyze_dividend_safety, retrieved 2026-12-20 02:58-02:59 UTC; FMP; metrics_as_of 2026-12-16)"
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "claim": "FCF coverage (FCF / dividends paid) FY2025: T 2.3768, VZ 1.7138, JNJ 1.5910 (FY end 2025-12-28), MO 1.3037, PFE 0.9289, KO 0.6033. PFE FY2023 0.5183, FY2024 1.0340. KO FY2023 1.2257, FY2024 0.5672. KO and PFE flag 'Latest annual free cash flow below dividends paid'.",
+   "sources": [
+    "seo/data/dividend-safety-6-2026-12-20.json (ValuEdge Dividend Tracker compare_dividends + analyze_dividend_safety, retrieved 2026-12-20 02:58-02:59 UTC; FMP; metrics_as_of 2026-12-16)"
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "claim": "Coca-Cola FY2024: cash flow from operations $6.8B, free cash flow $4.7B, decreased primarily due to a $6.0B deposit made to the IRS related to ongoing tax litigation; FCF excluding the deposit $10.8B.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm"
+   ],
+   "checked": "2026-12-20 (WebFetch)"
+  },
+  {
+   "claim": "Coca-Cola FY2025: cash flow from operations $7.4B, free cash flow $5.3B, reflecting $6.1B fairlife contingent consideration payment in Q1; FCF excluding the payment $11.4B. 11.4 / 8.779 (dividends paid, connector) = 1.2986x.",
+   "sources": [
+    "https://investors.coca-colacompany.com/news-events/press-releases/detail/1151/coca-cola-reports-fourth-quarter-and-full-year-2025-results",
+    "seo/data/dividend-safety-6-2026-12-20.json (ValuEdge Dividend Tracker compare_dividends + analyze_dividend_safety, retrieved 2026-12-20 02:58-02:59 UTC; FMP; metrics_as_of 2026-12-16)"
+   ],
+   "checked": "2026-12-20 (WebFetch + arithmetic)"
+  },
+  {
+   "claim": "AT&T: expected annual dividend per share changed from $2.08 to $1.11 with the WarnerMedia spin-off / Discovery transaction (closing expected Q2 2022). 1 - 1.11/2.08 = 46.6% cut. Connector: T flag 'Annual distributions declined in at least one year', adjusted DPS 2021 1.571 -> 2023 1.11, 5y CAGR -6.71%, FY2025 coverage 2.3768.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/732717/000119312522023926/d297230dex991.htm",
+    "seo/data/dividend-safety-6-2026-12-20.json (ValuEdge Dividend Tracker compare_dividends + analyze_dividend_safety, retrieved 2026-12-20 02:58-02:59 UTC; FMP; metrics_as_of 2026-12-16)"
+   ],
+   "checked": "2026-12-20 (WebFetch + arithmetic)"
+  },
+  {
+   "claim": "5y dividend CAGR (adjusted DPS by ex-year, 2020-2025): JNJ 5.2485%, KO 4.4617%, MO 4.1173%, PFE 2.5031%, VZ 1.9451%, T -6.7112%. PFE upcoming dividend $0.43, declared 2026-12-10, ex-date 2027-01-22, payment 2027-03-05.",
+   "sources": [
+    "seo/data/dividend-safety-6-2026-12-20.json (ValuEdge Dividend Tracker compare_dividends + analyze_dividend_safety, retrieved 2026-12-20 02:58-02:59 UTC; FMP; metrics_as_of 2026-12-16)"
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "claim": "ValuEdge Free plan $0; shared stock research 3 uses per 7 days. Dividend Safety page: 'Free Payout & Coverage Check'.",
+   "sources": [
+    "https://valuedge.app/pricing",
+    "https://valuedge.app/features/dividend-safety"
+   ],
+   "checked": "2026-12-20 (WebFetch)"
+  }
+ ],
+ "research": {
+  "volumes": "NOT AVAILABLE - Ahrefs keywords-explorer-overview returned 'Insufficient plan' (HTTP 400) on 2026-12-20",
+  "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (permission prompt withdrawn, unattended run)",
+  "demand_evidence_serp_2026-12-20": {
+   "'how to tell if a dividend is safe'": [
+    "global.morningstar.com: Not All Dividend Stocks Are Safe. Here's How to Avoid Dividend Traps (en-eu, en-ca, en-gb editions)",
+    "foxbusiness.com: How to Tell if a Dividend Is Safe",
+    "ajbell.co.uk: Four ways to tell whether a dividend may be safe",
+    "fool.com: how to tell if a dividend is safe or not",
+    "ca.finance.yahoo.com: How to Identify Dividends That May Be Cut",
+    "moneyweek.com: How safe is your dividend?",
+    "kiplinger.com: Finding Safe Dividend Stocks",
+    "morningstar.com: 3 Signs of a Safe Dividend"
+   ],
+   "'dividend safety payout ratio free cash flow check'": [
+    "simplysafedividends.com: Dividend Safety Scores (a paid product built on this query)",
+    "daveahern.substack.com: How to Evaluate Dividend Safety Using Financial Statements",
+    "fool.com: heres what safe dividend stocks all have in common"
+   ]
+  },
+  "why_this_topic": "Many publishers (Morningstar in three editions, Fox Business, Motley Fool, AJ Bell, Kiplinger, MoneyWeek) target the same question and a paid product sells dividend safety scores, so demand is sustained and commercial. No library entry covers dividends; ValuEdge has a dividend safety connector and a dividend safety feature page, so the demo is real data and the CTA is direct. It was the scored next candidate in the 2026-12-19 run.",
+  "serp_gap": "Top results list rules (payout ratio, FCF, debt) without running them on dated numbers. None shows that a one-year FCF shortfall can be a one-off (Coca-Cola 2025: $6.1B fairlife payment, 1.30x without it) next to a repeated one (Pfizer below 1x in 2 of 3 years), or that a past cut can leave a better-covered dividend (AT&T 2.38x).",
+  "candidates_scored": [
+   "how to tell if a dividend is safe (chosen: SERP depth, commercial product exists, connector + feature page)",
+   "how to calculate margin of safety (mixed accounting break-even intent; skipped again)",
+   "dividend trap (folded in as secondary query)"
+  ],
+  "competitor_urls": [
+   "https://global.morningstar.com/en-eu/stocks/not-all-dividend-stocks-are-safe-heres-how-avoid-dividend-traps",
+   "https://www.foxbusiness.com/markets/how-to-tell-if-a-dividend-is-safe",
+   "https://www.ajbell.co.uk/news/four-ways-tell-whether-dividend-may-be-safe",
+   "https://simplysafedividends.com/dividend-safety-scores"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+How to tell if a dividend is safe and avoid a dividend trap: check payout ratio, free cash flow and history with ValuEdge (valuedge.app).
+Check a dividend's safety free: https://valuedge.app/features/dividend-safety?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-20-dividend-safe
+
+Chapters
+0:00 Why a high yield can fool you
+0:18 The short answer
+0:37 Step 1: Treat a high yield as a question
+0:59 Step 2: Compare the dividend with earnings
+1:37 Step 3: Compare the dividend with free cash flow
+2:02 Step 4: Look at three years, and ask why
+2:39 Step 5: Check the dividend history
+3:05 Step 6: Check growth, then recheck
+3:34 Try it yourself
+
+The six checks
+1. Treat a high yield as a question. Yield = yearly dividend / share price, so it rises when the price falls.
+2. Compare the dividend with earnings (payout ratio). Above 100% means the dividend is bigger than trailing profit.
+3. Compare the dividend with free cash flow (free cash flow / dividends paid). Above 1x, cash covers it.
+4. Look at three years, and read why a number moved before you judge it.
+5. Check the dividend history for cuts.
+6. Check dividend growth, and run the checks again after each earnings report.
+
+Prompts used
+"Compare the dividends of KO, VZ, PFE, T, MO and JNJ. Show the payout ratio and free cash flow coverage."
+"Show free cash flow coverage for Pfizer and Coca-Cola for the last three years. Why did Coca-Cola's drop?"
+"Has AT&T ever cut its dividend? How well is it covered now?"
+"How fast did each dividend grow over five years? When is Pfizer's next payment?"
+
+Data shown (ValuEdge Dividend Tracker connector, FMP data; trailing metrics as of 16 Dec 2026; annual cash flow for fiscal 2023 to 2025; retrieved 20 Dec 2026):
+Trailing yield: Pfizer 6.7%, Altria 5.6%, Verizon 5.6%, AT&T 4.7%, Coca-Cola 2.3%, Johnson & Johnson 2.1%.
+Payout ratio (dividends / trailing earnings): AT&T 60%, Verizon 71%, Coca-Cola 77%, Johnson & Johnson 79%, Altria 88%, Pfizer 243%.
+Free cash flow coverage, fiscal 2025: AT&T 2.38x, Verizon 1.71x, Johnson & Johnson 1.59x, Altria 1.30x, Pfizer 0.93x, Coca-Cola 0.60x.
+Pfizer coverage 2023 / 2024 / 2025: 0.52x / 1.03x / 0.93x. Coca-Cola: 1.23x / 0.57x / 0.60x.
+Coca-Cola 2024 free cash flow ($4.7B) reflects a $6.0B deposit with the IRS over tax litigation; 2025 free cash flow ($5.3B) reflects a $6.1B fairlife contingent payment. Excluding that payment, 2025 free cash flow was $11.4B, about 1.30x dividends paid ($8.78B).
+AT&T changed its annual dividend from $2.08 to $1.11 per share with the 2022 WarnerMedia spin-off (a 47% cut). 2025 coverage: 2.38x.
+Five-year dividend growth per year (adjusted, 2020 to 2025): Johnson & Johnson 5.2%, Coca-Cola 4.5%, Altria 4.1%, Pfizer 2.5%, Verizon 1.9%, AT&T -6.7%.
+Pfizer declared $0.43 on 10 Dec 2026, ex-date 22 Jan 2027, payable 5 Mar 2027.
+
+Plans checked 20 Dec 2026 on valuedge.app/pricing: Free $0 with 3 shared research uses per 7 days.
+
+Sources
+Coca-Cola full year 2024 results: https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm
+Coca-Cola full year 2025 results: https://investors.coca-colacompany.com/news-events/press-releases/detail/1151/coca-cola-reports-fourth-quarter-and-full-year-2025-results
+AT&T dividend change with the WarnerMedia transaction: https://www.sec.gov/Archives/edgar/data/732717/000119312522023926/d297230dex991.htm
+
+Disclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security, and dividends are never guaranteed.
+
+#Dividends #DividendInvesting #Investing

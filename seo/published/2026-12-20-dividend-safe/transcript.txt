@@ -1,0 +1,69 @@
+Before you trust a 6.7% yield, check this: Pfizer paid out 243% of its profit. What's the risk?
+
+I pulled these numbers with valuedge dot app, the tool we make, and I'd start there. Here's how to tell if a dividend is safe, in six checks.
+
+The short answer: to tell if a dividend is safe, check whether the company earns, and brings in as cash, more than it pays out.
+
+Compare the dividend with earnings, then with free cash flow, over at least three years, and look at its history.
+
+ValuEdge runs these checks on dated data, and you can do them by hand too.
+
+Step one. Treat a high yield as a question.
+
+Yield is the yearly dividend divided by the share price, so it goes up when the price falls.
+
+Of six well known dividend payers, Pfizer has the highest trailing yield, six point seven percent. Coca-Cola is at two point three.
+
+A high yield can mean the market doubts the payout, so check what pays for it.
+
+Step two. Compare the dividend with earnings.
+
+The payout ratio is dividends divided by earnings. Under one hundred percent, profit covers the dividend.
+
+AT&T is at sixty percent, Coca-Cola at seventy-seven, Altria at eighty-eight.
+
+Pfizer is at two hundred forty-three percent. It paid out more than twice its trailing earnings.
+
+Earnings include accounting charges, though, so check the cash next.
+
+You can run these checks on your own stocks. ValuEdge has a free payout and coverage check, and a free plan with three shared research uses every seven days.
+
+The link is in the description.
+
+Step three. Compare the dividend with free cash flow.
+
+Free cash flow is the cash left after running the business and investing in it. Divide it by the dividends paid.
+
+Above one, the cash covers the dividend. AT&T covered it two point four times in twenty twenty-five, and Verizon one point seven.
+
+Pfizer came in at zero point nine three. Coca-Cola, at only zero point six.
+
+Step four. Look at three years, and read why a number moved.
+
+Pfizer fell short in two of the last three years, at zero point five two and zero point nine three.
+
+Coca-Cola covered its dividend one point two times in twenty twenty-three, then dropped below one.
+
+In twenty twenty-four it made a six billion dollar deposit with the IRS over a tax case. In twenty twenty-five it made a six point one billion dollar payment for its fairlife milk business.
+
+Leave out the fairlife payment, and its free cash flow was eleven point four billion, about one point three times the dividend.
+
+Step five. Check the dividend history.
+
+AT&T paid two dollars and eight cents a share each year. In twenty twenty-two, with the WarnerMedia spin-off, it cut that to one dollar eleven.
+
+That's a cut of forty-seven percent, and ValuEdge flags it.
+
+Today its free cash flow covers the smaller dividend two point four times. A past cut is worth knowing, and a smaller dividend can be better covered.
+
+Step six. Check growth, and recheck after every report.
+
+Over five years, Johnson and Johnson grew its dividend five point two percent a year, Coca-Cola four point five, and Pfizer two point five.
+
+AT&T's adjusted dividend shrank six point seven percent a year, because of the cut.
+
+Pfizer has declared forty-three cents for its next payment. A declared dividend doesn't promise the one after it, so run the checks again after each earnings report.
+
+To check your own dividend stocks, start on the ValuEdge dividend safety page. The link is in the description.
+
+This is research, not a recommendation, and dividends are never guaranteed.

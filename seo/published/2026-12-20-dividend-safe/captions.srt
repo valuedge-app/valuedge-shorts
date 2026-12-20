@@ -1,0 +1,460 @@
+1
+00:00:01,150 --> 00:00:04,940
+Before you trust a 6.7% yield, check this:
+
+2
+00:00:04,800 --> 00:00:07,995
+Pfizer paid out 243% of its profit.
+
+3
+00:00:07,855 --> 00:00:09,478
+What's the risk?
+
+4
+00:00:09,918 --> 00:00:12,772
+I pulled these numbers with valuedge dot app,
+
+5
+00:00:12,632 --> 00:00:13,834
+the tool we make,
+
+6
+00:00:13,694 --> 00:00:15,073
+and I'd start there.
+
+7
+00:00:14,933 --> 00:00:16,370
+Here's how to tell if
+
+8
+00:00:16,230 --> 00:00:17,550
+a dividend is safe,
+
+9
+00:00:17,410 --> 00:00:18,475
+in six checks.
+
+10
+00:00:18,715 --> 00:00:19,883
+The short answer:
+
+11
+00:00:19,743 --> 00:00:21,653
+to tell if a dividend is safe,
+
+12
+00:00:21,513 --> 00:00:23,537
+check whether the company earns,
+
+13
+00:00:23,397 --> 00:00:24,850
+and brings in as cash,
+
+14
+00:00:24,710 --> 00:00:26,203
+more than it pays out.
+
+15
+00:00:26,443 --> 00:00:28,450
+Compare the dividend with earnings,
+
+16
+00:00:28,310 --> 00:00:29,799
+then with free cash flow,
+
+17
+00:00:29,659 --> 00:00:31,199
+over at least three years,
+
+18
+00:00:31,059 --> 00:00:32,535
+and look at its history.
+
+19
+00:00:32,775 --> 00:00:35,464
+ValuEdge runs these checks on dated data,
+
+20
+00:00:35,324 --> 00:00:37,506
+and you can do them by hand too.
+
+21
+00:00:37,746 --> 00:00:39,153
+Step one. Treat a high
+
+22
+00:00:39,013 --> 00:00:40,349
+yield as a question.
+
+23
+00:00:40,589 --> 00:00:42,383
+Yield is the yearly dividend
+
+24
+00:00:42,243 --> 00:00:43,980
+divided by the share price,
+
+25
+00:00:43,840 --> 00:00:46,073
+so it goes up when the price falls.
+
+26
+00:00:46,313 --> 00:00:48,646
+Of six well known dividend payers,
+
+27
+00:00:48,506 --> 00:00:51,090
+Pfizer has the highest trailing yield,
+
+28
+00:00:50,950 --> 00:00:52,657
+six point seven percent.
+
+29
+00:00:52,517 --> 00:00:54,765
+Coca-Cola is at two point three.
+
+30
+00:00:55,005 --> 00:00:56,263
+A high yield can mean
+
+31
+00:00:56,123 --> 00:00:57,789
+the market doubts the payout,
+
+32
+00:00:57,649 --> 00:01:00,135
+so check what pays for it. Step two.
+
+33
+00:00:59,995 --> 00:01:02,166
+Compare the dividend with earnings.
+
+34
+00:01:02,406 --> 00:01:05,733
+The payout ratio is dividends divided by earnings.
+
+35
+00:01:05,593 --> 00:01:07,421
+Under one hundred percent,
+
+36
+00:01:07,281 --> 00:01:09,210
+profit covers the dividend.
+
+37
+00:01:09,450 --> 00:01:11,389
+AT&T is at sixty percent,
+
+38
+00:01:11,249 --> 00:01:13,325
+Coca-Cola at seventy-seven,
+
+39
+00:01:13,185 --> 00:01:15,025
+Altria at eighty-eight.
+
+40
+00:01:15,265 --> 00:01:18,014
+Pfizer is at two hundred forty-three percent.
+
+41
+00:01:17,874 --> 00:01:19,262
+It paid out more than
+
+42
+00:01:19,122 --> 00:01:20,947
+twice its trailing earnings.
+
+43
+00:01:21,187 --> 00:01:23,938
+Earnings include accounting charges, though,
+
+44
+00:01:23,798 --> 00:01:25,371
+so check the cash next.
+
+45
+00:01:25,611 --> 00:01:27,234
+You can run these checks
+
+46
+00:01:27,094 --> 00:01:28,420
+on your own stocks.
+
+47
+00:01:28,280 --> 00:01:31,208
+ValuEdge has a free payout and coverage check,
+
+48
+00:01:31,068 --> 00:01:32,809
+and a free plan with three
+
+49
+00:01:32,669 --> 00:01:35,162
+shared research uses every seven days.
+
+50
+00:01:35,402 --> 00:01:38,174
+The link is in the description. Step three.
+
+51
+00:01:38,034 --> 00:01:40,492
+Compare the dividend with free cash flow.
+
+52
+00:01:40,732 --> 00:01:43,056
+Free cash flow is the cash left after
+
+53
+00:01:42,916 --> 00:01:45,470
+running the business and investing in it.
+
+54
+00:01:45,330 --> 00:01:48,532
+Divide it by the dividends paid. Above one,
+
+55
+00:01:48,392 --> 00:01:50,566
+the cash covers the dividend.
+
+56
+00:01:50,426 --> 00:01:52,329
+AT&T covered it two point
+
+57
+00:01:52,189 --> 00:01:54,635
+four times in twenty twenty-five,
+
+58
+00:01:54,495 --> 00:01:56,641
+and Verizon one point seven.
+
+59
+00:01:56,881 --> 00:01:58,612
+Pfizer came in at zero
+
+60
+00:01:58,472 --> 00:02:00,617
+point nine three. Coca-Cola,
+
+61
+00:02:00,477 --> 00:02:03,295
+at only zero point six. Step four.
+
+62
+00:02:03,155 --> 00:02:04,437
+Look at three years,
+
+63
+00:02:04,297 --> 00:02:06,054
+and read why a number moved.
+
+64
+00:02:06,294 --> 00:02:07,948
+Pfizer fell short in two
+
+65
+00:02:07,808 --> 00:02:09,462
+of the last three years,
+
+66
+00:02:09,322 --> 00:02:10,854
+at zero point five two
+
+67
+00:02:10,714 --> 00:02:12,529
+and zero point nine three.
+
+68
+00:02:12,769 --> 00:02:15,413
+Coca-Cola covered its dividend one point
+
+69
+00:02:15,273 --> 00:02:17,490
+two times in twenty twenty-three,
+
+70
+00:02:17,350 --> 00:02:18,996
+then dropped below one.
+
+71
+00:02:19,236 --> 00:02:21,417
+In twenty twenty-four it made a
+
+72
+00:02:21,277 --> 00:02:23,712
+six billion dollar deposit with the
+
+73
+00:02:23,572 --> 00:02:25,051
+IRS over a tax case.
+
+74
+00:02:24,911 --> 00:02:27,091
+In twenty twenty-five it made a
+
+75
+00:02:26,951 --> 00:02:29,450
+six point one billion dollar payment
+
+76
+00:02:29,310 --> 00:02:31,531
+for its fairlife milk business.
+
+77
+00:02:31,771 --> 00:02:33,790
+Leave out the fairlife payment,
+
+78
+00:02:33,650 --> 00:02:35,140
+and its free cash flow
+
+79
+00:02:35,000 --> 00:02:36,960
+was eleven point four billion,
+
+80
+00:02:36,820 --> 00:02:38,604
+about one point three times
+
+81
+00:02:38,464 --> 00:02:40,487
+the dividend. Step five.
+
+82
+00:02:40,347 --> 00:02:42,158
+Check the dividend history.
+
+83
+00:02:42,398 --> 00:02:44,546
+AT&T paid two dollars and eight
+
+84
+00:02:44,406 --> 00:02:46,116
+cents a share each year.
+
+85
+00:02:45,976 --> 00:02:47,497
+In twenty twenty-two,
+
+86
+00:02:47,357 --> 00:02:49,443
+with the WarnerMedia spin-off,
+
+87
+00:02:49,303 --> 00:02:51,618
+it cut that to one dollar eleven.
+
+88
+00:02:51,858 --> 00:02:54,080
+That's a cut of forty-seven percent,
+
+89
+00:02:53,940 --> 00:02:55,415
+and ValuEdge flags it.
+
+90
+00:02:55,655 --> 00:02:57,996
+Today its free cash flow covers the
+
+91
+00:02:57,856 --> 00:03:00,381
+smaller dividend two point four times.
+
+92
+00:03:00,241 --> 00:03:02,155
+A past cut is worth knowing,
+
+93
+00:03:02,015 --> 00:03:05,008
+and a smaller dividend can be better covered.
+
+94
+00:03:05,248 --> 00:03:06,881
+Step six. Check growth,
+
+95
+00:03:06,741 --> 00:03:08,911
+and recheck after every report.
+
+96
+00:03:09,151 --> 00:03:10,378
+Over five years,
+
+97
+00:03:10,238 --> 00:03:12,809
+Johnson and Johnson grew its dividend
+
+98
+00:03:12,669 --> 00:03:14,791
+five point two percent a year,
+
+99
+00:03:14,651 --> 00:03:16,518
+Coca-Cola four point five,
+
+100
+00:03:16,378 --> 00:03:18,284
+and Pfizer two point five.
+
+101
+00:03:18,525 --> 00:03:21,030
+AT&T's adjusted dividend shrank six
+
+102
+00:03:20,890 --> 00:03:22,869
+point seven percent a year,
+
+103
+00:03:22,729 --> 00:03:24,223
+because of the cut.
+
+104
+00:03:24,463 --> 00:03:26,815
+Pfizer has declared forty-three cents
+
+105
+00:03:26,675 --> 00:03:28,096
+for its next payment.
+
+106
+00:03:27,956 --> 00:03:30,191
+A declared dividend doesn't promise
+
+107
+00:03:30,051 --> 00:03:31,239
+the one after it,
+
+108
+00:03:31,099 --> 00:03:32,636
+so run the checks again
+
+109
+00:03:32,496 --> 00:03:34,305
+after each earnings report.
+
+110
+00:03:34,545 --> 00:03:36,859
+To check your own dividend stocks,
+
+111
+00:03:36,719 --> 00:03:39,593
+start on the ValuEdge dividend safety page.
+
+112
+00:03:39,453 --> 00:03:41,620
+The link is in the description.
+
+113
+00:03:41,860 --> 00:03:43,041
+This is research,
+
+114
+00:03:42,901 --> 00:03:44,313
+not a recommendation,
+
+115
+00:03:44,173 --> 00:03:46,434
+and dividends are never guaranteed.
+
