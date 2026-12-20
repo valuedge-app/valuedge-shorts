@@ -4,5 +4,12 @@
   "slug": "2026-11-19-0943",
   "story": "Panic of 1792: William Duer's borrowed-money collapse and the Buttonwood Agreement two months later",
   "theme": "leverage / birth of the NYSE"
+ },
+ {
+  "started": "2026-12-20T17:50:00+02:00",
+  "slug": "2026-12-20-1744",
+  "story": "October 2008: the worst week in Dow/S&P history (6-10 Oct) followed on Monday 13 Oct by the best day since 1933; best days cluster next to the worst (missing the best days data)",
+  "theme": "market timing / panic selling misses the rebound (best days follow the worst)",
+  "theme_kind": "market"
  }
 ]
