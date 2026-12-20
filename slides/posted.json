@@ -285,12 +285,13 @@
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:34Z",
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-06/2026-12-06-nyseseat/slide-01.jpg",
   "stats": {
-   "views": 137,
+   "views": 139,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.21,
-   "updated": "2026-12-18T04:43:24.789Z"
+   "reach": 133,
+   "avg_watch_s": 3.19,
+   "updated": "2026-12-20T02:45:53.388Z"
   }
  },
  {
@@ -354,8 +355,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
+   "reach": 138,
    "avg_watch_s": 2.85,
-   "updated": "2026-12-18T04:43:24.789Z"
+   "updated": "2026-12-20T02:45:53.388Z"
   }
  },
  {
@@ -424,8 +426,9 @@
    "reactions": 3,
    "comments": 0,
    "shares": 0,
+   "reach": 132,
    "avg_watch_s": 4.29,
-   "updated": "2026-12-18T04:43:24.789Z"
+   "updated": "2026-12-20T02:45:53.388Z"
   }
  },
  {
@@ -542,8 +545,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 38.22,
-   "updated": "2026-12-18T04:43:24.789Z"
+   "reach": 114,
+   "avg_watch_s": 28.55,
+   "updated": "2026-12-20T18:24:11.154Z"
   }
  },
  {
@@ -629,8 +633,9 @@
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 12.53,
-   "updated": "2026-12-18T04:43:24.789Z"
+   "reach": 113,
+   "avg_watch_s": 10.74,
+   "updated": "2026-12-20T18:24:11.058Z"
   }
  },
  {
@@ -714,8 +719,9 @@
    "reactions": 2,
    "comments": 0,
    "shares": 0,
+   "reach": 312,
    "avg_watch_s": 8.67,
-   "updated": "2026-12-18T04:43:24.789Z"
+   "updated": "2026-12-20T18:24:11.109Z"
   }
  },
  {
@@ -795,8 +801,9 @@
    "reactions": 1,
    "comments": 0,
    "shares": 0,
+   "reach": 312,
    "avg_watch_s": 4.37,
-   "updated": "2026-12-18T04:43:24.788Z"
+   "updated": "2026-12-20T18:24:11.132Z"
   },
   "stats_read_note": "2026-12-12 run: slideshows 2-14 days old all 113-157 views, 0 comments; top 3 by views lumpsum 157 & bestdays 156 (both myth vs. data, hook about the viewer's own behaviour) and templeton 143 (step story); bottom 3 groner 113, zerostocks 114 (ranked list), dow12 121 (then vs. now). Step stories get the most likes (janitor 5, templeton 3)."
  },
@@ -868,8 +875,9 @@
    "reactions": 1,
    "comments": 0,
    "shares": 0,
+   "reach": 114,
    "avg_watch_s": 3.9,
-   "updated": "2026-12-18T04:43:24.788Z"
+   "updated": "2026-12-20T18:24:11.066Z"
   }
  },
  {
@@ -947,8 +955,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
+   "reach": 137,
    "avg_watch_s": 2.52,
-   "updated": "2026-12-18T04:43:24.788Z"
+   "updated": "2026-12-20T18:24:11.082Z"
   }
  },
  {
@@ -1013,8 +1022,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
+   "reach": 142,
    "avg_watch_s": 4.62,
-   "updated": "2026-12-18T04:43:24.788Z"
+   "updated": "2026-12-20T18:24:11.044Z"
   }
  },
  {
@@ -1099,21 +1109,22 @@
   "set": "1970s brokerage branch customer room (walnut panels, orange carpet, quote board, orange waiting chairs, wall clock); character Walt, ages dark->grey->white",
   "stats_note_2026-12-16": "TikTok views 2-14 days (Buffer, updated 2026-12-16): top santa 312, brkdips 312, lumpsum 157 (famous market names/moments + a yes/no question); bottom groner 113, zerostocks 114, spiva 115 (less-known names/terms; hooks opening on a year or a quote). Avg watch mostly 3-8 s; zerostocks 38 s avg but few views.",
   "stats": {
-   "views": 233,
+   "views": 259,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 5.78,
-   "updated": "2026-12-18T04:43:24.788Z"
+   "reach": 227,
+   "avg_watch_s": 5.62,
+   "updated": "2026-12-20T18:24:11.078Z"
   },
   "stats_instagram": {
    "views": 2,
-   "reach": 1,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-18T13:03:56.458Z"
+   "reach": 1,
+   "updated": "2026-12-20T13:04:17.231Z"
   }
  },
  {
@@ -1191,6 +1202,112 @@
   "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:31Z",
   "published_at": "2026-12-18T18:29:45Z",
   "set": "backyard spring garden: raised flower bed (winners, green + stake) and wilted weed bed (losers, red - stake), white fence, harvest basket; Nell the gardener in green jacket and mustard cap; snow for December",
-  "stats_note_2026-12-18": "TikTok views (Buffer, updated 2026-12-18 04:43Z): top 3 santa 312, brkdips 312, dow1000 233 — famous market names (Santa rally, Berkshire, the Dow) + a myth/'be honest' or hold-through question, two of them after the 8-word no-date-first rule; bottom 3 groner 113, zerostocks 114, spiva 115 — hooks opening with a year, a number or a quote, less-known names (though groner/zerostocks had the longest watch times). Instagram carousel dow1000: 2 views. No slideshow had a comment."
+  "stats_note_2026-12-18": "TikTok views (Buffer, updated 2026-12-18 04:43Z): top 3 santa 312, brkdips 312, dow1000 233 — famous market names (Santa rally, Berkshire, the Dow) + a myth/'be honest' or hold-through question, two of them after the 8-word no-date-first rule; bottom 3 groner 113, zerostocks 114, spiva 115 — hooks opening with a year, a number or a quote, less-known names (though groner/zerostocks had the longest watch times). Instagram carousel dow1000: 2 views. No slideshow had a comment.",
+  "stats": {
+   "views": 161,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "reach": 91,
+   "avg_watch_s": 2.64,
+   "updated": "2026-12-20T18:24:11.079Z"
+  },
+  "stats_instagram": {
+   "views": 9,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 2,
+   "updated": "2026-12-20T13:04:17.229Z"
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "2026-12-20-giantdrops",
+  "title": "Amazon and Nvidia crashes: Nvidia -85% 2007-08 (record back 2016), -90% in 2002 (record back late 2006); Amazon -94% 1999-2001 ($113 to $6), 1999 record beaten Oct 2009",
+  "format": "ranked list with numbers",
+  "hook": "amazon and nvidia:\nthe crashes nobody\nremembers",
+  "slides": [
+   "amazon and nvidia:\nthe crashes nobody\nremembers",
+   "nvidia, 2007 to 2008:\ndown 85%.\nnext record: 2016",
+   "nvidia, 2002:\ndown 90% in 9 months.\nnext record: late 2006",
+   "amazon, 1999 to 2001:\ndown 94%.\nabout $113 to $6",
+   "amazon's 1999 record\nwasn't beaten until\noctober 2009",
+   "your stock is down 90%.\nhold or sell?"
+  ],
+  "caption": "Amazon and Nvidia stock crashes: Nvidia fell 85% in 2007-08 and didn't set a new record until 2016; it fell 90% in nine months of 2002 and needed until late 2006; Amazon fell 94% from December 1999 to September 2001 (about $113 to $6) and didn't beat its 1999 record until October 2009.\nDeclines are peak-to-trough closing prices, split-adjusted ($113 and $6 are Amazon's unadjusted 1999 high and 2001 low); before dividends. Past data, not a prediction, and not a recommendation to buy, hold or sell any stock.\nYour stock is down 90%. Hold or sell?\n\n#stockmarkethistory #longterminvesting #stockmarketcrash\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "Amazon and Nvidia stock crashes: -85%, -90%, -94% before new records",
+  "facts": [
+   {
+    "claim": "Nvidia fell about 85% from its October 2007 record close to its November 2008 low",
+    "sources": [
+     "https://chartinglens.com/blog/nvidia-stock-drawdowns-history: peak Oct 17 2007, trough Nov 20 2008, -85.1% (split-adjusted closes)",
+     "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03: Oct 2007 peak, Nvidia fell -85%",
+     "https://blofin.com/academy/education/nvdax/nvidia-stock-price-history-and-cycles: financial crisis took the stock down 84% peak to trough (FAQ: roughly 85%)"
+    ]
+   },
+   {
+    "claim": "Nvidia's next record close after the 2007 peak came in 2016 (May 2016)",
+    "sources": [
+     "https://chartinglens.com/blog/nvidia-stock-drawdowns-history: recovery date May 13 2016",
+     "https://www.trefis.com/articles/630387/can-you-wait-years-for-nvidia-to-recover/2026-12-02: 'After January 2008 the wait ran to May 2016, more than eight years'",
+     "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03: 102.9 months to regain the Oct 2007 record"
+    ]
+   },
+   {
+    "claim": "Nvidia fell about 90% in 2002, from its Jan 3 2002 record close to its Oct 9 2002 low (9 months)",
+    "sources": [
+     "https://chartinglens.com/blog/nvidia-stock-drawdowns-history: peak Jan 3 2002, trough Oct 9 2002, -89.7%",
+     "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03: Jan 2002 peak, -90% from record close to low",
+     "https://247wallst.com/personal-finance/2026/05/04/nvidias-stock-plunged-90-twice-before-becoming-most-valuable-company/: the stock 'went down 90% twice' in its first 15 years as a public company"
+    ]
+   },
+   {
+    "claim": "Nvidia's next record close after Jan 2002 came in November 2006 (late 2006)",
+    "sources": [
+     "https://chartinglens.com/blog/nvidia-stock-drawdowns-history: recovery date Nov 13 2006",
+     "https://www.trefis.com/articles/630387/can-you-wait-years-for-nvidia-to-recover/2026-12-02: 'didn't close above its old record until November 2006'",
+     "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03: 58.3 months to regain the Jan 2002 record"
+    ]
+   },
+   {
+    "claim": "Amazon fell about 94% from Dec 1999 to Sep 2001; unadjusted about $113 to $6",
+    "sources": [
+     "https://blofin.com/academy/education/amznx/amazon-stock-price-history-and-cycles: split-adjusted close $5.33 (Dec 10 1999) to $0.30 (Sep 28 2001), -94.4%; annual-report Nasdaq high $113.00 (Q4 1999) and low $5.97 (Q3 2001), -94.7%",
+     "https://benzinga.com/tech/25/05/45426247/...: stock went 'from $113 to $6', 'cratered by about 94%'",
+     "https://www.cnbc.com/2018/12/18/dotcom-bubble-amazon-stock-lost-more-than-90percent-long-term-investors-still-got-rich.html: lost more than 90 percent of its value in two years"
+    ]
+   },
+   {
+    "claim": "Amazon's December 1999 record close was not beaten until October 2009 (Oct 23 2009)",
+    "sources": [
+     "https://money.cnn.com/2009/10/23/news/companies/Amazon/ (CNNMoney, Oct 23 2009): closed up 27% to 118.49, 'shattering the previous high of $106.68 from December 1999'",
+     "https://blofin.com/academy/education/amznx/amazon-stock-price-history-and-cycles: 'The close did not pass its December 1999 record until October 23, 2009'"
+    ]
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/slide-06.jpg"
+  ],
+  "media_instagram": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/ig/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/ig/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/ig/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/ig/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/ig/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-20/2026-12-20-giantdrops/ig/slide-06.jpg"
+  ],
+  "status": "error: Buffer TikTok photo post failed at creation (2026-12-20T18:34Z): 'TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue'; 6 images attached; not retried, Instagram not posted (run stopped per playbook)",
+  "buffer_post_id": "6b281fa5544619e1602c70de",
+  "instagram_post_id": null,
+  "instagram_status": "not posted (run stopped after the TikTok error)",
+  "set": "tinkerer's garage workshop at night: concrete walls/floor, workbench with monitor showing the price path, pegboard, cardboard boxes, hanging work lamp, hourglass; Dee in red flannel and teal beanie",
+  "stats_note_2026-12-20": "TikTok views (Buffer, updated 2026-12-20 18:24Z): top 3 santa 312, brkdips 312, dow1000 259 - famous market names on slide 1; bottom 3 groner 113, zerostocks 114, spiva 115 - lesser-known names/a study/a year-first hook. Instagram carousels: dow1000 2 views, winners 9. No slideshow comments."
  }
 ]
