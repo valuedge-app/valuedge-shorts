@@ -1,0 +1,141 @@
+{
+ "slug": "2026-12-21-0944",
+ "title": "Right About Radio",
+ "film": true,
+ "seed": 29,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Tune-In Tony (the investor 'you'), the neighbours, the scalper, the band and all sets, signs and props are invented cartoon illustrations; no real person is shown and no company logo is drawn. Facts come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "Investors were right about radio. They still lost ninety-eight percent."
+  },
+  {
+   "text": "It's nineteen twenty-nine. You're Tune-In Tony."
+  },
+  {
+   "text": "A wooden box starts talking, and the whole street squeezes in."
+  },
+  {
+   "text": "Radio's hottest stock, RCA, is up about two hundredfold."
+  },
+  {
+   "text": "It's never paid a dividend. You buy the very top."
+  },
+  {
+   "text": "Then the crash. A hundred and fourteen dollars becomes less than three."
+  },
+  {
+   "text": "So was radio just a fad?"
+  },
+  {
+   "text": "Nope. By nineteen forty, four in five homes had one."
+  },
+  {
+   "text": "You see, it's a scalped concert ticket. The band's brilliant. You still overpaid."
+  },
+  {
+   "text": "The future came. You'd just paid for it decades early."
+  },
+  {
+   "text": "Your shares broke even in the nineteen sixties."
+  },
+  {
+   "text": "But in nineteen thirty-seven, shareholders got their first dividend.",
+   "twist": true
+  },
+  {
+   "text": "Twenty cents.",
+   "finale": true
+  },
+  {
+   "text": "Would you have held on? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "RCA fell from 114.75 (September 1929, after the 5-for-1 split of March 1929; about $549-574 pre-split) to 2.50-2.625 in May 1932, about -98%",
+   "sources": [
+    "https://www.globalfinancialdata.com/rca-and-the-roaring-twenties",
+    "https://time.com/archive/6757638/business-surprised-stockholders/",
+    "https://entelechy26.substack.com/p/ai-is-not-the-first-bubble-radio",
+    "https://www.sup.org/books/economics-and-finance/bubbles-and-crashes/excerpt/chapter-1-excerpt"
+   ]
+  },
+  {
+   "claim": "RCA rose about 200-fold in the 1920s up to 1929",
+   "sources": [
+    "https://www.globalfinancialdata.com/rca-and-the-roaring-twenties",
+    "https://www.theabsolutesound.com/articles/a-brief-history-of-rca-tech-darling-1920-1970/",
+    "https://bullionvault.com/gold-news/history/ai-radio-bubble-deepseek-013020251"
+   ]
+  },
+  {
+   "claim": "Peak P/E about 72-73 times earnings (on screen only)",
+   "sources": [
+    "https://bullionvault.com/gold-news/history/ai-radio-bubble-deepseek-013020251",
+    "https://www.gold-eagle.com/article/aol-rca-and-shape-history"
+   ]
+  },
+  {
+   "claim": "RCA had never paid a dividend on its common stock by 1929",
+   "sources": [
+    "https://worldradiohistory.com/Archive-Station-Albums/Networks/NBC-Annual-Reports/RCA-Annual-Report-1929.pdf",
+    "https://www.nber.org/system/files/working_papers/w3612/w3612.pdf",
+    "https://www.gold-eagle.com/article/aol-rca-and-shape-history"
+   ]
+  },
+  {
+   "claim": "Radio homes: 40.3% of households in 1930, about 83% in 1940 (four in five)",
+   "sources": [
+    "https://census.gov/about/history/stories/monthly/2023/september-2023.html",
+    "https://www.apmreports.org/episode/2014/11/10/radio-the-internet-of-the-1930s"
+   ]
+  },
+  {
+   "claim": "The share price did not return to its 1929 high until the (mid) 1960s",
+   "sources": [
+    "https://www.sup.org/books/economics-and-finance/bubbles-and-crashes/excerpt/chapter-1-excerpt",
+    "https://www.gold-eagle.com/article/aol-rca-and-shape-history",
+    "https://entelechy26.substack.com/p/ai-is-not-the-first-bubble-radio"
+   ]
+  },
+  {
+   "claim": "First common dividend in the company's 19-year history declared November 1937: 20 cents a share ($2,770,683)",
+   "sources": [
+    "https://time.com/archive/6757638/business-surprised-stockholders/",
+    "https://www.worldradiohistory.com/Archive-Station-Albums/Networks/NBC-Annual-Reports/RCA-Annual-Report-1937.pdf"
+   ]
+  }
+ ],
+ "caption": "Investors were right about radio. They still lost 98%.\nRCA was the hot tech stock of the 1920s: up about 200-fold, over 70 times earnings, no dividend. It fell from about $114 in 1929 to under $3 in 1932. By 1940 more than 80% of U.S. homes had a radio, but the shares didn't get back to their 1929 high until the 1960s. The first common dividend, in 1937: 20 cents.\n#investing #stockmarkethistory #1929 #valuation #longterminvesting\nWould you have held on? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Everyone Was Right About Radio. RCA Investors Still Lost 98%.",
+ "sources": [
+  "https://bullionvault.com/gold-news/history/ai-radio-bubble-deepseek-013020251",
+  "https://census.gov/about/history/stories/monthly/2023/september-2023.html",
+  "https://entelechy26.substack.com/p/ai-is-not-the-first-bubble-radio",
+  "https://time.com/archive/6757638/business-surprised-stockholders/",
+  "https://worldradiohistory.com/Archive-Station-Albums/Networks/NBC-Annual-Reports/RCA-Annual-Report-1929.pdf",
+  "https://www.apmreports.org/episode/2014/11/10/radio-the-internet-of-the-1930s",
+  "https://www.globalfinancialdata.com/rca-and-the-roaring-twenties",
+  "https://www.gold-eagle.com/article/aol-rca-and-shape-history",
+  "https://www.nber.org/system/files/working_papers/w3612/w3612.pdf",
+  "https://www.sup.org/books/economics-and-finance/bubbles-and-crashes/excerpt/chapter-1-excerpt",
+  "https://www.theabsolutesound.com/articles/a-brief-history-of-rca-tech-darling-1920-1970/",
+  "https://www.worldradiohistory.com/Archive-Station-Albums/Networks/NBC-Annual-Reports/RCA-Annual-Report-1937.pdf"
+ ]
+}
