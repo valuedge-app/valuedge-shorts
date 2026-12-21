@@ -1,0 +1,177 @@
+{
+  "slug": "2026-12-21-0144",
+  "title": "The Gold Came From a River",
+  "film": true,
+  "seed": 21,
+  "theme_kind": "market",
+  "illustrative": "Lucky Lou (the investor 'you'), the geologists, the lab worker, the auditor, the partner's drill crew and all sets, signs and props are invented cartoon illustrations; no real person is shown, no company logo is drawn. Facts come from the sources listed.",
+  "tiktok_beats": [
+    0,
+    3,
+    4,
+    7,
+    8,
+    11,
+    12,
+    13,
+    14
+  ],
+  "beats": [
+    {
+      "text": "Investors valued a gold mine at six billion dollars. It had no gold."
+    },
+    {
+      "text": "Imagine you're Lucky Lou, with a tiny mining stock at thirty cents."
+    },
+    {
+      "text": "Its geologists are drilling in the jungle of Borneo."
+    },
+    {
+      "text": "Every report gets bigger. Thirty million ounces. Sixty. Seventy."
+    },
+    {
+      "text": "Your stock rockets past two hundred and eighty dollars. You price out yachts."
+    },
+    {
+      "text": "Even big pension funds pile in."
+    },
+    {
+      "text": "Then a partner drills beside the old holes."
+    },
+    {
+      "text": "Almost no gold. Your stock drops over eighty percent in a day."
+    },
+    {
+      "text": "So where did seventy million ounces go?"
+    },
+    {
+      "text": "You see, a lab is like a bathroom scale. It weighs whatever's on it."
+    },
+    {
+      "text": "The crushed rock sat in bags for weeks, going downriver."
+    },
+    {
+      "text": "Somewhere along the way, someone sprinkled gold into the bags."
+    },
+    {
+      "text": "Auditors looked closer. The grains were smooth and rounded.",
+      "twist": true
+    },
+    {
+      "text": "The gold was real. It just came from a river.",
+      "finale": true
+    },
+    {
+      "text": "Would you have bought this stock? Yes or no.",
+      "cta": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Bre-X Minerals, a small Calgary/Alberta mining company, bought the Busang property near the Busang River in the jungle of Borneo (East Kalimantan, Indonesia) in 1993",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://nssc.novascotia.ca/before-you-invest/fraudster-friday-bre-x-ltd-gold-fraud",
+        "https://www.csmonitor.com/1997/0507/050797.econ.econ.1.html"
+      ]
+    },
+    {
+      "claim": "Shares started at about 30 cents (private offerings / Alberta listing)",
+      "sources": [
+        "https://www.mining.com/web/bre-x-scandal-a-history-timeline/",
+        "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html",
+        "https://nssc.novascotia.ca/before-you-invest/fraudster-friday-bre-x-ltd-gold-fraud"
+      ]
+    },
+    {
+      "claim": "Peak share price C$286.50 (split-adjusted) in May 1996; 'C$280' / 'nearly $300'",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://nssc.novascotia.ca/before-you-invest/fraudster-friday-bre-x-ltd-gold-fraud",
+        "https://web.pdx.edu/~jjackson/Bre-X.html",
+        "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html"
+      ]
+    },
+    {
+      "claim": "Market value about C$6 billion at its peak",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+        "https://www.mining.com/web/bre-x-scandal-a-history-timeline/"
+      ]
+    },
+    {
+      "claim": "Resource claims rose: 30 million oz (1995), 60 million (1996), about 70-71 million (1997); talk of up to 200 million",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://nssc.novascotia.ca/before-you-invest/fraudster-friday-bre-x-ltd-gold-fraud",
+        "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html",
+        "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses"
+      ]
+    },
+    {
+      "claim": "Pension funds invested and lost: Ontario Teachers' $100M, Caisse/Quebec $70M, OMERS $45M",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses"
+      ]
+    },
+    {
+      "claim": "March 1997: partner Freeport-McMoRan drilled due-diligence holes twinning/next to Bre-X holes and found 'insignificant' amounts of gold",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://www.mining.com/web/bre-x-scandal-a-history-timeline/",
+        "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html",
+        "https://www.csmonitor.com/1997/0507/050797.econ.econ.1.html",
+        "https://www.newsweek.com/fever-jungle-171556"
+      ]
+    },
+    {
+      "claim": "Shares fell about 80%+ in a day when trading resumed (80% CNN; 82% in one day PDX; C$15.7 to C$2.50 in three days CSM)",
+      "sources": [
+        "https://money.cnn.com/1997/05/05/companies/brex/",
+        "https://web.pdx.edu/~jjackson/Bre-X.html",
+        "https://www.csmonitor.com/1997/0507/050797.econ.econ.1.html"
+      ]
+    },
+    {
+      "claim": "Crushed core samples were bagged and shipped downriver by barge to Samarinda and stored there for weeks before assay; tampering probably happened en route",
+      "sources": [
+        "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+        "https://www.business-standard.com/article/specials/jungle-hideaway-for-salting-operation-197050801049_1.html"
+      ]
+    },
+    {
+      "claim": "Strathcona audit (May 1997): samples salted with gold; tampering 'without precedent in the history of mining anywhere in the world'",
+      "sources": [
+        "https://money.cnn.com/1997/05/05/companies/brex/",
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://www.csmonitor.com/1997/0507/050797.econ.econ.1.html"
+      ]
+    },
+    {
+      "claim": "The gold grains were rounded, consistent with river-panned (alluvial) gold, not gold from the rock; panned gold had been bought from local panners",
+      "sources": [
+        "https://www.mining.com/web/bre-x-scandal-a-history-timeline/",
+        "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html",
+        "https://en.wikipedia.org/wiki/Bre-X",
+        "https://www.business-standard.com/article/specials/jungle-hideaway-for-salting-operation-197050801049_1.html"
+      ]
+    }
+  ],
+  "caption": "Investors valued a gold mine at six billion dollars. It had no gold.\nBre-X, a tiny Canadian stock that started around 30 cents, soared past $280 on reports of 70 million ounces in Borneo. In 1997 a partner drilled beside its holes and found almost no gold. Auditors found the samples had been salted, with rounded grains like river-panned gold.\n#investing #stockmarkethistory #fraud #gold #longterminvesting\nWould you have bought this stock? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "A $6 Billion Gold Mine With No Gold: How Bre-X Fooled Investors",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bre-X",
+    "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+    "https://money.cnn.com/1997/05/05/companies/brex/",
+    "https://www.csmonitor.com/1997/0507/050797.econ.econ.1.html",
+    "https://www.mining.com/web/bre-x-scandal-a-history-timeline/",
+    "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html",
+    "https://nssc.novascotia.ca/before-you-invest/fraudster-friday-bre-x-ltd-gold-fraud",
+    "https://www.business-standard.com/article/specials/jungle-hideaway-for-salting-operation-197050801049_1.html",
+    "https://web.pdx.edu/~jjackson/Bre-X.html",
+    "https://www.newsweek.com/fever-jungle-171556"
+  ],
+  "narrator": "am_fenrir"
+}

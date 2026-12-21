@@ -5737,5 +5737,49 @@
   ],
   "avg_shot_s": 1.87,
   "duration": 50.5
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "2026-12-21-0144",
+  "title": "The Gold Came From a River",
+  "yt_title": "A $6 Billion Gold Mine With No Gold: How Bre-X Fooled Investors",
+  "story": "Bre-X / Busang: a small Calgary mining stock (~30 cents) soared to C$286.50 (split-adjusted, May 1996) and ~C$6bn market value on claimed gold at Busang, Borneo (30 -> 60 -> ~70 million oz); pension funds bought in; in March 1997 partner Freeport drilled beside Bre-X's holes and found 'insignificant' gold, shares fell ~80% in a day; core samples sat in bags for weeks on the way downriver to Samarinda; the Strathcona audit found salting, and the grains were rounded like river-panned gold. Lucky Lou ('you'), geologists, crew, fund managers, auditor, shaker and scale are illustrations; the salter is never shown.",
+  "theme": "fraud / salted samples: trusting the report, not the rock (due diligence)",
+  "theme_kind": "market",
+  "hook": "Investors valued a gold mine at six billion dollars. It had no gold.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bre-X",
+   "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+   "https://money.cnn.com/1997/05/05/companies/brex/",
+   "https://www.csmonitor.com/1997/0507/050797.econ.econ.1.html",
+   "https://www.mining.com/web/bre-x-scandal-a-history-timeline/",
+   "https://www.miningnewsnorth.com/story/2023/01/06/mining-history/the-biggest-canadian-gold-hoax-of-all-time/7698.html",
+   "https://nssc.novascotia.ca/before-you-invest/fraudster-friday-bre-x-ltd-gold-fraud",
+   "https://www.business-standard.com/article/specials/jungle-hideaway-for-salting-operation-197050801049_1.html",
+   "https://web.pdx.edu/~jjackson/Bre-X.html",
+   "https://www.newsweek.com/fever-jungle-171556"
+  ],
+  "buffer": {
+   "instagram": "6b28713c544619e1604b294e",
+   "tiktok": "6b28713d1ade8fa540d383c3 (30 s cut, 33.4 s)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-22T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 1,062 characters left, below narration 832 + 300 margin)",
+  "narrator": "am_fenrir",
+  "cta": "Would you have bought this stock? Yes or no.",
+  "sets": [
+   "metaphor GOLD MINE hillside at golden hour: timber portal with a $6 BILLION GOLD MINE sign, rails toward camera; frame 0 a gold-heaped cart bursts out of the tunnel at the backing camera under THE $6 BILLION EMPTY MINE title, then tips to grey rocks (NO GOLD!); later a PENSION FUNDS queue of suited managers with money bags, and the empty cart at dusk",
+   "Lucky Lou's 1990s Calgary den: wood panels, snowy window, CALGARY pennant, armchair, hockey stick, a boxy TV with the stock price ($0.30 -> $286 -> -80% -> PENNIES); Lou in a red jacket and cowboy hat; calm question shot",
+   "Borneo drill camp (BUSANG CAMP sign): palms, jungle mountains, a red drill rig, CORE boxes, OLD HOLE markers, geologists with a growing 30/60/70 MILLION OZ label, the partner's yellow CHECK DRILL rig rising beside the old holes ('Just rock?')",
+   "brown jungle river: a barge of SAMPLE sacks drifting downriver past a stilted WAREHOUSE dock (golden day); the dock at night where a giant shaker sprinkles gold flakes into a sack (no person shown); a gold pan on a bank rock that flips into the river with a SPLASH on 'river.'",
+   "assay lab: white tiles, microscope bench with sample sacks, auditor in a white coat, a wall monitor showing smooth rounded gold grains (SMOOTH / ROUNDED)",
+   "teal mechanism stage (push-through): a giant bathroom scale = THE LAB, a sack of rock reads ROCK, a gold bar drops on and the needle swings to GOLD!"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.03,
+  "duration_s": 52.7,
+  "tiktok_cut_s": 33.4,
+  "retry": null
  }
 ]
