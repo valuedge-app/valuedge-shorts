@@ -1,0 +1,106 @@
+{
+ "slug": "2026-12-21-xmaseve",
+ "title": "The worst Christmas Eve in stock market history: Dec 24 2018, the Dow -653 points, S&P 500 -2.7%; then +1,086 points, a record in 4 months, +37% in a year",
+ "film": "films/slides/2026-12-21-xmaseve.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "step story",
+ "slides": [
+  {
+   "text": "the worst christmas eve\nwall street ever had",
+   "position": "top",
+   "size": 98
+  },
+  {
+   "text": "christmas eve, 2018:\nthe dow fell 653 points",
+   "position": "top",
+   "size": 76
+  },
+  {
+   "text": "$10,000 in the s&p 500\nat its september record\nwas now about $8,000",
+   "position": "top",
+   "size": 68
+  },
+  {
+   "text": "next trading day: +1,086.\nthe dow's biggest\npoint gain until then",
+   "position": "top",
+   "size": 68
+  },
+  {
+   "text": "4 months later:\nthe s&p 500 was\nat a record high",
+   "position": "top",
+   "size": 76
+  },
+  {
+   "text": "by christmas eve 2019,\nthat $8,000 was\nabout $11,000",
+   "position": "top",
+   "size": 70
+  },
+  {
+   "text": "christmas eve:\nyour $10,000 is $8,000.\nhold or sell?",
+   "position": "top",
+   "size": 72
+  }
+ ],
+ "caption": "The worst Christmas Eve in stock market history: on December 24, 2018 the Dow fell 653 points (2.9%) and the S&P 500 fell 2.7%, almost 20% below its September record. The next trading day, December 26, the Dow gained 1,086 points, its biggest one-day point gain up to then. The S&P 500 closed at a new record on April 23, 2019, and by Christmas Eve 2019 it was 37% above its 2018 Christmas Eve close.\n\"Worst\" = the Dow's largest percentage loss on a December 24. The $10,000 example follows the S&P 500 price index from its September 20, 2018 record close ($8,022 on Dec 24, 2018; $10,998 on Dec 24, 2019), before dividends, fees and inflation. Not every drop recovers this fast. Past data, not a prediction.\nChristmas Eve: your $10,000 is $8,000. Hold or sell?\n\n#stockmarkethistory #longterminvesting #sp500\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "The worst Christmas Eve in stock market history: Dow -653 points in 2018",
+ "facts": [
+  {
+   "claim": "Dec 24 2018 was the Dow's worst Christmas Eve on record (-2.9%, breaking 1918's record)",
+   "sources": [
+    "https://www.npr.org/2018/12/25/680010415/dow-suffers-record-breaking-christmas-eve-losses: 'drop 2.9 percent to 21,792.20, breaking 1918's record for the worst Christmas Eve performance'",
+    "https://www.bloombergquint.com/markets/stock-volume-spikes-on-christmas-eve-leaving-no-rest-for-weary: S&P 500 'the worst final session before the Christmas holiday on record'",
+    "https://www.npr.org/2018/12/26/680119113/after-big-losses-investors-keep-a-look-out-for-santa-claus-rally: broke 'a 100-year-old record for the worst showing on Christmas Eve'"
+   ]
+  },
+  {
+   "claim": "The Dow fell 653 points on Dec 24 2018; the S&P 500 fell 2.7% to 2,351.10",
+   "sources": [
+    "https://www.nasdaq.com/articles/christmas-eve-sell-smacks-dow-below-22000-2018-12-24: 653.2 points lower, or 2.9%; S&P 500 -2.7%, 2,351.10, down 19.8% from Sept 20 closing high",
+    "https://www.cnbc.com/2019/12/24/heres-how-the-market-has-changed-since-the-panic-last-christmas-eve.html: the Dow fell 653 points",
+    "https://www.npr.org/2018/12/25/680010415/dow-suffers-record-breaking-christmas-eve-losses: S&P 500 fell 2.7 percent to 2,351.10"
+   ]
+  },
+  {
+   "claim": "$10,000 at the Sept 20 2018 record close was about $8,000 on Dec 24 2018 (10,000 x 2,351.10 / 2,930.75 = 8,022)",
+   "sources": [
+    "https://fred.stlouisfed.org/data/SP500: 2018-09-20 2930.75; 2018-12-24 2351.10",
+    "https://www.indexologyblog.com/2019/04/24/sp-500-closes-at-new-record-high/ (S&P Dow Jones Indices): 2,930.75 to 2,351.10, -19.8%"
+   ]
+  },
+  {
+   "claim": "Dec 26 2018: the Dow rose 1,086.25 points, its largest one-day point gain up to then",
+   "sources": [
+    "https://www.pbs.org/newshour/economy/wall-street-makes-holiday-rebound-with-its-best-day-in-10-years: +1,086.25 points, 'its biggest single-day point gain ever'; S&P 500 +5% to 2,467.70",
+    "https://www.npr.org/2018/12/26/680119113/after-big-losses-investors-keep-a-look-out-for-santa-claus-rally: 'the largest single-day point gain in the history of the Dow'"
+   ]
+  },
+  {
+   "claim": "The S&P 500 closed at a new record on Apr 23 2019 (2,933.68), four months after Dec 24 2018",
+   "sources": [
+    "https://www.indexologyblog.com/2019/04/24/sp-500-closes-at-new-record-high/: record close 2,933.68 on April 23 2019",
+    "https://komonews.com/news/nation-world/sp-500-and-nasdaq-indexes-close-at-record-highs-recovering-from-2018-nosedive: record close April 23 2019",
+    "https://fred.stlouisfed.org/data/SP500: 2019-04-23 2933.68"
+   ]
+  },
+  {
+   "claim": "On Dec 24 2019 the S&P 500 closed at 3,223.38: +37% in a year; the $8,022 was $10,998 (10,000 x 3,223.38 / 2,930.75)",
+   "sources": [
+    "https://fred.stlouisfed.org/data/SP500: 2019-12-24 3223.38",
+    "https://www.spokesman.com/stories/2019/dec/24/us-stocks-nearly-flat-at-early-close-for-christmas: 3,223.38",
+    "https://www.cnbc.com/2019/12/24/heres-how-the-market-has-changed-since-the-panic-last-christmas-eve.html: 'The S&P 500 is now up 37% from the bottom of the sell-off'"
+   ]
+  }
+ ],
+ "hook_alternatives": [
+  "wall street's worst christmas eve, ever",
+  "the christmas eve that cost investors $2,000",
+  "wall street ruined christmas. then this happened",
+  "would you have sold on christmas eve?",
+  "santa brought the dow minus 653 points",
+  "the dow's worst christmas eve in history",
+  "your portfolio is down 20%. merry christmas"
+ ]
+}
