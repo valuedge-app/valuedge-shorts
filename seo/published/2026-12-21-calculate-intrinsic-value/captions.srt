@@ -1,0 +1,464 @@
+1
+00:00:01,150 --> 00:00:05,508
+Before you trust an intrinsic value, check this:
+
+2
+00:00:05,368 --> 00:00:08,004
+one input moved my P&G value
+
+3
+00:00:07,864 --> 00:00:10,328
+from $163 to $105 a share.
+
+4
+00:00:10,188 --> 00:00:11,315
+Which one?
+
+5
+00:00:11,755 --> 00:00:14,242
+I pulled the data with valuedge dot app,
+
+6
+00:00:14,102 --> 00:00:15,272
+the tool we make,
+
+7
+00:00:15,132 --> 00:00:16,474
+and I'd start there.
+
+8
+00:00:16,334 --> 00:00:17,447
+Here's the math,
+
+9
+00:00:17,307 --> 00:00:18,288
+in six steps.
+
+10
+00:00:18,528 --> 00:00:19,786
+The short answer:
+
+11
+00:00:19,646 --> 00:00:22,583
+to calculate the intrinsic value of a stock,
+
+12
+00:00:22,443 --> 00:00:24,385
+forecast its free cash flow,
+
+13
+00:00:24,245 --> 00:00:26,498
+discount each year back to today,
+
+14
+00:00:26,358 --> 00:00:28,153
+and add a terminal value.
+
+15
+00:00:28,393 --> 00:00:30,147
+Then subtract net debt,
+
+16
+00:00:30,007 --> 00:00:32,568
+and divide by the number of shares.
+
+17
+00:00:32,428 --> 00:00:35,230
+That's a discounted cash flow, or DCF.
+
+18
+00:00:35,470 --> 00:00:37,496
+ValuEdge has a calculator that
+
+19
+00:00:37,356 --> 00:00:39,139
+does this with dated data,
+
+20
+00:00:38,999 --> 00:00:40,173
+or you can do it
+
+21
+00:00:40,033 --> 00:00:41,704
+by hand. Step one.
+
+22
+00:00:41,564 --> 00:00:43,224
+Start with free cash flow,
+
+23
+00:00:43,084 --> 00:00:45,025
+the cash left after running the
+
+24
+00:00:44,885 --> 00:00:46,754
+business and investing in it.
+
+25
+00:00:46,994 --> 00:00:50,144
+Procter and Gamble brought in nineteen point six
+
+26
+00:00:50,004 --> 00:00:53,890
+billion dollars from operations in fiscal twenty twenty-six,
+
+27
+00:00:53,750 --> 00:00:55,487
+and spent four point four
+
+28
+00:00:55,347 --> 00:00:57,308
+billion on capital projects.
+
+29
+00:00:57,548 --> 00:00:59,980
+That leaves fifteen point one billion.
+
+30
+00:00:59,840 --> 00:01:01,567
+Look at earlier years too,
+
+31
+00:01:01,427 --> 00:01:03,213
+so one unusual year doesn't
+
+32
+00:01:03,073 --> 00:01:04,722
+set your starting point.
+
+33
+00:01:04,962 --> 00:01:06,747
+Step two. Pick a growth rate,
+
+34
+00:01:06,607 --> 00:01:07,883
+and write down why.
+
+35
+00:01:08,123 --> 00:01:11,018
+From twenty twenty-two to twenty twenty-six,
+
+36
+00:01:10,878 --> 00:01:12,976
+P&G's free cash flow grew about
+
+37
+00:01:12,836 --> 00:01:14,935
+two point eight percent a year,
+
+38
+00:01:14,795 --> 00:01:16,138
+so I'll use three.
+
+39
+00:01:16,378 --> 00:01:17,573
+At three percent,
+
+40
+00:01:17,433 --> 00:01:20,329
+fifteen point one billion becomes about twenty
+
+41
+00:01:20,189 --> 00:01:22,245
+point four billion in year ten.
+
+42
+00:01:22,485 --> 00:01:25,250
+Step three. Discount each year back to today,
+
+43
+00:01:25,110 --> 00:01:27,133
+because a dollar in ten years is
+
+44
+00:01:26,993 --> 00:01:28,885
+worth less than a dollar now.
+
+45
+00:01:29,125 --> 00:01:31,235
+The discount rate is the yearly
+
+46
+00:01:31,095 --> 00:01:33,082
+return you want for the risk.
+
+47
+00:01:32,942 --> 00:01:34,560
+I'll use seven percent.
+
+48
+00:01:34,420 --> 00:01:37,124
+ValuEdge's own model used six point six.
+
+49
+00:01:37,364 --> 00:01:39,899
+Year one's fifteen point six billion
+
+50
+00:01:39,759 --> 00:01:42,164
+is worth fourteen point six today.
+
+51
+00:01:42,024 --> 00:01:44,235
+Year ten's twenty point four is
+
+52
+00:01:44,095 --> 00:01:46,088
+worth only ten point three.
+
+53
+00:01:46,328 --> 00:01:47,626
+Add up all ten years,
+
+54
+00:01:47,486 --> 00:01:48,784
+and you get about one
+
+55
+00:01:48,644 --> 00:01:50,771
+hundred twenty-four billion dollars.
+
+56
+00:01:51,011 --> 00:01:53,025
+You can skip the spreadsheet.
+
+57
+00:01:52,885 --> 00:01:55,898
+The ValuEdge intrinsic value calculator shows
+
+58
+00:01:55,758 --> 00:01:57,834
+the model and its assumptions,
+
+59
+00:01:57,694 --> 00:01:59,583
+and the free plan has three
+
+60
+00:01:59,443 --> 00:02:02,059
+shared research uses every seven days.
+
+61
+00:02:02,299 --> 00:02:05,043
+The link is in the description. Step four.
+
+62
+00:02:04,903 --> 00:02:06,289
+Add a terminal value,
+
+63
+00:02:06,149 --> 00:02:08,255
+for all the years after year ten.
+
+64
+00:02:08,495 --> 00:02:09,545
+Take year ten,
+
+65
+00:02:09,405 --> 00:02:11,003
+grow it by two percent,
+
+66
+00:02:10,863 --> 00:02:12,642
+and divide by the discount
+
+67
+00:02:12,502 --> 00:02:14,403
+rate minus that growth rate,
+
+68
+00:02:14,263 --> 00:02:15,657
+so seven minus two.
+
+69
+00:02:15,897 --> 00:02:17,904
+That's about four hundred fifteen
+
+70
+00:02:17,764 --> 00:02:19,056
+billion in year ten,
+
+71
+00:02:18,916 --> 00:02:21,128
+or two hundred eleven billion today.
+
+72
+00:02:21,368 --> 00:02:23,195
+It makes up sixty-three percent
+
+73
+00:02:23,055 --> 00:02:24,408
+of the whole estimate,
+
+74
+00:02:24,268 --> 00:02:26,929
+and it rests on two guesses. Step five.
+
+75
+00:02:26,789 --> 00:02:29,103
+Go from the whole business to one share.
+
+76
+00:02:29,343 --> 00:02:30,755
+The two parts add up
+
+77
+00:02:30,615 --> 00:02:33,057
+to three hundred thirty-five billion.
+
+78
+00:02:32,917 --> 00:02:34,208
+Subtract net debt,
+
+79
+00:02:34,068 --> 00:02:35,783
+which is debt minus cash,
+
+80
+00:02:35,643 --> 00:02:37,459
+about twenty-four billion.
+
+81
+00:02:37,699 --> 00:02:39,657
+Divide what's left by two point
+
+82
+00:02:39,517 --> 00:02:41,531
+four two billion diluted shares.
+
+83
+00:02:41,391 --> 00:02:44,696
+That's about one hundred twenty-eight dollars a share.
+
+84
+00:02:44,936 --> 00:02:45,856
+One caution:
+
+85
+00:02:45,716 --> 00:02:48,916
+reported free cash flow is already after interest,
+
+86
+00:02:48,776 --> 00:02:51,476
+so this simple version runs a little low.
+
+87
+00:02:51,716 --> 00:02:52,416
+Step six.
+
+88
+00:02:52,276 --> 00:02:54,209
+Change the discount rate before
+
+89
+00:02:54,069 --> 00:02:55,441
+you trust the answer.
+
+90
+00:02:55,301 --> 00:02:56,898
+That's the input from the
+
+91
+00:02:56,758 --> 00:02:58,058
+start of the video.
+
+92
+00:02:58,298 --> 00:02:59,431
+At six percent,
+
+93
+00:02:59,291 --> 00:03:00,981
+the same stock comes out
+
+94
+00:03:00,841 --> 00:03:03,214
+at one hundred sixty-three dollars.
+
+95
+00:03:03,074 --> 00:03:06,066
+At seven, one hundred twenty-eight. At eight,
+
+96
+00:03:05,926 --> 00:03:07,223
+one hundred five.
+
+97
+00:03:07,463 --> 00:03:09,623
+So write your result down as a range.
+
+98
+00:03:09,863 --> 00:03:11,699
+ValuEdge gives a range too.
+
+99
+00:03:11,559 --> 00:03:14,365
+It blends a cash flow model with multiples,
+
+100
+00:03:14,225 --> 00:03:17,334
+and lands near one hundred eighty-eight dollars,
+
+101
+00:03:17,194 --> 00:03:20,040
+between ninety-four and two hundred twenty.
+
+102
+00:03:20,280 --> 00:03:22,331
+It marks its confidence as low,
+
+103
+00:03:22,191 --> 00:03:24,063
+because its models disagree.
+
+104
+00:03:23,923 --> 00:03:25,497
+On December eighteenth,
+
+105
+00:03:25,357 --> 00:03:28,285
+the stock closed at one hundred seventy-four.
+
+106
+00:03:28,525 --> 00:03:30,820
+That price sits inside the range,
+
+107
+00:03:30,680 --> 00:03:32,657
+so these numbers alone don't
+
+108
+00:03:32,517 --> 00:03:34,432
+call it cheap or expensive.
+
+109
+00:03:34,292 --> 00:03:36,523
+A price well below your estimate
+
+110
+00:03:36,383 --> 00:03:38,464
+is called a margin of safety.
+
+111
+00:03:38,704 --> 00:03:40,256
+To run your own stock,
+
+112
+00:03:40,116 --> 00:03:43,447
+start with the ValuEdge intrinsic value calculator.
+
+113
+00:03:43,307 --> 00:03:45,451
+The link is in the description.
+
+114
+00:03:45,692 --> 00:03:47,613
+This is research, not advice,
+
+115
+00:03:47,473 --> 00:03:49,928
+and an intrinsic value is an estimate,
+
+116
+00:03:49,788 --> 00:03:50,800
+never a fact.
+

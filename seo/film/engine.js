@@ -99,7 +99,7 @@
 
   B.chart = (d) => {
     const xs = d.closes, n = xs.length, x2 = d.closes2 || [], pad = d.pad ?? 4, zs = d.zones || [], zv = zs.flatMap((z) => [z.lo, z.hi]), fvv = d.fv == null ? [] : [d.fv], lo = Math.min(...xs, ...x2, ...fvv, ...zv) - pad, hi = Math.max(...xs, ...x2, ...fvv, ...zv) + (d.pad_hi ?? pad);
-    const cw = 1500, ch = d.ch || 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
+    const cw = d.cw || (LEDGER ? 870 : 1500), ch = d.ch || 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
     let path = ""; xs.forEach((v, i) => path += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1));
     let path2 = ""; const X2 = (i) => (i / Math.max(1, x2.length - 1)) * cw; x2.forEach((v, i) => path2 += (i ? "L" : "M") + X2(i).toFixed(1) + " " + Y(v).toFixed(1));
     const below = d.label_below ? !x2.length || x2[x2.length - 1] <= xs[n - 1] : x2.length && x2[x2.length - 1] > xs[n - 1];
@@ -148,7 +148,7 @@
       <div class="mk lowk" style="left:${P(d.low)}%"><b>$${d.low.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.low_label)}</span></div>
       <div class="mk highk" style="left:${P(d.high)}%"><b>$${d.high.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.high_label)}</span></div>
       <div class="pin fvk" style="left:${P(d.fv)}%"><i></i><b>$${d.fv.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.fv_label)}</span></div>
-      <div class="pin pxk" style="left:${P(d.price)}%"><i></i><b>$${d.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.price_label)}</span></div>
+      <div class="pin pxk${d.price_below ? " below" : ""}" style="left:${P(d.price)}%"><i></i><b>$${d.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.price_label)}</span></div>
       </div><table class="facts">${d.rows.map((r) => `<tr><td>${esc(r.label)}</td><td class="v">${esc(r.value)}</td><td class="nt">${esc(r.note || "")}</td></tr>`).join("")}</table></div>
       ${d.source ? `<div class="src">${esc(d.source)}</div>` : ""}</div>`);
     const band = el.querySelector(".band"), mks = [...el.querySelectorAll(".mk")], fv = el.querySelector(".fvk"), px = el.querySelector(".pxk"), trs = [...el.querySelectorAll(".facts tr")], box = el.querySelector(".range");
@@ -156,6 +156,7 @@
       reveal(box, t, ev[0] - 0.2, 10);
       const b0 = at(ev, d.band_at); band.style.transform = `scaleX(${easeOut((t - b0) / 0.8)})`; mks.forEach((m) => m.style.opacity = easeOut((t - b0 - 0.4) / 0.4));
       reveal(fv, t, at(ev, d.fv_at), -16); reveal(px, t, at(ev, d.price_at), -16);
+      [fv, px].forEach((x) => { x.style.transform = "translateX(-50%) " + x.style.transform; });  // reveal() overwrites the CSS centering, which put the pins right of their value
       d.rows.forEach((r, i) => reveal(trs[i], t, at(ev, r.at) + (r.delay || 0), 10));
     } };
   };

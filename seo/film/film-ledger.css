@@ -125,3 +125,10 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
 .ledger .end .endline{font-size:96px;line-height:1;max-width:1400px;margin-bottom:36px;text-wrap:balance}
 .ledger .end .endurl{font-family:'Plex Cond';font-weight:700;font-size:64px;color:#12263A;background:#FFD84D;padding:8px 22px;border-radius:3px}
 .ledger .end .endfine{font-size:26px;margin-top:40px}
+
+/* chart and range in the ledger look (added 21 Dec 2026): sheet-width chart, readable second series, price pin under the axis */
+.ledger .dot{fill:#12263A}.ledger .ptxt{fill:#12263A}
+.ledger .price2{stroke:#2F6DA8;opacity:1}.ledger .dot2{fill:#2F6DA8;stroke:#F6F8FA}.ledger .ptxt2{fill:#2F6DA8;font-family:'Plex Cond'}
+.ledger .pin.fvk b{color:#1F7A52}.ledger .pin.fvk i{background:#1F7A52}.ledger .pin.pxk b{color:#12263A}.ledger .pin.pxk i{background:#12263A}
+.ledger .pin span,.ledger .mk span{color:#5B7083}
+.ledger .pin.below{padding-top:164px}

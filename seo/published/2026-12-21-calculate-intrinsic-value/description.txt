@@ -1,0 +1,45 @@
+How to calculate intrinsic value of a stock with a DCF: the intrinsic value formula and a DCF valuation example on P&G, using ValuEdge (valuedge.app).
+Run your own stock in the calculator: https://valuedge.app/features/intrinsic-value-calculator?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-21-calculate-intrinsic-value
+
+Chapters
+0:00 Why one number changes the answer
+0:18 The short answer
+0:41 Step 1: Start with free cash flow
+1:04 Step 2: Pick a growth rate
+1:22 Step 3: Discount each year to today
+2:04 Step 4: Add the terminal value
+2:26 Step 5: Get to one share
+2:51 Step 6: Test it, then compare the price
+3:38 Try it on your own stock
+
+The six steps
+1. Start with free cash flow: operating cash flow minus capital spending. Look at several years.
+2. Pick a growth rate and write down why. Next year = this year x (1 + growth).
+3. Discount each year to today: cash in year n / (1 + discount rate)^n.
+4. Add a terminal value: year 10 cash x (1 + long-term growth) / (discount rate - long-term growth), then discount it too.
+5. Subtract net debt and divide by diluted shares.
+6. Change the discount rate, write the result as a range, and compare it with the price.
+
+Prompts used
+"Show Procter & Gamble's operating cash flow, capital spending and free cash flow for the last five fiscal years."
+"What were Procter & Gamble's debt, cash and diluted shares for fiscal 2026?"
+
+The worked example: Procter & Gamble (PG), fiscal year ended 30 June 2026
+Operating cash flow $19.556B, capital spending $4.409B, free cash flow $15.147B. Free cash flow in 2022 to 2025: $13.6B, $13.8B, $16.5B, $14.0B (2.8% a year from 2022 to 2026).
+Assumptions: 3% growth for 10 years, 7% discount rate, 2% growth after that.
+Ten years of cash, valued today: $123.6B. Terminal value: $415.3B in year 10, $211.1B today, 63% of the total.
+Whole business $334.7B, net debt $24.2B (debt $34.1B, cash $9.9B), 2.4225B diluted shares: about $128 a share.
+At a 6% discount rate: $163. At 8%: $105.
+Simplification: reported free cash flow is after interest ($877M in fiscal 2026), and net debt is subtracted as well, so this version runs a little low. A stricter model adds after-tax interest back first.
+
+ValuEdge estimate for the same stock (model updated 20 Dec 2026, retrieved 21 Dec 2026): fair value $187.58, range $93.58 to $220.08, confidence low because its models disagree, 6.57% discount rate. Closing price on 18 Dec 2026: $174.28.
+
+Plans checked 21 Dec 2026 on valuedge.app/pricing: Free $0 with 3 shared research uses per 7 days.
+
+Sources
+P&G fiscal year 2026 results: https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/
+How ValuEdge estimates fair value: https://valuedge.app/help/how-valuation-lab-works
+
+Disclosure: ValuEdge makes this video and the calculator shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Intrinsic value is an estimate that depends on its assumptions.
+
+#IntrinsicValue #DCF #Investing

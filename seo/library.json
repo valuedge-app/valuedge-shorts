@@ -1637,13 +1637,125 @@
    "slot": "2026-12-20T11:00:00+02:00",
    "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-20 04:52 Asia/Jerusalem; previous upload 2026-12-19 10:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-20/2026-12-20-dividend-safe.mp4",
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=fWfEriGJOTc",
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "2026-12-21-calculate-intrinsic-value",
+   "primary_keyword": "how to calculate intrinsic value of a stock",
+   "secondary_keywords": [
+    "intrinsic value formula",
+    "dcf valuation example",
+    "discounted cash flow",
+    "intrinsic value calculator",
+    "terminal value"
+   ],
+   "intent": "informational / how-to calculation, with tool sub-intent (intrinsic value calculator)",
+   "cluster": "Valuation",
+   "title": "How to Calculate the Intrinsic Value of a Stock in 6 Steps",
+   "example_ticker": "PG (example only)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/features/intrinsic-value-calculator",
+   "utm_link": "https://valuedge.app/features/intrinsic-value-calculator?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-21-calculate-intrinsic-value",
+   "destination_verified": true,
+   "destination_note": "2026-12-21: WebFetch loaded title and H1 'Intrinsic Value Calculator for Stocks'; the page offers fair value vs price, model, assumptions and scenario range. Pricing page also fetched: Free $0, shared stock research 3 uses per 7 days. Raw MP4 URL: HTTP 200, 12,628,109 bytes (matches file).",
+   "research": {
+    "volumes": "NOT AVAILABLE - Ahrefs keywords-explorer-overview returned 'Insufficient plan' (HTTP 400) on 2026-12-21",
+    "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles, not autocomplete output.",
+    "demand_evidence_serp_2026-12-21": {
+     "'how to calculate intrinsic value of a stock'": [
+      "fool.com: three separate pages on intrinsic value, incl. how to calculate it in Excel",
+      "nasdaq.com: How to Calculate Intrinsic Values of Shares in Excel",
+      "interactivebrokers.com campus: What is the intrinsic value of a stock",
+      "cmcmarkets.com, forex.com, wallstreetprep.com, corporatefinanceinstitute.com: intrinsic value guides",
+      "tradingqna.com and seedly.sg: user questions asking how to calculate it"
+     ],
+     "video SERP": [
+      "ryanoconnellfinance.com: How to Value a Stock, Intrinsic Value Explained (video, 2.2K views listed, posted 30 Nov 2026)",
+      "rumble.com: How to calculate intrinsic value, full example",
+      "Simply Wall St: How to Calculate the Intrinsic Value of a Stock (2026)"
+     ]
+    },
+    "why_this_topic": "Head valuation question with publishers, brokers, forums and video creators all targeting it; it is the core ValuEdge feature and the site has a calculator page, so the CTA is direct.",
+    "serp_gap": "The Motley Fool page works a fictional company, never converts the DCF to a per-share value and runs one set of assumptions (read 2026-12-21). The recent O'Connell video also uses a fictional $45 company. This video runs a real, dated company from filing to per-share value and shows the $58 swing from the discount rate.",
+    "cannibalization": "2026-12-08 'how to find undervalued stocks' is a screening intent (find candidates, avoid traps); this is a calculation intent for one stock. PG is an example only; no ticker query is targeted.",
+    "candidates_scored": [
+     "how to calculate intrinsic value of a stock (chosen)",
+     "reverse dcf (good gap, narrower; next candidate)",
+     "how to track insider buying (SERP full of scrapers and SEC pages; close to the Congress trades cluster)"
+    ],
+    "competitor_urls": [
+     "https://www.fool.com/investing/how-to-invest/stocks/intrinsic-value/",
+     "https://ryanoconnellfinance.com/video/how-to-value-a-stock-intrinsic-value-explained/",
+     "https://www.interactivebrokers.com/campus/trading-lessons/what-is-the-intrinsic-value-of-a-stock/"
+    ]
+   },
+   "facts_sources": [
+    [
+     "ValuEdge Financial Data get_company_financials PG, retrieved 2026-12-21T02:58:38Z",
+     "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/ (OCF, capex)",
+     "seo/data/intrinsic-value-pg-2026-12-21.json (rebuilt by the .py next to it)"
+    ],
+    [
+     "https://www.businesswire.com/news/home/20260729726941/en/",
+     "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/ (diluted shares)"
+    ],
+    [
+     "seo/data/intrinsic-value-pg-2026-12-21.json (rebuilt by the .py next to it)"
+    ],
+    [
+     "ValuEdge Financial Data get_stock_valuation PG, retrieved 2026-12-21T02:58:37Z",
+     "ValuEdge get_historical_stock_prices PG 1M"
+    ],
+    [
+     "https://valuedge.app/help/how-valuation-lab-works"
+    ],
+    [
+     "https://valuedge.app/pricing",
+     "https://valuedge.app/features/intrinsic-value-calculator"
+    ]
+   ],
+   "transcript": "seo/published/2026-12-21-calculate-intrinsic-value/transcript.txt",
+   "thumbnail": "seo/published/2026-12-21-calculate-intrinsic-value/thumbnail.jpg (1280x720; upload by hand in YouTube Studio, Buffer cannot set it)",
+   "qa": {
+    "pass": true,
+    "duration_s": 233.17,
+    "size_mb": 12.6,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.6,
+    "caption_words": 623,
+    "hook_score": 73,
+    "gate": {
+     "hook": true,
+     "package": true,
+     "queries": true,
+     "answer": true,
+     "sources": true,
+     "cta": true,
+     "humanizer": true,
+     "claims": true,
+     "opening": true
+    },
+    "manual": "Every on-screen number traced to seo/data/intrinsic-value-pg-2026-12-21.json (recomputable with the .py), P&G's FY2026 release or the ValuEdge valuation; stills and frames of the final MP4 reviewed. Human ear-check of voice and music still recommended."
+   },
+   "buffer_post_id": "6b289a6ce5e3a1422b4726a8",
+   "slot": "2026-12-21T12:00:00+02:00",
+   "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-21 05:18 Asia/Jerusalem; previous upload 2026-12-20 11:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-21/2026-12-21-calculate-intrinsic-value.mp4",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
     "d7": null,
     "d30": null,
     "d90": null
-   }
+   },
+   "notes": "engine.js fix this run: `range` pins were drawn right of their value because reveal() overwrote the CSS centering. The published 2026-12-05 and 2026-12-08 videos used the old range scene; their printed numbers are unaffected, but their pin positions may be shifted by half a label width (not re-checked)."
   }
  ]
 }

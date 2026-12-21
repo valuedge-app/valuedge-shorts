@@ -1,0 +1,783 @@
+{
+ "slug": "2026-12-21-calculate-intrinsic-value",
+ "title": "How to Calculate the Intrinsic Value of a Stock in 6 Steps",
+ "primary_keyword": "how to calculate intrinsic value of a stock",
+ "secondary_keywords": [
+  "intrinsic value formula",
+  "dcf valuation example",
+  "discounted cash flow",
+  "intrinsic value calculator",
+  "terminal value"
+ ],
+ "queries": [
+  "how to calculate intrinsic value of a stock",
+  "intrinsic value formula",
+  "dcf valuation example"
+ ],
+ "intent": "informational / how-to calculation, with tool sub-intent (intrinsic value calculator)",
+ "cluster": "Valuation",
+ "destination": "https://valuedge.app/features/intrinsic-value-calculator",
+ "destination_label": "ValuEdge Intrinsic Value Calculator page (checked 21 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "Off by",
+  "figure": "$58",
+  "figure_note": "a share, from one assumption",
+  "tag": "P&G, fiscal 2026 data",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "Same stock: $163 or $105 a share",
+   "rows": [
+    {
+     "label": "P&G value per share, our model",
+     "value": "$163",
+     "head": true,
+     "mark_at": [
+      0,
+      15
+     ]
+    },
+    {
+     "label": "Same model, one input changed",
+     "value": "$105",
+     "cls": "warn",
+     "mark_at": [
+      0,
+      17
+     ]
+    }
+   ],
+   "note": "Our worked DCF on fiscal 2026 numbers, data from valuedge.app."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "How to calculate intrinsic value",
+   "text": "Add up the future cash a business should make, valued today, then divide by its shares.",
+   "items": [
+    {
+     "text": "Forecast free cash flow",
+     "at": [
+      0,
+      11
+     ]
+    },
+    {
+     "text": "Discount each year to today",
+     "at": [
+      0,
+      16
+     ]
+    },
+    {
+     "text": "Add a terminal value",
+     "at": [
+      0,
+      23
+     ]
+    },
+    {
+     "text": "Subtract debt, divide by shares",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "text": "Dated data, like valuedge.app",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  "base": {
+   "type": "prompt",
+   "kicker": "Step 1 of 6",
+   "title": "Start with free cash flow",
+   "prompt": "Show Procter & Gamble's operating cash flow, capital spending and free cash flow for the last five fiscal years.",
+   "result_label": "Procter & Gamble (PG), fiscal years to 30 June",
+   "rows": [
+    {
+     "label": "Operating cash flow, 2026",
+     "value": "$19.6B",
+     "at": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "Capital spending, 2026",
+     "value": "$4.4B",
+     "at": [
+      1,
+      18
+     ]
+    },
+    {
+     "label": "Free cash flow, 2026",
+     "value": "$15.1B",
+     "at": [
+      2,
+      2
+     ],
+     "mark_at": [
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Free cash flow, 2025 and 2024",
+     "value": "$14.0B, $16.5B",
+     "at": [
+      2,
+      6
+     ]
+    },
+    {
+     "label": "Free cash flow, 2023 and 2022",
+     "value": "$13.8B, $13.6B",
+     "at": [
+      2,
+      8
+     ]
+    }
+   ],
+   "source": "ValuEdge Financial Data connector (get_company_financials), retrieved 21 Dec 2026. 2026 cash flow matches the P&G fiscal 2026 results release, 29 Jul 2026."
+  },
+  "growth": {
+   "type": "bars",
+   "kicker": "Step 2 of 6",
+   "title": "Pick a growth rate",
+   "compact": true,
+   "bars": [
+    {
+     "label": "2022",
+     "value": 13.567,
+     "display": "$13.6B",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "2023",
+     "value": 13.786,
+     "display": "$13.8B",
+     "at": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "2024",
+     "value": 16.524,
+     "display": "$16.5B",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "label": "2025",
+     "value": 14.044,
+     "display": "$14.0B",
+     "at": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "2026",
+     "value": 15.147,
+     "display": "$15.1B",
+     "at": [
+      1,
+      6
+     ]
+    },
+    {
+     "label": "Year 10 at 3%",
+     "value": 20.356301397925417,
+     "display": "$20.4B",
+     "cls": "hl",
+     "at": [
+      2,
+      7
+     ],
+     "mark_at": [
+      2,
+      9
+     ]
+    }
+   ],
+   "formula": "Next year = this year x 1.03",
+   "formula_at": [
+    2,
+    0
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "2.8%",
+    "label": "yearly free cash flow growth, 2022 to 2026",
+    "at": [
+     1,
+     12
+    ]
+   },
+   "source": "Free cash flow, fiscal years to 30 June: ValuEdge Financial Data connector (get_company_financials), retrieved 21 Dec 2026. Year 10 is our 3% forecast."
+  },
+  "discount": {
+   "type": "chart",
+   "kicker": "Step 3 of 6",
+   "title": "Discount each year",
+   "closes_file": "seo/data/intrinsic-value-pg-series-2026-12-21.json",
+   "closes2_key": "pv",
+   "unit": "$",
+   "pad": 2.6,
+   "ch": 520,
+   "draw_s": 2.6,
+   "from_label": "Year 1",
+   "to_label": "Year 10",
+   "price_label": "Forecast cash, $20.4B",
+   "label2": "Worth today, $10.3B",
+   "price_at": [
+    2,
+    14
+   ],
+   "s2_at": [
+    1,
+    1
+   ],
+   "label2_at": [
+    2,
+    20
+   ],
+   "aside": {
+    "value": "$124B",
+    "label": "ten years of cash, valued today",
+    "at": [
+     3,
+     9
+    ]
+   },
+   "source": "US$ billions a year. Our calculation: $15.1B growing 3%, discounted at 7%. Model discount rate of 6.57%: ValuEdge Financial Data connector (get_stock_valuation), 20 Dec 2026."
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it on your own stock",
+   "title": "Skip the spreadsheet",
+   "steps": [
+    {
+     "text": "Open the intrinsic value calculator",
+     "at": [
+      0,
+      5
+     ]
+    },
+    {
+     "text": "Check the model and assumptions",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "text": "Compare the range with the price",
+     "small": "Free plan: 3 shared research uses per 7 days",
+     "at": [
+      0,
+      18
+     ]
+    }
+   ],
+   "url": "valuedge.app",
+   "url_label": "Intrinsic value calculator",
+   "note": "Link in the description: valuedge.app/features/intrinsic-value-calculator. Free plan $0. Checked 21 Dec 2026.",
+   "box_at": [
+    1,
+    1
+   ]
+  },
+  "terminal": {
+   "type": "bars",
+   "kicker": "Step 4 of 6",
+   "title": "Add the terminal value",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Years 1 to 10",
+     "value": 123.57138129250392,
+     "display": "$124B",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "label": "Terminal value",
+     "value": 211.10147268477348,
+     "display": "$211B",
+     "cls": "hl",
+     "at": [
+      2,
+      10
+     ],
+     "mark_at": [
+      2,
+      10
+     ]
+    },
+    {
+     "label": "Whole business",
+     "value": 334.6728539772774,
+     "display": "$335B",
+     "at": [
+      3,
+      7
+     ]
+    }
+   ],
+   "formula": "Terminal value = year 10 cash x 1.02 / (7% - 2%)",
+   "formula_at": [
+    1,
+    9
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "63%",
+    "label": "of the estimate comes after year ten",
+    "at": [
+     3,
+     3
+    ]
+   },
+   "source": "Our calculation of today's value, 21 Dec 2026: 7% discount rate, 2% growth after year 10. The terminal value is $415B in year 10."
+  },
+  "share": {
+   "type": "prompt",
+   "kicker": "Step 5 of 6",
+   "title": "Get to one share",
+   "prompt": "What were Procter & Gamble's debt, cash and diluted shares for fiscal 2026?",
+   "result_label": "From the business to one share",
+   "rows": [
+    {
+     "label": "Whole business",
+     "value": "$334.7B",
+     "at": [
+      1,
+      6
+     ]
+    },
+    {
+     "label": "Net debt",
+     "value": "$24.2B",
+     "note": "$34.1B debt, $9.9B cash",
+     "at": [
+      1,
+      10
+     ]
+    },
+    {
+     "label": "Left for shareholders",
+     "value": "$310.5B",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Diluted shares",
+     "value": "2.42B",
+     "at": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "Value per share",
+     "value": "$128",
+     "at": [
+      2,
+      13
+     ],
+     "mark_at": [
+      2,
+      13
+     ]
+    }
+   ],
+   "aside": {
+    "value": "$128",
+    "label": "a share, with 3% growth and a 7% discount rate",
+    "at": [
+     2,
+     13
+    ]
+   },
+   "source": "Debt, cash and diluted shares: P&G fiscal 2026 results release, 29 Jul 2026. Reported cash flow is after $0.9B of interest. Our calculation, 21 Dec 2026."
+  },
+  "test": {
+   "type": "bars",
+   "kicker": "Step 6 of 6",
+   "title": "Change the discount rate",
+   "compact": true,
+   "bars": [
+    {
+     "label": "At 6%",
+     "value": 163.238,
+     "display": "$163",
+     "at": [
+      1,
+      9
+     ]
+    },
+    {
+     "label": "At 7%",
+     "value": 128.164,
+     "display": "$128",
+     "at": [
+      1,
+      14
+     ]
+    },
+    {
+     "label": "At 8%",
+     "value": 104.804,
+     "display": "$105",
+     "cls": "warn",
+     "at": [
+      1,
+      19
+     ],
+     "mark_at": [
+      1,
+      19
+     ]
+    }
+   ],
+   "formula": "Same cash flow, same 3% growth, same shares",
+   "formula_at": [
+    0,
+    2
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "$58",
+    "label": "between 6% and 8%",
+    "at": [
+     2,
+     7
+    ]
+   },
+   "source": "Value per share, our calculation on P&G fiscal 2026 numbers, 21 Dec 2026."
+  },
+  "range": {
+   "type": "range",
+   "kicker": "Step 6 of 6",
+   "title": "Compare a range with the price",
+   "axis": [
+    80,
+    240
+   ],
+   "low": 93.58,
+   "high": 220.08,
+   "low_label": "Low",
+   "high_label": "High",
+   "fv": 187.58,
+   "fv_label": "ValuEdge fair value",
+   "price": 174.28,
+   "price_label": "Close, 18 Dec 2026",
+   "band_at": [
+    0,
+    3
+   ],
+   "fv_at": [
+    0,
+    16
+   ],
+   "price_at": [
+    1,
+    15
+   ],
+   "rows": [
+    {
+     "label": "Confidence",
+     "value": "Low",
+     "note": "Its models disagree",
+     "at": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "Our simple DCF",
+     "value": "$105 to $163",
+     "note": "Discount rate 8% to 6%",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "label": "Margin of safety",
+     "value": "(value - price) / value",
+     "at": [
+      2,
+      25
+     ]
+    }
+   ],
+   "source": "ValuEdge Financial Data connector (get_stock_valuation), model updated 20 Dec 2026, retrieved 21 Dec 2026. Close: ValuEdge price history.",
+   "price_below": true
+  },
+  "end": {
+   "type": "end",
+   "line": "Write your intrinsic value as a range.",
+   "url": "valuedge.app/features/intrinsic-value-calculator",
+   "fine": "Research only. Not financial advice. Intrinsic value is an estimate."
+  }
+ },
+ "beats": [
+  {
+   "scene": "hook",
+   "chapter": "Why one number changes the answer",
+   "text": "Before you trust an intrinsic value, check this: one input moved my P&G value from $163 to $105 a share. Which one?",
+   "say": "Before you trust an intrinsic value, check this: one input moved my P and G value from one hundred sixty-three to one hundred five dollars a share. Which one?"
+  },
+  {
+   "scene": "hook",
+   "text": "I pulled the data with valuedge dot app, the tool we make, and I'd start there. Here's the math, in six steps."
+  },
+  {
+   "scene": "answer",
+   "chapter": "The short answer",
+   "text": "The short answer: to calculate the intrinsic value of a stock, forecast its free cash flow, discount each year back to today, and add a terminal value."
+  },
+  {
+   "scene": "answer",
+   "text": "Then subtract net debt, and divide by the number of shares. That's a discounted cash flow, or DCF.",
+   "say": "Then subtract net debt, and divide by the number of shares. That's a discounted cash flow, or D C F."
+  },
+  {
+   "scene": "answer",
+   "text": "ValuEdge has a calculator that does this with dated data, or you can do it by hand."
+  },
+  {
+   "scene": "base",
+   "chapter": "Step 1: Start with free cash flow",
+   "step": 1,
+   "text": "Step one. Start with free cash flow, the cash left after running the business and investing in it."
+  },
+  {
+   "scene": "base",
+   "text": "Procter and Gamble brought in nineteen point six billion dollars from operations in fiscal twenty twenty-six, and spent four point four billion on capital projects."
+  },
+  {
+   "scene": "base",
+   "text": "That leaves fifteen point one billion. Look at earlier years too, so one unusual year doesn't set your starting point."
+  },
+  {
+   "scene": "growth",
+   "chapter": "Step 2: Pick a growth rate",
+   "step": 2,
+   "text": "Step two. Pick a growth rate, and write down why."
+  },
+  {
+   "scene": "growth",
+   "text": "From twenty twenty-two to twenty twenty-six, P&G's free cash flow grew about two point eight percent a year, so I'll use three.",
+   "say": "From twenty twenty-two to twenty twenty-six, P and G's free cash flow grew about two point eight percent a year, so I'll use three."
+  },
+  {
+   "scene": "growth",
+   "text": "At three percent, fifteen point one billion becomes about twenty point four billion in year ten."
+  },
+  {
+   "scene": "discount",
+   "chapter": "Step 3: Discount each year to today",
+   "step": 3,
+   "text": "Step three. Discount each year back to today, because a dollar in ten years is worth less than a dollar now."
+  },
+  {
+   "scene": "discount",
+   "text": "The discount rate is the yearly return you want for the risk. I'll use seven percent. ValuEdge's own model used six point six."
+  },
+  {
+   "scene": "discount",
+   "text": "Year one's fifteen point six billion is worth fourteen point six today. Year ten's twenty point four is worth only ten point three."
+  },
+  {
+   "scene": "discount",
+   "text": "Add up all ten years, and you get about one hundred twenty-four billion dollars."
+  },
+  {
+   "scene": "cta",
+   "text": "You can skip the spreadsheet. The ValuEdge intrinsic value calculator shows the model and its assumptions, and the free plan has three shared research uses every seven days."
+  },
+  {
+   "scene": "cta",
+   "text": "The link is in the description."
+  },
+  {
+   "scene": "terminal",
+   "chapter": "Step 4: Add the terminal value",
+   "step": 4,
+   "text": "Step four. Add a terminal value, for all the years after year ten."
+  },
+  {
+   "scene": "terminal",
+   "text": "Take year ten, grow it by two percent, and divide by the discount rate minus that growth rate, so seven minus two."
+  },
+  {
+   "scene": "terminal",
+   "text": "That's about four hundred fifteen billion in year ten, or two hundred eleven billion today."
+  },
+  {
+   "scene": "terminal",
+   "text": "It makes up sixty-three percent of the whole estimate, and it rests on two guesses."
+  },
+  {
+   "scene": "share",
+   "chapter": "Step 5: Get to one share",
+   "step": 5,
+   "text": "Step five. Go from the whole business to one share."
+  },
+  {
+   "scene": "share",
+   "text": "The two parts add up to three hundred thirty-five billion. Subtract net debt, which is debt minus cash, about twenty-four billion."
+  },
+  {
+   "scene": "share",
+   "text": "Divide what's left by two point four two billion diluted shares. That's about one hundred twenty-eight dollars a share."
+  },
+  {
+   "scene": "share",
+   "text": "One caution: reported free cash flow is already after interest, so this simple version runs a little low."
+  },
+  {
+   "scene": "test",
+   "chapter": "Step 6: Test it, then compare the price",
+   "step": 6,
+   "text": "Step six. Change the discount rate before you trust the answer. That's the input from the start of the video."
+  },
+  {
+   "scene": "test",
+   "text": "At six percent, the same stock comes out at one hundred sixty-three dollars. At seven, one hundred twenty-eight. At eight, one hundred five."
+  },
+  {
+   "scene": "test",
+   "text": "So write your result down as a range."
+  },
+  {
+   "scene": "range",
+   "text": "ValuEdge gives a range too. It blends a cash flow model with multiples, and lands near one hundred eighty-eight dollars, between ninety-four and two hundred twenty."
+  },
+  {
+   "scene": "range",
+   "text": "It marks its confidence as low, because its models disagree. On December eighteenth, the stock closed at one hundred seventy-four."
+  },
+  {
+   "scene": "range",
+   "text": "That price sits inside the range, so these numbers alone don't call it cheap or expensive. A price well below your estimate is called a margin of safety."
+  },
+  {
+   "scene": "end",
+   "chapter": "Try it on your own stock",
+   "text": "To run your own stock, start with the ValuEdge intrinsic value calculator. The link is in the description."
+  },
+  {
+   "scene": "end",
+   "text": "This is research, not advice, and an intrinsic value is an estimate, never a fact."
+  }
+ ],
+ "description": "How to calculate intrinsic value of a stock with a DCF: the intrinsic value formula and a DCF valuation example on P&G, using ValuEdge (valuedge.app).\nRun your own stock in the calculator: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Start with free cash flow: operating cash flow minus capital spending. Look at several years.\n2. Pick a growth rate and write down why. Next year = this year x (1 + growth).\n3. Discount each year to today: cash in year n / (1 + discount rate)^n.\n4. Add a terminal value: year 10 cash x (1 + long-term growth) / (discount rate - long-term growth), then discount it too.\n5. Subtract net debt and divide by diluted shares.\n6. Change the discount rate, write the result as a range, and compare it with the price.\n\nPrompts used\n\"Show Procter & Gamble's operating cash flow, capital spending and free cash flow for the last five fiscal years.\"\n\"What were Procter & Gamble's debt, cash and diluted shares for fiscal 2026?\"\n\nThe worked example: Procter & Gamble (PG), fiscal year ended 30 June 2026\nOperating cash flow $19.556B, capital spending $4.409B, free cash flow $15.147B. Free cash flow in 2022 to 2025: $13.6B, $13.8B, $16.5B, $14.0B (2.8% a year from 2022 to 2026).\nAssumptions: 3% growth for 10 years, 7% discount rate, 2% growth after that.\nTen years of cash, valued today: $123.6B. Terminal value: $415.3B in year 10, $211.1B today, 63% of the total.\nWhole business $334.7B, net debt $24.2B (debt $34.1B, cash $9.9B), 2.4225B diluted shares: about $128 a share.\nAt a 6% discount rate: $163. At 8%: $105.\nSimplification: reported free cash flow is after interest ($877M in fiscal 2026), and net debt is subtracted as well, so this version runs a little low. A stricter model adds after-tax interest back first.\n\nValuEdge estimate for the same stock (model updated 20 Dec 2026, retrieved 21 Dec 2026): fair value $187.58, range $93.58 to $220.08, confidence low because its models disagree, 6.57% discount rate. Closing price on 18 Dec 2026: $174.28.\n\nPlans checked 21 Dec 2026 on valuedge.app/pricing: Free $0 with 3 shared research uses per 7 days.\n\nSources\nP&G fiscal year 2026 results: https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/\nHow ValuEdge estimates fair value: https://valuedge.app/help/how-valuation-lab-works\n\nDisclosure: ValuEdge makes this video and the calculator shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Intrinsic value is an estimate that depends on its assumptions.\n\n#IntrinsicValue #DCF #Investing",
+ "facts": [
+  {
+   "claim": "P&G FY2026 (to 30 Jun 2026): operating cash flow $19,556M, capital spending $4,409M, FCF $15,147M; FCF FY2022 13,567, FY2023 13,786, FY2024 16,524, FY2025 14,044 ($M). CAGR FY2022-2026 2.79%.",
+   "sources": [
+    "ValuEdge Financial Data get_company_financials PG, retrieved 2026-12-21T02:58:38Z",
+    "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/ (OCF, capex)",
+    "seo/data/intrinsic-value-pg-2026-12-21.json (rebuilt by the .py next to it)"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "claim": "Balance sheet 30 Jun 2026: cash $9,942M, debt due within one year $11,296M, long-term debt $22,842M (net debt $24,196M); FY2026 interest expense $877M; diluted shares 2,422.5M. Note: the connector's debt field is $35,026M (it is $888M above the two balance sheet debt lines), so the video uses the release's figures.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260729726941/en/",
+    "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/ (diluted shares)"
+   ],
+   "checked": "2026-12-21 (WebFetch)"
+  },
+  {
+   "claim": "DCF, 3% growth, 7% discount, 2% terminal: PV 10y 123.57, TV 415.27, PV TV 211.10 (63.08%), EV 334.67, equity 310.48 $bn, $128.16 a share. 6%: $163.24, 8%: $104.80, difference $58.43.",
+   "sources": [
+    "seo/data/intrinsic-value-pg-2026-12-21.json (rebuilt by the .py next to it)"
+   ],
+   "checked": "2026-12-21 (computed)"
+  },
+  {
+   "claim": "ValuEdge PG: fair value 187.58, range 93.58-220.08, confidence low ('Valuation methods disagree by more than 100%'), blended (DCF weight 0.4, multiples 0.6), WACC 6.57, updated 2026-12-20. Close 2026-12-18 174.28.",
+   "sources": [
+    "ValuEdge Financial Data get_stock_valuation PG, retrieved 2026-12-21T02:58:37Z",
+    "ValuEdge get_historical_stock_prices PG 1M"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "claim": "DCF method (EV = PV of forecast + PV of terminal value; TV = next-year cash / (WACC - g); minus debt plus cash; divide by diluted shares) and margin of safety = (fair value - price) / fair value.",
+   "sources": [
+    "https://valuedge.app/help/how-valuation-lab-works"
+   ],
+   "checked": "2026-12-21 (WebFetch)"
+  },
+  {
+   "claim": "ValuEdge Free plan $0; shared stock research 3 uses per 7 days. Calculator page: 'inspect the model, assumptions, scenario range'.",
+   "sources": [
+    "https://valuedge.app/pricing",
+    "https://valuedge.app/features/intrinsic-value-calculator"
+   ],
+   "checked": "2026-12-21 (WebFetch)"
+  }
+ ],
+ "research": {
+  "volumes": "NOT AVAILABLE - Ahrefs keywords-explorer-overview returned 'Insufficient plan' (HTTP 400) on 2026-12-21",
+  "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles, not autocomplete output.",
+  "demand_evidence_serp_2026-12-21": {
+   "'how to calculate intrinsic value of a stock'": [
+    "fool.com: three separate pages on intrinsic value, incl. how to calculate it in Excel",
+    "nasdaq.com: How to Calculate Intrinsic Values of Shares in Excel",
+    "interactivebrokers.com campus: What is the intrinsic value of a stock",
+    "cmcmarkets.com, forex.com, wallstreetprep.com, corporatefinanceinstitute.com: intrinsic value guides",
+    "tradingqna.com and seedly.sg: user questions asking how to calculate it"
+   ],
+   "video SERP": [
+    "ryanoconnellfinance.com: How to Value a Stock, Intrinsic Value Explained (video, 2.2K views listed, posted 30 Nov 2026)",
+    "rumble.com: How to calculate intrinsic value, full example",
+    "Simply Wall St: How to Calculate the Intrinsic Value of a Stock (2026)"
+   ]
+  },
+  "why_this_topic": "Head valuation question with publishers, brokers, forums and video creators all targeting it; it is the core ValuEdge feature and the site has a calculator page, so the CTA is direct.",
+  "serp_gap": "The Motley Fool page works a fictional company, never converts the DCF to a per-share value and runs one set of assumptions (read 2026-12-21). The recent O'Connell video also uses a fictional $45 company. This video runs a real, dated company from filing to per-share value and shows the $58 swing from the discount rate.",
+  "cannibalization": "2026-12-08 'how to find undervalued stocks' is a screening intent (find candidates, avoid traps); this is a calculation intent for one stock. PG is an example only; no ticker query is targeted.",
+  "candidates_scored": [
+   "how to calculate intrinsic value of a stock (chosen)",
+   "reverse dcf (good gap, narrower; next candidate)",
+   "how to track insider buying (SERP full of scrapers and SEC pages; close to the Congress trades cluster)"
+  ],
+  "competitor_urls": [
+   "https://www.fool.com/investing/how-to-invest/stocks/intrinsic-value/",
+   "https://ryanoconnellfinance.com/video/how-to-value-a-stock-intrinsic-value-explained/",
+   "https://www.interactivebrokers.com/campus/trading-lessons/what-is-the-intrinsic-value-of-a-stock/"
+  ]
+ }
+}

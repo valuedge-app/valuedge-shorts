@@ -1,0 +1,117 @@
+{
+ "inputs": {
+  "operating_cash_flow_bn": 19.556,
+  "capital_spending_bn": 4.409,
+  "cash_bn": 9.942,
+  "debt_due_1y_bn": 11.296,
+  "long_term_debt_bn": 22.842,
+  "diluted_shares_bn": 2.4225,
+  "fiscal_year_end": "2026-06-30"
+ },
+ "fcf_bn": 15.147,
+ "net_debt_bn": 24.196,
+ "base": {
+  "growth": 0.03,
+  "discount": 0.07,
+  "terminal_growth": 0.02,
+  "rows": [
+   {
+    "year": 1,
+    "fcf_bn": 15.601410000000001,
+    "pv_bn": 14.580757009345795
+   },
+   {
+    "year": 2,
+    "fcf_bn": 16.069452300000002,
+    "pv_bn": 14.035681980959037
+   },
+   {
+    "year": 3,
+    "fcf_bn": 16.551535869000002,
+    "pv_bn": 13.510983589147484
+   },
+   {
+    "year": 4,
+    "fcf_bn": 17.048081945070003,
+    "pv_bn": 13.005900090487764
+   },
+   {
+    "year": 5,
+    "fcf_bn": 17.559524403422103,
+    "pv_bn": 12.519698217946164
+   },
+   {
+    "year": 6,
+    "fcf_bn": 18.086310135524766,
+    "pv_bn": 12.051672116340699
+   },
+   {
+    "year": 7,
+    "fcf_bn": 18.62889943959051,
+    "pv_bn": 11.60114231759899
+   },
+   {
+    "year": 8,
+    "fcf_bn": 19.187766422778225,
+    "pv_bn": 11.167454754324261
+   },
+   {
+    "year": 9,
+    "fcf_bn": 19.76339941546157,
+    "pv_bn": 10.749979810237372
+   },
+   {
+    "year": 10,
+    "fcf_bn": 20.356301397925417,
+    "pv_bn": 10.348111406116347
+   }
+  ],
+  "pv_10y_bn": 123.57138129250392,
+  "terminal_value_bn": 415.2685485176785,
+  "pv_terminal_bn": 211.10147268477348,
+  "enterprise_bn": 334.6728539772774,
+  "terminal_share_pct": 63.07696312265177,
+  "equity_bn": 310.47685397727736,
+  "per_share": 128.16382001126001
+ },
+ "discount_sensitivity": {
+  "0.06": 163.2378963860125,
+  "0.065": 143.74829019010187,
+  "0.07": 128.16382001126001,
+  "0.075": 115.41918190529596,
+  "0.08": 104.80418472799602
+ },
+ "growth_sensitivity": {
+  "0.02": 117.56565531475741,
+  "0.03": 128.16382001126001,
+  "0.04": 139.64538030877122
+ },
+ "fcf_history_bn": {
+  "2022": 13.567,
+  "2023": 13.786,
+  "2024": 16.524,
+  "2025": 14.044,
+  "2026": 15.147
+ },
+ "fcf_cagr_2022_2026_pct": 2.7923275747104626,
+ "valuedge": {
+  "fair_value": 187.58,
+  "low": 93.58,
+  "high": 220.08,
+  "confidence": "low",
+  "price": 174.28,
+  "price_date": "2026-12-18",
+  "wacc_pct": 6.57,
+  "terminal_growth_pct": 2,
+  "dcf_value": 220.08,
+  "multiples_value": 165.91,
+  "last_updated": "2026-12-20T18:27:17Z",
+  "tool": "Financial Data by ValuEdge get_stock_valuation, retrieved 2026-12-21T02:58:37Z"
+ },
+ "sources": [
+  "Financial Data by ValuEdge get_company_financials PG, retrieved 2026-12-21T02:58:38Z (OCF, capex, FCF, cash)",
+  "https://www.businesswire.com/news/home/20260729726941/en/ (P&G FY2026 release: OCF, capex, cash, debt, interest expense $877M)",
+  "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/ (OCF, capex, diluted shares 2,422.5M)",
+  "ValuEdge get_historical_stock_prices PG 1M, close 2026-12-18 174.28"
+ ]
+}

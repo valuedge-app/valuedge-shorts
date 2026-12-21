@@ -1,0 +1,77 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 73,
+  "band": "STRONG",
+  "formula": "The Question",
+  "parts": {
+   "SPECIFICITY": 90,
+   "ADDRESS": 76,
+   "STAKES": 62,
+   "CURIOSITY": 76,
+   "BREVITY": 100
+  },
+  "text": "Before you trust an intrinsic value, check this: one input moved my P&G value from $163 to $105 a share. Which one?"
+ },
+ "package": {
+  "ok": true,
+  "score": 98,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"How to Calculate the Intrinsic Value of...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "58 characters, inside the 60-character desktop cut",
+   "carries a concrete figure (6)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Off by"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "how to calculate intrinsic value of a stock",
+   "intrinsic value formula",
+   "dcf valuation example"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 62,
+  "names_subject": true,
+  "starts_s": 18.528
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 7,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 11.755,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}
