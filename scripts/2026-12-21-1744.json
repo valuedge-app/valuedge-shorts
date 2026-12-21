@@ -1,0 +1,148 @@
+{
+ "slug": "2026-12-21-1744",
+ "title": "Since When?",
+ "film": true,
+ "seed": 31,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Bookworm Bill (the reader 'you'), the club members as drawn, the reporter, the auditors, the parade, the bus and all sets are invented cartoon illustrations; no real person is depicted or named.",
+ "tiktok_beats": [
+  0,
+  2,
+  3,
+  6,
+  7,
+  8,
+  10,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "Small-town ladies beat the stock market. Then somebody checked the math."
+  },
+  {
+   "text": "It's the nineteen nineties, in Beardstown, Illinois. You're Bookworm Bill."
+  },
+  {
+   "text": "An investment club, average age about seventy, says it makes twenty-three percent a year, for ten years."
+  },
+  {
+   "text": "The whole market made about fifteen."
+  },
+  {
+   "text": "Their book sells eight hundred thousand copies. You buy three, and underline everything."
+  },
+  {
+   "text": "Then a magazine reporter reads the small print, and raises an eyebrow."
+  },
+  {
+   "text": "Auditors reopen the books. The real number is nine."
+  },
+  {
+   "text": "So did the ladies cheat?"
+  },
+  {
+   "text": "Nope. The club blamed a computer slip."
+  },
+  {
+   "text": "You see, you sprint for a bus. For ten seconds, you're an Olympian. Now call that your marathon speed."
+  },
+  {
+   "text": "Twenty-three percent was two good years. The book stretched it over ten."
+  },
+  {
+   "text": "That number sat right there on the cover.",
+   "twist": true
+  },
+  {
+   "text": "Almost nobody asked: since when?",
+   "finale": true
+  },
+  {
+   "text": "Would you have trusted that number? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Beardstown (Illinois) women's investment club claimed a 23.4% average annual return for 1984-1993, on its book's cover",
+   "sources": [
+    "https://time.com/archive/6732498/jail-the-beardstown-ladies",
+    "https://money.cnn.com/1998/03/17/investing/beardstown/",
+    "https://www.deseret.com/1998/3/18/19369525/beardstown-ladies-sorry-for-slip-up/",
+    "https://publishersweekly.com/pw/print/20000207/35539-pw-n-y-court-dismisses-beardstown-fraud-suit.html"
+   ]
+  },
+  {
+   "claim": "Members' average age about 70 (68 in 1995, about 70 in 1998)",
+   "sources": [
+    "https://money.cnn.com/1998/03/17/investing/beardstown/",
+    "https://csmonitor.com/1995/0403/03014.html"
+   ]
+  },
+  {
+   "claim": "The S&P 500 returned 14.9% a year over the same ten years (about 15%)",
+   "sources": [
+    "https://time.com/archive/6732498/jail-the-beardstown-ladies",
+    "https://g.foolcdn.com/Features/1998/sp980414FoolonBeardstown001.htm",
+    "https://www.deseret.com/1998/3/18/19369525/beardstown-ladies-sorry-for-slip-up/",
+    "https://www.npr.org/1998/03/18/1026769/errors-in-beardstown"
+   ]
+  },
+  {
+   "claim": "The first book sold about 800,000 copies",
+   "sources": [
+    "https://time.com/archive/6732498/jail-the-beardstown-ladies",
+    "https://publishersweekly.com/pw/print/20000207/35539-pw-n-y-court-dismisses-beardstown-fraud-suit.html"
+   ]
+  },
+  {
+   "claim": "A Chicago magazine journalist questioned the return, citing a small-print disclaimer",
+   "sources": [
+    "https://www.cbsnews.com/news/were-beardstown-profits-inflated",
+    "https://g.foolcdn.com/Features/1998/sp980414FoolonBeardstown001.htm",
+    "https://en.wikipedia.org/wiki/Beardstown_Ladies"
+   ]
+  },
+  {
+   "claim": "Price Waterhouse's recalculation: 9.1% a year for 1984-1993",
+   "sources": [
+    "https://time.com/archive/6732498/jail-the-beardstown-ladies",
+    "https://money.cnn.com/1998/03/17/investing/beardstown/",
+    "https://www.deseret.com/1998/3/18/19369525/beardstown-ladies-sorry-for-slip-up/",
+    "https://g.foolcdn.com/Features/1998/sp980414FoolonBeardstown001.htm"
+   ]
+  },
+  {
+   "claim": "The club blamed a computer input error: the 23.4% was a roughly two-year (1991-92) return presented as ten-year. The popular 'they counted their dues as profit' explanation was dropped after the audit",
+   "sources": [
+    "https://money.cnn.com/1998/03/17/investing/beardstown/",
+    "https://www.deseret.com/1998/3/18/19369525/beardstown-ladies-sorry-for-slip-up/",
+    "https://g.foolcdn.com/Features/1998/sp980414FoolonBeardstown001.htm",
+    "https://time.com/archive/6732498/jail-the-beardstown-ladies"
+   ]
+  },
+  {
+   "claim": "Through 1997 the club averaged 15.3% vs 17.2% for the S&P 500 (caption only)",
+   "sources": [
+    "https://time.com/archive/6732498/jail-the-beardstown-ladies",
+    "https://g.foolcdn.com/Features/1998/sp980414FoolonBeardstown001.htm"
+   ]
+  }
+ ],
+ "caption": "Small-town ladies beat the stock market. Then somebody checked the math.\nThe Beardstown Ladies' bestseller promised 23.4% a year for ten years. Auditors found 9.1%, while the S&P 500 made about 15%. The club blamed a computer input error: the 23.4% covered roughly two good years, not ten. Through 1997 they averaged 15.3%, which is still respectable.\n#investing #stockmarkethistory #returns #investmentclub #longterminvesting\nWould you have trusted that number? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The Ladies Who Beat Wall Street, Until Someone Checked the Math",
+ "sources": [
+  "https://time.com/archive/6732498/jail-the-beardstown-ladies",
+  "https://money.cnn.com/1998/03/17/investing/beardstown/",
+  "https://www.deseret.com/1998/3/18/19369525/beardstown-ladies-sorry-for-slip-up/",
+  "https://www.npr.org/1998/03/18/1026769/errors-in-beardstown",
+  "https://publishersweekly.com/pw/print/20000207/35539-pw-n-y-court-dismisses-beardstown-fraud-suit.html",
+  "https://g.foolcdn.com/Features/1998/sp980414FoolonBeardstown001.htm",
+  "https://www.cbsnews.com/news/were-beardstown-profits-inflated",
+  "https://csmonitor.com/1995/0403/03014.html",
+  "https://en.wikipedia.org/wiki/Beardstown_Ladies"
+ ]
+}
