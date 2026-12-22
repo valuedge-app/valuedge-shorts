@@ -1,0 +1,424 @@
+1
+00:00:01,150 --> 00:00:04,018
+Before you trust a death cross, check this:
+
+2
+00:00:03,878 --> 00:00:06,808
+QQQ's came 16 trading days after the bottom.
+
+3
+00:00:06,668 --> 00:00:07,614
+Why so late,
+
+4
+00:00:07,474 --> 00:00:09,390
+and what could it cost you?
+
+5
+00:00:09,830 --> 00:00:12,421
+I pulled the data with valuedge dot app,
+
+6
+00:00:12,281 --> 00:00:13,497
+the tool we make,
+
+7
+00:00:13,357 --> 00:00:14,752
+and I'd start there.
+
+8
+00:00:14,612 --> 00:00:16,724
+Here's how to read both crosses,
+
+9
+00:00:16,584 --> 00:00:17,601
+in six steps.
+
+10
+00:00:17,841 --> 00:00:19,072
+The short answer:
+
+11
+00:00:18,932 --> 00:00:21,680
+a golden cross is when a stock's fifty-day
+
+12
+00:00:21,540 --> 00:00:25,198
+moving average crosses above its two hundred-day average.
+
+13
+00:00:25,058 --> 00:00:27,078
+A death cross is the opposite,
+
+14
+00:00:26,938 --> 00:00:29,241
+with the fifty-day crossing below.
+
+15
+00:00:29,481 --> 00:00:31,403
+Both are built from past prices,
+
+16
+00:00:31,263 --> 00:00:33,022
+so they confirm a trend late.
+
+17
+00:00:32,882 --> 00:00:34,898
+They don't predict the next move.
+
+18
+00:00:35,138 --> 00:00:36,933
+You can check both averages
+
+19
+00:00:36,793 --> 00:00:38,648
+for any stock with ValuEdge,
+
+20
+00:00:38,508 --> 00:00:39,949
+or work them out from
+
+21
+00:00:39,809 --> 00:00:41,838
+daily closes. Step one.
+
+22
+00:00:41,698 --> 00:00:43,247
+Get the two averages.
+
+23
+00:00:43,107 --> 00:00:45,746
+A fifty-day moving average is the mean
+
+24
+00:00:45,606 --> 00:00:47,965
+of the last fifty closing prices.
+
+25
+00:00:48,205 --> 00:00:50,532
+SPY closed at about seven hundred
+
+26
+00:00:50,392 --> 00:00:53,426
+thirty-one dollars on December twenty-first.
+
+27
+00:00:53,286 --> 00:00:56,127
+Its fifty-day average is seven forty-one,
+
+28
+00:00:55,987 --> 00:00:59,126
+and its two hundred-day is seven thirty-five.
+
+29
+00:00:59,366 --> 00:01:01,029
+So the fifty-day still sits
+
+30
+00:01:00,889 --> 00:01:02,497
+above the two hundred-day,
+
+31
+00:01:02,357 --> 00:01:04,925
+by less than one percent. Step two.
+
+32
+00:01:04,785 --> 00:01:06,527
+Know which cross is which.
+
+33
+00:01:06,387 --> 00:01:07,595
+In a death cross,
+
+34
+00:01:07,455 --> 00:01:10,383
+the fifty-day drops below the two hundred-day,
+
+35
+00:01:10,243 --> 00:01:13,152
+and traders read it as a confirmed downtrend.
+
+36
+00:01:13,392 --> 00:01:14,634
+In a golden cross,
+
+37
+00:01:14,494 --> 00:01:17,419
+the fifty-day climbs above the two hundred-day,
+
+38
+00:01:17,279 --> 00:01:18,811
+which traders read as a
+
+39
+00:01:18,671 --> 00:01:21,034
+confirmed uptrend. Either way,
+
+40
+00:01:20,894 --> 00:01:22,903
+the cross comes after the move.
+
+41
+00:01:22,763 --> 00:01:24,771
+A fifty-day average needs weeks
+
+42
+00:01:24,631 --> 00:01:26,154
+of new prices to turn.
+
+43
+00:01:26,394 --> 00:01:27,995
+Step three. Watch the gap
+
+44
+00:01:27,855 --> 00:01:29,287
+between the two lines,
+
+45
+00:01:29,147 --> 00:01:30,563
+as well as the cross.
+
+46
+00:01:30,803 --> 00:01:32,182
+On October seventh,
+
+47
+00:01:32,042 --> 00:01:34,411
+SPY's fifty-day was six point three
+
+48
+00:01:34,271 --> 00:01:36,619
+percent above its two hundred-day.
+
+49
+00:01:36,859 --> 00:01:38,816
+By December twenty-first,
+
+50
+00:01:38,676 --> 00:01:40,214
+the gap was down to
+
+51
+00:01:40,074 --> 00:01:42,030
+zero point eight percent.
+
+52
+00:01:41,890 --> 00:01:43,009
+If it closes,
+
+53
+00:01:42,869 --> 00:01:45,315
+expect death cross headlines for
+
+54
+00:01:45,175 --> 00:01:46,892
+the S&P 500 fund too.
+
+55
+00:01:47,132 --> 00:01:50,465
+You can get these numbers without a spreadsheet.
+
+56
+00:01:50,325 --> 00:01:53,007
+Connect ValuEdge to ChatGPT or Claude,
+
+57
+00:01:52,867 --> 00:01:54,571
+and ask for any stock's
+
+58
+00:01:54,431 --> 00:01:57,178
+fifty-day and two hundred-day averages,
+
+59
+00:01:57,038 --> 00:01:58,521
+with the data date.
+
+60
+00:01:58,761 --> 00:02:01,067
+The free plan includes three shared
+
+61
+00:02:00,927 --> 00:02:02,992
+research uses every seven days.
+
+62
+00:02:02,852 --> 00:02:06,067
+The link is in the description. Step four.
+
+63
+00:02:05,927 --> 00:02:08,590
+Find the exact day the lines crossed.
+
+64
+00:02:08,450 --> 00:02:11,352
+Here's the Nasdaq one hundred fund, QQQ.
+
+65
+00:02:11,592 --> 00:02:14,173
+In early October its fifty-day was seven
+
+66
+00:02:14,033 --> 00:02:16,970
+point seven percent above the two hundred-day.
+
+67
+00:02:16,830 --> 00:02:18,339
+On December fifteenth,
+
+68
+00:02:18,199 --> 00:02:20,243
+the fifty-day slipped under it.
+
+69
+00:02:20,103 --> 00:02:21,711
+That's the death cross.
+
+70
+00:02:21,951 --> 00:02:24,458
+Market news sites reported a Nasdaq one
+
+71
+00:02:24,318 --> 00:02:26,627
+hundred death cross that same week.
+
+72
+00:02:26,867 --> 00:02:28,321
+Step five. Check what the
+
+73
+00:02:28,181 --> 00:02:29,575
+price had already done.
+
+74
+00:02:29,815 --> 00:02:31,952
+QQQ hit a closing high of about
+
+75
+00:02:31,812 --> 00:02:34,824
+seven hundred sixty dollars on October sixth,
+
+76
+00:02:34,684 --> 00:02:36,884
+then fell almost twenty percent,
+
+77
+00:02:36,744 --> 00:02:39,671
+to six hundred eight on November twentieth.
+
+78
+00:02:39,911 --> 00:02:41,527
+The death cross came sixteen
+
+79
+00:02:41,387 --> 00:02:43,003
+trading days after that low,
+
+80
+00:02:42,863 --> 00:02:44,378
+when the price was already
+
+81
+00:02:44,238 --> 00:02:45,639
+three percent above it.
+
+82
+00:02:45,879 --> 00:02:47,604
+By December twenty-first,
+
+83
+00:02:47,464 --> 00:02:49,921
+QQQ was eight percent above its close
+
+84
+00:02:49,781 --> 00:02:51,446
+on the day of the cross.
+
+85
+00:02:51,306 --> 00:02:52,787
+That's four sessions,
+
+86
+00:02:52,647 --> 00:02:54,251
+so it proves nothing on
+
+87
+00:02:54,111 --> 00:02:55,805
+its own. Step six.
+
+88
+00:02:55,665 --> 00:02:57,972
+Weigh one cross against its history,
+
+89
+00:02:57,832 --> 00:02:59,887
+and use it with other evidence.
+
+90
+00:03:00,127 --> 00:03:03,072
+Trefis counted twenty-four earlier Nasdaq one
+
+91
+00:03:02,932 --> 00:03:06,061
+hundred death crosses since nineteen eighty-six.
+
+92
+00:03:05,921 --> 00:03:07,769
+The index was higher a year
+
+93
+00:03:07,629 --> 00:03:09,517
+later after twenty of them.
+
+94
+00:03:09,757 --> 00:03:11,711
+It was also higher at the next
+
+95
+00:03:11,571 --> 00:03:14,462
+golden cross in twenty-one of the twenty-four.
+
+96
+00:03:14,322 --> 00:03:16,394
+But it often fell further first,
+
+97
+00:03:16,254 --> 00:03:18,716
+by a median of five point one percent.
+
+98
+00:03:18,956 --> 00:03:21,145
+So treat a golden cross or a death
+
+99
+00:03:21,005 --> 00:03:23,251
+cross as a late summary of a trend.
+
+100
+00:03:23,111 --> 00:03:24,129
+Check the gap,
+
+101
+00:03:23,989 --> 00:03:26,568
+the date and where the price already is.
+
+102
+00:03:26,808 --> 00:03:29,567
+To check the averages on your own stocks,
+
+103
+00:03:29,427 --> 00:03:31,998
+connect ValuEdge to your AI assistant.
+
+104
+00:03:31,858 --> 00:03:34,033
+The link is in the description.
+
+105
+00:03:34,273 --> 00:03:36,298
+This is research, not advice.
+
+106
+00:03:36,158 --> 00:03:38,976
+Past crosses don't predict future prices.
+

@@ -1,0 +1,72 @@
+{
+ "SPY": {
+  "window": [
+   "2026-10-07",
+   "2026-12-21"
+  ],
+  "last": {
+   "date": "2026-12-21",
+   "close": 731.48,
+   "sma50": 741.0566,
+   "sma200": 735.2652,
+   "gap_pct": 0.79
+  },
+  "first": {
+   "date": "2026-10-07",
+   "sma50": 765.1894,
+   "sma200": 720.1357,
+   "gap_pct": 6.26
+  },
+  "closing_high": {
+   "date": "2026-10-06",
+   "close": 779.09
+  },
+  "crosses": []
+ },
+ "QQQ": {
+  "window": [
+   "2026-10-07",
+   "2026-12-21"
+  ],
+  "last": {
+   "date": "2026-12-21",
+   "close": 677.99,
+   "sma50": 676.6674,
+   "sma200": 687.2344,
+   "gap_pct": -1.54
+  },
+  "first": {
+   "date": "2026-10-07",
+   "sma50": 721.452,
+   "sma200": 670.1879,
+   "gap_pct": 7.65
+  },
+  "closing_high": {
+   "date": "2026-10-06",
+   "close": 759.66
+  },
+  "crosses": [
+   {
+    "date": "2026-12-15",
+    "kind": "death",
+    "close": 626.53
+   }
+  ],
+  "low_after_high": {
+   "date": "2026-11-20",
+   "close": 608.45,
+   "drop_pct": -19.9
+  },
+  "at_cross": {
+   "date": "2026-12-15",
+   "close": 626.53,
+   "sma50": 683.75,
+   "sma200": 686.0,
+   "vs_low_pct": 2.97,
+   "vs_high_pct": -17.52,
+   "sessions_after_low": 16,
+   "sessions_after_high": 49
+  },
+  "after_cross_pct": 8.21
+ }
+}

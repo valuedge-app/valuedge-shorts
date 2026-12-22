@@ -1,0 +1,41 @@
+Golden cross vs death cross: what is a golden cross, what a death cross means for a stock, and how to read the 50 and 200-day averages, with ValuEdge (valuedge.app).
+Check any stock's moving averages in ChatGPT or Claude: https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-22-golden-cross-vs-death-cross
+
+Chapters
+0:00 Why QQQ's death cross came late
+0:17 The short answer
+0:41 Step 1: Find the 50-day and 200-day averages
+1:04 Step 2: Golden cross vs death cross
+1:26 Step 3: Watch the gap between the lines
+2:05 Step 4: Find the date of the cross
+2:26 Step 5: Check what the price already did
+2:55 Step 6: Weigh one cross against its history
+3:26 Check your own stocks
+
+The six steps
+1. Get the two averages: the 50-day and 200-day simple moving averages (the mean of the last 50 or 200 closes).
+2. Golden cross = the 50-day crosses above the 200-day. Death cross = the 50-day crosses below the 200-day.
+3. Watch the gap between the lines, as well as the cross.
+4. Find the exact date of the cross.
+5. Check what the price already did before the cross.
+6. Weigh one cross against its history and use it with other evidence.
+
+Prompt used
+"Show SPY's latest close and its 50-day and 200-day simple moving averages, with the data date."
+
+Data shown (split-adjusted daily closes, ValuEdge, retrieved 22 Dec 2026)
+SPY, 21 Dec 2026: close $731.48, 50-day $741.06, 200-day $735.27 (50-day 0.8% above). On 7 Oct 2026 the gap was 6.3%.
+QQQ: closing high $759.66 (6 Oct 2026), lowest close $608.45 (20 Nov 2026, -19.9%). Death cross on 15 Dec 2026 (50-day $683.75, 200-day $686.00), 16 trading days after that low, with the close at $626.53, 3.0% above the low. Close on 21 Dec 2026: $677.99 (+8.2% from the cross day, four sessions).
+
+History: Trefis (16 Dec 2026) counted 24 earlier Nasdaq-100 death crosses since 1986. The index was higher a year later in 20 of them, and higher at the next golden cross in 21 of 24, with a median further drop of 5.1% after the cross. FactSet's study of US stocks (crosses 1998 to 2018) found that "death crosses also have positive returns and even outperform golden crosses in our current bull market".
+
+Plans checked on valuedge.app/pricing (page as served 21 Dec 2026): Free $0 with 3 shared research uses per 7 days.
+
+Sources
+Trefis on the Nasdaq-100 death cross: https://trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16
+FactSet, Are golden and death crosses a good bet?: https://insight.factset.com/are-golden-and-death-crosses-a-good-bet
+Connect ValuEdge to an AI assistant: https://valuedge.app/connect
+
+Disclosure: ValuEdge makes this video and the tool shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Moving-average crosses describe past prices and do not predict future prices.
+
+#GoldenCross #DeathCross #TechnicalAnalysis

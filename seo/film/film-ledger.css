@@ -132,3 +132,4 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
 .ledger .pin.fvk b{color:#1F7A52}.ledger .pin.fvk i{background:#1F7A52}.ledger .pin.pxk b{color:#12263A}.ledger .pin.pxk i{background:#12263A}
 .ledger .pin span,.ledger .mk span{color:#5B7083}
 .ledger .pin.below{padding-top:164px}
+.ledger .lg1{stroke:#12263A;stroke-width:5}.ledger .lg2{stroke:#2F6DA8;stroke-width:5}

@@ -1748,6 +1748,130 @@
    "slot": "2026-12-21T12:00:00+02:00",
    "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-21 05:18 Asia/Jerusalem; previous upload 2026-12-20 11:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-21/2026-12-21-calculate-intrinsic-value.mp4",
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=Fl8nAsAYKOo",
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "notes": "engine.js fix this run: `range` pins were drawn right of their value because reveal() overwrote the CSS centering. The published 2026-12-05 and 2026-12-08 videos used the old range scene; their printed numbers are unaffected, but their pin positions may be shifted by half a label width (not re-checked).",
+   "published_note": "Buffer get_post 2026-12-22: status sent, sentAt 2026-12-21T10:00:54Z, externalLink returned."
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "2026-12-22-golden-cross-vs-death-cross",
+   "primary_keyword": "golden cross vs death cross",
+   "secondary_keywords": [
+    "what is a golden cross",
+    "death cross stock",
+    "50 day and 200 day moving average",
+    "nasdaq death cross",
+    "moving average crossover"
+   ],
+   "intent": "informational / definition and how to read a technical signal, with tool sub-intent (check moving averages in ChatGPT or Claude)",
+   "cluster": "Technical analysis",
+   "title": "Golden Cross vs Death Cross: The 50 and 200-Day Test",
+   "example_ticker": "QQQ and SPY (examples only)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/connect",
+   "utm_link": "https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-22-golden-cross-vs-death-cross",
+   "destination_verified": true,
+   "destination_note": "2026-12-22: WebFetch loaded H1 'Connect your AI assistant to ValuEdge' (full MCP server and focused Stock Analysis connector include daily technical analysis; technicals use the account allowance; setup guides for ChatGPT, Claude and others). Pricing page fetched this run (copy served 2026-12-21 06:27 UTC): Free $0, shared stock research 3 uses per 7 days. /features/technical-analysis and /features/backtesting were also read but are Unlimited-only, so /connect was chosen. Raw MP4 URL: HTTP 200, 12,189,147 bytes (matches file).",
+   "research": {
+    "volumes": "NOT AVAILABLE - Ahrefs keywords-explorer-overview returned 'Insufficient plan' (HTTP 400) on 2026-12-22",
+    "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+    "demand_evidence_serp_2026-12-22": {
+     "'golden cross vs death cross explained stocks'": [
+      "nasdaq.com: Understanding Golden Crosses and Death Crosses",
+      "cmcmarkets.com: Golden Cross and Death Cross Explained",
+      "cointelegraph.com: Golden cross vs death cross explained",
+      "investing.com, supermoney.com, tradezero.com, kotaksecurities.com, wallstreetmojo.com, coinmarketcap.com, binance.us: dedicated pages",
+      "insight.factset.com: Are golden and death crosses a good bet"
+     ],
+     "'what is a golden cross stock moving average 50 200'": [
+      "seekingalpha.com, corporatefinanceinstitute.com (2 pages), fool.com, fool.ca, foxbusiness.com, sofi.com, moomoo.com, kraken.com, plus500.com: 'What is a golden cross' pages"
+     ],
+     "news, 'Nasdaq QQQ death cross December 2026'": [
+      "247wallst.com 15 Dec 2026: The Nasdaq-100 Is About to Flash a Death Cross",
+      "trefis.com 16 Dec 2026: The Nasdaq Just Flashed A Death Cross",
+      "zerohedge.com 15 Dec 2026, pro.thestreet.com, financefeeds.com, fourweekmba.com"
+     ]
+    },
+    "why_this_topic": "Evergreen technical-analysis definition query with a deep SERP of brokers, publishers and crypto sites, plus a live news hook (Nasdaq-100 death cross on 15 Dec 2026, SPY 0.8% from one). ValuEdge's connectors return the 50/200-day averages, so the CTA (connect to ChatGPT/Claude) follows directly.",
+    "serp_gap": "Top pages define the crosses with generic or illustrative charts and present them as buy/sell signals; none shows a dated, current cross with the lag measured (QQQ's came 16 trading days after its lowest close, 17.5% below its high) or the gap shrinking on SPY with every number traced to data.",
+    "cannibalization": "No library entry targets moving averages or crosses. Closest: 2026-12-10 'how to read rsi' and 2026-12-11 'how to read macd' (different indicators, different intent). Trefis/FactSet history is context only. No Short in the last 15 posted.json entries covers moving-average crosses.",
+    "candidates_scored": [
+     "golden cross vs death cross (chosen: deep SERP, live dated example, connector data, no overlap)",
+     "what is a good P/E ratio (deep SERP: Fidelity, Nasdaq, SmartAsset; good later candidate)",
+     "stock market MCP server (commercial, but valuedge.app/blog/stock-market-mcp already targets it on the web)",
+     "reverse dcf (narrow; would follow yesterday's DCF video)",
+     "golden-cross screen of fresh crosses: ValuEdge technical screen returned data_source_unavailable three times (session still being verified), so no live golden-cross list"
+    ],
+    "competitor_urls": [
+     "https://www.nasdaq.com/articles/understanding-golden-crosses-and-death-crosses/",
+     "https://www.cmcmarkets.com/en-gb/technical-analysis/golden-cross-and-death-cross-explained",
+     "https://cointelegraph.com/explained/golden-cross-vs-death-cross-explained",
+     "https://www.fool.com/terms/g/golden-cross"
+    ]
+   },
+   "facts_sources": [
+    [
+     "ValuEdge Technical Analysis get_stock_technicals SPY, technicalAsOf 2026-12-21, retrieved 2026-12-22T03:05:57Z",
+     "ValuEdge get_historical_stock_prices AMEX:SPY 1Y, retrieved 2026-12-22T03:06:33Z (seo/data/SPY-1Y-raw-2026-12-22.json)",
+     "seo/data/golden-cross-2026-12-22.json (rebuilt by the .py next to it)"
+    ],
+    [
+     "ValuEdge get_historical_stock_prices NASDAQ:QQQ 1Y, retrieved 2026-12-22T03:07:57Z (seo/data/QQQ-1Y-raw-2026-12-22.json)",
+     "ValuEdge Technical Analysis get_stock_technicals QQQ (compare), technicalAsOf 2026-12-21, retrieved 2026-12-22T03:07:18Z (sma50 676.6674, sma200 687.2344, sma50Vs200State below)",
+     "seo/data/golden-cross-2026-12-22.json (rebuilt by the .py next to it)"
+    ],
+    [
+     "https://www.zerohedge.com/news/2026-12-15/nasdaq-100-death-cross-watch-21-dma-marketterminalcoms-tuesday-premarket-121526 (title, WebSearch 2026-12-22)",
+     "https://trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16"
+    ],
+    [
+     "https://trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16"
+    ],
+    [
+     "https://insight.factset.com/are-golden-and-death-crosses-a-good-bet"
+    ],
+    [
+     "https://www.nasdaq.com/articles/understanding-golden-crosses-and-death-crosses/",
+     "https://www.cmcmarkets.com/en-gb/technical-analysis/golden-cross-and-death-cross-explained"
+    ],
+    [
+     "https://valuedge.app/pricing (WebFetch 2026-12-22, page copy served 2026-12-21 06:27 UTC)",
+     "https://valuedge.app/connect (WebFetch 2026-12-22)"
+    ]
+   ],
+   "transcript": "seo/published/2026-12-22-golden-cross-vs-death-cross/transcript.txt",
+   "thumbnail": "seo/published/2026-12-22-golden-cross-vs-death-cross/thumbnail.jpg (1280x720; upload by hand in YouTube Studio, Buffer cannot set it)",
+   "qa": {
+    "pass": true,
+    "duration_s": 221.33,
+    "size_mb": 12.2,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.3,
+    "caption_words": 590,
+    "hook_score": 77,
+    "gate": {
+     "hook": true,
+     "package": true,
+     "queries": true,
+     "answer": true,
+     "sources": true,
+     "cta": true,
+     "humanizer": true,
+     "claims": true,
+     "opening": true
+    },
+    "manual": "Every on-screen number traced to seo/data/golden-cross-2026-12-22.json (rebuilt by the .py next to it from the saved ValuEdge closes), the ValuEdge technicals (SPY and QQQ 50/200-day values match to 4 decimals) or the Trefis article (16 Dec 2026). Contact sheet, stills and two frames of the final MP4 reviewed; transcript read against the slides. Human ear-check of voice and music still recommended."
+   },
+   "buffer_post_id": "6b29edd08ce2727aa11988f7",
+   "slot": "2026-12-22T13:00:00+02:00",
+   "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-22 05:25 Asia/Jerusalem; previous upload 2026-12-21 12:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-22/2026-12-22-golden-cross-vs-death-cross.mp4",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -1755,7 +1879,7 @@
     "d30": null,
     "d90": null
    },
-   "notes": "engine.js fix this run: `range` pins were drawn right of their value because reveal() overwrote the CSS centering. The published 2026-12-05 and 2026-12-08 videos used the old range scene; their printed numbers are unaffected, but their pin positions may be shifted by half a label width (not re-checked)."
+   "notes": "engine.js/film-ledger.css fix this run: chart legend (legend: true) now draws the series-1 label and both legend lines in ledger colours (the series-1 label was near-white on the white sheet). Only affects charts with legend in the ledger look. ValuEdge technical screen (sma50Vs200State crossed_above) returned data_source_unavailable 3 times, so no live golden-cross list was shown. git push reported the repo moved to valuedge-app/valuedge-shorts; the kkfir13 raw URL still serves the file (HTTP 200)."
   }
  ]
 }

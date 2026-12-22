@@ -1,0 +1,57 @@
+Before you trust a death cross, check this: QQQ's came 16 trading days after the bottom. Why so late, and what could it cost you?
+
+I pulled the data with valuedge dot app, the tool we make, and I'd start there. Here's how to read both crosses, in six steps.
+
+The short answer: a golden cross is when a stock's fifty-day moving average crosses above its two hundred-day average. A death cross is the opposite, with the fifty-day crossing below.
+
+Both are built from past prices, so they confirm a trend late. They don't predict the next move.
+
+You can check both averages for any stock with ValuEdge, or work them out from daily closes.
+
+Step one. Get the two averages. A fifty-day moving average is the mean of the last fifty closing prices.
+
+SPY closed at about seven hundred thirty-one dollars on December twenty-first. Its fifty-day average is seven forty-one, and its two hundred-day is seven thirty-five.
+
+So the fifty-day still sits above the two hundred-day, by less than one percent.
+
+Step two. Know which cross is which. In a death cross, the fifty-day drops below the two hundred-day, and traders read it as a confirmed downtrend.
+
+In a golden cross, the fifty-day climbs above the two hundred-day, which traders read as a confirmed uptrend.
+
+Either way, the cross comes after the move. A fifty-day average needs weeks of new prices to turn.
+
+Step three. Watch the gap between the two lines, as well as the cross.
+
+On October seventh, SPY's fifty-day was six point three percent above its two hundred-day.
+
+By December twenty-first, the gap was down to zero point eight percent. If it closes, expect death cross headlines for the S&P 500 fund too.
+
+You can get these numbers without a spreadsheet. Connect ValuEdge to ChatGPT or Claude, and ask for any stock's fifty-day and two hundred-day averages, with the data date.
+
+The free plan includes three shared research uses every seven days. The link is in the description.
+
+Step four. Find the exact day the lines crossed. Here's the Nasdaq one hundred fund, QQQ.
+
+In early October its fifty-day was seven point seven percent above the two hundred-day. On December fifteenth, the fifty-day slipped under it. That's the death cross.
+
+Market news sites reported a Nasdaq one hundred death cross that same week.
+
+Step five. Check what the price had already done.
+
+QQQ hit a closing high of about seven hundred sixty dollars on October sixth, then fell almost twenty percent, to six hundred eight on November twentieth.
+
+The death cross came sixteen trading days after that low, when the price was already three percent above it.
+
+By December twenty-first, QQQ was eight percent above its close on the day of the cross. That's four sessions, so it proves nothing on its own.
+
+Step six. Weigh one cross against its history, and use it with other evidence.
+
+Trefis counted twenty-four earlier Nasdaq one hundred death crosses since nineteen eighty-six. The index was higher a year later after twenty of them.
+
+It was also higher at the next golden cross in twenty-one of the twenty-four. But it often fell further first, by a median of five point one percent.
+
+So treat a golden cross or a death cross as a late summary of a trend. Check the gap, the date and where the price already is.
+
+To check the averages on your own stocks, connect ValuEdge to your AI assistant. The link is in the description.
+
+This is research, not advice. Past crosses don't predict future prices.

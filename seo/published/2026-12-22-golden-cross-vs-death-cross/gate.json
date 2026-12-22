@@ -1,0 +1,77 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 77,
+  "band": "STRONG",
+  "formula": "The Question",
+  "parts": {
+   "SPECIFICITY": 63,
+   "ADDRESS": 96,
+   "STAKES": 88,
+   "CURIOSITY": 93,
+   "BREVITY": 93
+  },
+  "text": "Before you trust a death cross, check this: QQQ's came 16 trading days after the bottom. Why so late, and what could it cost you?"
+ },
+ "package": {
+  "ok": true,
+  "score": 98,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"Golden Cross vs Death Cross: The 50 and...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "52 characters, inside the 60-character desktop cut",
+   "carries a concrete figure (50, 200)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Late signal"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "golden cross vs death cross",
+   "what is a golden cross",
+   "death cross stock"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 65,
+  "names_subject": true,
+  "starts_s": 17.841
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 5,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 9.83,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

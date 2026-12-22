@@ -1,0 +1,655 @@
+{
+ "slug": "2026-12-22-golden-cross-vs-death-cross",
+ "title": "Golden Cross vs Death Cross: The 50 and 200-Day Test",
+ "primary_keyword": "golden cross vs death cross",
+ "secondary_keywords": [
+  "what is a golden cross",
+  "death cross stock",
+  "50 day and 200 day moving average",
+  "nasdaq death cross",
+  "moving average crossover"
+ ],
+ "queries": [
+  "golden cross vs death cross",
+  "what is a golden cross",
+  "death cross stock"
+ ],
+ "intent": "informational / definition and how to read a technical signal, with tool sub-intent (check moving averages in ChatGPT or Claude)",
+ "cluster": "Technical analysis",
+ "destination": "https://valuedge.app/connect",
+ "destination_label": "ValuEdge 'Connect your AI assistant' page (checked 22 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "Late signal",
+  "figure": "16 days",
+  "figure_note": "after the lowest close",
+  "tag": "QQQ, 15 Dec 2026",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "QQQ's death cross came late",
+   "rows": [
+    {
+     "label": "QQQ closing high, 6 Oct 2026",
+     "value": "$759.66"
+    },
+    {
+     "label": "Lowest close, 20 Nov 2026",
+     "value": "$608.45"
+    },
+    {
+     "label": "Death cross, 15 Dec 2026",
+     "value": "16 trading days later",
+     "cls": "warn",
+     "mark_at": [
+      0,
+      10
+     ]
+    }
+   ],
+   "note": "QQQ daily closes and 50/200-day averages, data from valuedge.app."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "Golden cross vs death cross",
+   "text": "Two moving averages cross: the 50-day and the 200-day.",
+   "items": [
+    {
+     "text": "Golden cross: 50-day moves above 200-day",
+     "at": [
+      0,
+      4
+     ]
+    },
+    {
+     "text": "Death cross: 50-day moves below 200-day",
+     "at": [
+      0,
+      20
+     ]
+    },
+    {
+     "text": "Both confirm a trend late",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "text": "Check the averages, like valuedge.app",
+     "at": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "avg": {
+   "type": "prompt",
+   "kicker": "Step 1 of 6",
+   "title": "Find the two averages",
+   "prompt": "Show SPY's latest close and its 50-day and 200-day simple moving averages, with the data date.",
+   "result_label": "SPDR S&P 500 ETF (SPY), close of 21 Dec 2026",
+   "rows": [
+    {
+     "label": "Close",
+     "value": "$731.48",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "50-day average",
+     "value": "$741.06",
+     "at": [
+      1,
+      12
+     ]
+    },
+    {
+     "label": "200-day average",
+     "value": "$735.27",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "label": "50-day vs 200-day",
+     "value": "+0.8%",
+     "note": "Still above",
+     "at": [
+      2,
+      5
+     ],
+     "mark_at": [
+      2,
+      10
+     ]
+    }
+   ],
+   "source": "ValuEdge Technical Analysis connector (get_stock_technicals), data as of 21 Dec 2026, retrieved 22 Dec 2026. Matches our calculation from ValuEdge daily closes."
+  },
+  "which": {
+   "type": "compare",
+   "kicker": "Step 2 of 6",
+   "title": "Golden cross vs death cross",
+   "left": {
+    "title": "Death cross",
+    "items": [
+     {
+      "text": "50-day crosses below 200-day",
+      "at": [
+       0,
+       13
+      ]
+     },
+     {
+      "text": "Read as a confirmed downtrend",
+      "at": [
+       0,
+       24
+      ]
+     }
+    ]
+   },
+   "right": {
+    "title": "Golden cross",
+    "items": [
+     {
+      "text": "50-day crosses above 200-day",
+      "at": [
+       1,
+       6
+      ]
+     },
+     {
+      "text": "Read as a confirmed uptrend",
+      "at": [
+       1,
+       16
+      ]
+     },
+     {
+      "text": "Both come after the move",
+      "at": [
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  },
+  "gap": {
+   "type": "chart",
+   "kicker": "Step 3 of 6",
+   "title": "SPY: the gap is closing",
+   "closes_file": "seo/data/SPY-ma-2026-12-22.json",
+   "closes2_key": "sma200",
+   "legend": true,
+   "price_label": "50-day average",
+   "label2": "200-day average",
+   "pad": 6,
+   "pad_hi": 20,
+   "ch": 520,
+   "draw_s": 3.0,
+   "from_label": "7 Oct 2026",
+   "to_label": "21 Dec 2026",
+   "price_at": [
+    0,
+    2
+   ],
+   "s2_at": [
+    0,
+    7
+   ],
+   "label2_at": [
+    1,
+    12
+   ],
+   "aside": {
+    "value": "0.8%",
+    "label": "gap on 21 Dec, down from 6.3% on 7 Oct",
+    "at": [
+     2,
+     8
+    ]
+   },
+   "source": "50- and 200-day simple moving averages of SPY daily closes (split-adjusted) from ValuEdge market data, retrieved 22 Dec 2026; the 21 Dec values match the ValuEdge Technical Analysis connector."
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it on any stock",
+   "title": "Skip the spreadsheet",
+   "steps": [
+    {
+     "text": "Connect ValuEdge to ChatGPT or Claude",
+     "at": [
+      0,
+      8
+     ]
+    },
+    {
+     "text": "Ask for the 50-day and 200-day averages",
+     "at": [
+      0,
+      15
+     ]
+    },
+    {
+     "text": "Check the data date",
+     "small": "Free plan: 3 shared research uses per 7 days",
+     "at": [
+      1,
+      1
+     ]
+    }
+   ],
+   "url": "valuedge.app/connect",
+   "url_label": "Connect your AI assistant",
+   "note": "Link in the description: valuedge.app/connect. Free plan $0. Checked 22 Dec 2026.",
+   "box_at": [
+    1,
+    12
+   ]
+  },
+  "cross": {
+   "type": "chart",
+   "kicker": "Step 4 of 6",
+   "title": "QQQ's death cross",
+   "closes_file": "seo/data/QQQ-ma-2026-12-22.json",
+   "closes2_key": "sma200",
+   "legend": true,
+   "price_label": "50-day average",
+   "label2": "200-day average",
+   "pad": 6,
+   "pad_hi": 20,
+   "ch": 520,
+   "draw_s": 3.0,
+   "from_label": "7 Oct 2026",
+   "to_label": "21 Dec 2026",
+   "price_at": [
+    0,
+    2
+   ],
+   "s2_at": [
+    0,
+    2
+   ],
+   "label2_at": [
+    1,
+    12
+   ],
+   "aside": {
+    "value": "15 Dec",
+    "label": "QQQ's 50-day fell below its 200-day",
+    "at": [
+     1,
+     15
+    ]
+   },
+   "source": "50- and 200-day simple moving averages of QQQ daily closes (split-adjusted) from ValuEdge market data, retrieved 22 Dec 2026; the 21 Dec values match the ValuEdge Technical Analysis connector. The cross is the first close with the 50-day below the 200-day."
+  },
+  "lag": {
+   "type": "bars",
+   "kicker": "Step 5 of 6",
+   "title": "Check what price already did",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Closing high, 6 Oct",
+     "value": 759.66,
+     "display": "$759.66",
+     "at": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Lowest close, 20 Nov",
+     "value": 608.45,
+     "display": "$608.45",
+     "at": [
+      1,
+      20
+     ]
+    },
+    {
+     "label": "Death cross day, 15 Dec",
+     "value": 626.53,
+     "display": "$626.53",
+     "cls": "warn",
+     "at": [
+      2,
+      1
+     ],
+     "mark_at": [
+      2,
+      15
+     ]
+    },
+    {
+     "label": "Latest close, 21 Dec",
+     "value": 677.99,
+     "display": "$677.99",
+     "at": [
+      3,
+      5
+     ]
+    }
+   ],
+   "formula": "Cross day: 17.52% below the high, 2.97% above the low",
+   "formula_at": [
+    2,
+    14
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "16",
+    "label": "trading days from the lowest close to the cross",
+    "at": [
+     2,
+     4
+    ]
+   },
+   "source": "QQQ daily closes, split-adjusted, ValuEdge market data (get_historical_stock_prices), retrieved 22 Dec 2026. Our calculation."
+  },
+  "history": {
+   "type": "bars",
+   "kicker": "Step 6 of 6",
+   "title": "24 earlier Nasdaq 100 death crosses",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Higher a year later",
+     "value": 20,
+     "display": "20 of 24",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "Higher at the next golden cross",
+     "value": 21,
+     "display": "21 of 24",
+     "cls": "hl",
+     "at": [
+      2,
+      3
+     ],
+     "mark_at": [
+      2,
+      10
+     ]
+    }
+   ],
+   "formula": "Median further drop after the cross: 5.1%",
+   "formula_at": [
+    2,
+    22
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "5.1%",
+    "label": "median further drop after a death cross",
+    "at": [
+     2,
+     24
+    ]
+   },
+   "source": "Trefis, 'The Nasdaq Just Flashed A Death Cross', 16 Dec 2026: Nasdaq-100 death crosses since 1986. Past results, not a forecast."
+  },
+  "end": {
+   "type": "end",
+   "line": "Read a cross as a late summary of a trend.",
+   "url": "valuedge.app/connect",
+   "fine": "Research only. Not financial advice. Past crosses don't predict future prices."
+  }
+ },
+ "beats": [
+  {
+   "scene": "hook",
+   "chapter": "Why QQQ's death cross came late",
+   "text": "Before you trust a death cross, check this: QQQ's came 16 trading days after the bottom. Why so late, and what could it cost you?",
+   "say": "Before you trust a death cross, check this: Q Q Q's came sixteen trading days after the bottom. Why so late, and what could it cost you?"
+  },
+  {
+   "scene": "hook",
+   "text": "I pulled the data with valuedge dot app, the tool we make, and I'd start there. Here's how to read both crosses, in six steps."
+  },
+  {
+   "scene": "answer",
+   "chapter": "The short answer",
+   "text": "The short answer: a golden cross is when a stock's fifty-day moving average crosses above its two hundred-day average. A death cross is the opposite, with the fifty-day crossing below."
+  },
+  {
+   "scene": "answer",
+   "text": "Both are built from past prices, so they confirm a trend late. They don't predict the next move."
+  },
+  {
+   "scene": "answer",
+   "text": "You can check both averages for any stock with ValuEdge, or work them out from daily closes."
+  },
+  {
+   "scene": "avg",
+   "chapter": "Step 1: Find the 50-day and 200-day averages",
+   "step": 1,
+   "text": "Step one. Get the two averages. A fifty-day moving average is the mean of the last fifty closing prices."
+  },
+  {
+   "scene": "avg",
+   "text": "SPY closed at about seven hundred thirty-one dollars on December twenty-first. Its fifty-day average is seven forty-one, and its two hundred-day is seven thirty-five.",
+   "say": "S P Y closed at about seven hundred thirty-one dollars on December twenty-first. Its fifty-day average is seven forty-one, and its two hundred-day is seven thirty-five."
+  },
+  {
+   "scene": "avg",
+   "text": "So the fifty-day still sits above the two hundred-day, by less than one percent."
+  },
+  {
+   "scene": "which",
+   "chapter": "Step 2: Golden cross vs death cross",
+   "step": 2,
+   "text": "Step two. Know which cross is which. In a death cross, the fifty-day drops below the two hundred-day, and traders read it as a confirmed downtrend."
+  },
+  {
+   "scene": "which",
+   "text": "In a golden cross, the fifty-day climbs above the two hundred-day, which traders read as a confirmed uptrend."
+  },
+  {
+   "scene": "which",
+   "text": "Either way, the cross comes after the move. A fifty-day average needs weeks of new prices to turn."
+  },
+  {
+   "scene": "gap",
+   "chapter": "Step 3: Watch the gap between the lines",
+   "step": 3,
+   "text": "Step three. Watch the gap between the two lines, as well as the cross."
+  },
+  {
+   "scene": "gap",
+   "text": "On October seventh, SPY's fifty-day was six point three percent above its two hundred-day.",
+   "say": "On October seventh, S P Y's fifty-day was six point three percent above its two hundred-day."
+  },
+  {
+   "scene": "gap",
+   "text": "By December twenty-first, the gap was down to zero point eight percent. If it closes, expect death cross headlines for the S&P 500 fund too.",
+   "say": "By December twenty-first, the gap was down to zero point eight percent. If it closes, expect death cross headlines for the S and P five hundred fund too."
+  },
+  {
+   "scene": "cta",
+   "text": "You can get these numbers without a spreadsheet. Connect ValuEdge to ChatGPT or Claude, and ask for any stock's fifty-day and two hundred-day averages, with the data date."
+  },
+  {
+   "scene": "cta",
+   "text": "The free plan includes three shared research uses every seven days. The link is in the description."
+  },
+  {
+   "scene": "cross",
+   "chapter": "Step 4: Find the date of the cross",
+   "step": 4,
+   "text": "Step four. Find the exact day the lines crossed. Here's the Nasdaq one hundred fund, QQQ.",
+   "say": "Step four. Find the exact day the lines crossed. Here's the Nasdaq one hundred fund, Q Q Q."
+  },
+  {
+   "scene": "cross",
+   "text": "In early October its fifty-day was seven point seven percent above the two hundred-day. On December fifteenth, the fifty-day slipped under it. That's the death cross."
+  },
+  {
+   "scene": "cross",
+   "text": "Market news sites reported a Nasdaq one hundred death cross that same week."
+  },
+  {
+   "scene": "lag",
+   "chapter": "Step 5: Check what the price already did",
+   "step": 5,
+   "text": "Step five. Check what the price had already done."
+  },
+  {
+   "scene": "lag",
+   "text": "QQQ hit a closing high of about seven hundred sixty dollars on October sixth, then fell almost twenty percent, to six hundred eight on November twentieth.",
+   "say": "Q Q Q hit a closing high of about seven hundred sixty dollars on October sixth, then fell almost twenty percent, to six hundred eight on November twentieth."
+  },
+  {
+   "scene": "lag",
+   "text": "The death cross came sixteen trading days after that low, when the price was already three percent above it."
+  },
+  {
+   "scene": "lag",
+   "text": "By December twenty-first, QQQ was eight percent above its close on the day of the cross. That's four sessions, so it proves nothing on its own.",
+   "say": "By December twenty-first, Q Q Q was eight percent above its close on the day of the cross. That's four sessions, so it proves nothing on its own."
+  },
+  {
+   "scene": "history",
+   "chapter": "Step 6: Weigh one cross against its history",
+   "step": 6,
+   "text": "Step six. Weigh one cross against its history, and use it with other evidence."
+  },
+  {
+   "scene": "history",
+   "text": "Trefis counted twenty-four earlier Nasdaq one hundred death crosses since nineteen eighty-six. The index was higher a year later after twenty of them."
+  },
+  {
+   "scene": "history",
+   "text": "It was also higher at the next golden cross in twenty-one of the twenty-four. But it often fell further first, by a median of five point one percent."
+  },
+  {
+   "scene": "history",
+   "text": "So treat a golden cross or a death cross as a late summary of a trend. Check the gap, the date and where the price already is."
+  },
+  {
+   "scene": "end",
+   "chapter": "Check your own stocks",
+   "text": "To check the averages on your own stocks, connect ValuEdge to your AI assistant. The link is in the description."
+  },
+  {
+   "scene": "end",
+   "text": "This is research, not advice. Past crosses don't predict future prices."
+  }
+ ],
+ "description": "Golden cross vs death cross: what is a golden cross, what a death cross means for a stock, and how to read the 50 and 200-day averages, with ValuEdge (valuedge.app).\nCheck any stock's moving averages in ChatGPT or Claude: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Get the two averages: the 50-day and 200-day simple moving averages (the mean of the last 50 or 200 closes).\n2. Golden cross = the 50-day crosses above the 200-day. Death cross = the 50-day crosses below the 200-day.\n3. Watch the gap between the lines, as well as the cross.\n4. Find the exact date of the cross.\n5. Check what the price already did before the cross.\n6. Weigh one cross against its history and use it with other evidence.\n\nPrompt used\n\"Show SPY's latest close and its 50-day and 200-day simple moving averages, with the data date.\"\n\nData shown (split-adjusted daily closes, ValuEdge, retrieved 22 Dec 2026)\nSPY, 21 Dec 2026: close $731.48, 50-day $741.06, 200-day $735.27 (50-day 0.8% above). On 7 Oct 2026 the gap was 6.3%.\nQQQ: closing high $759.66 (6 Oct 2026), lowest close $608.45 (20 Nov 2026, -19.9%). Death cross on 15 Dec 2026 (50-day $683.75, 200-day $686.00), 16 trading days after that low, with the close at $626.53, 3.0% above the low. Close on 21 Dec 2026: $677.99 (+8.2% from the cross day, four sessions).\n\nHistory: Trefis (16 Dec 2026) counted 24 earlier Nasdaq-100 death crosses since 1986. The index was higher a year later in 20 of them, and higher at the next golden cross in 21 of 24, with a median further drop of 5.1% after the cross. FactSet's study of US stocks (crosses 1998 to 2018) found that \"death crosses also have positive returns and even outperform golden crosses in our current bull market\".\n\nPlans checked on valuedge.app/pricing (page as served 21 Dec 2026): Free $0 with 3 shared research uses per 7 days.\n\nSources\nTrefis on the Nasdaq-100 death cross: https://trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16\nFactSet, Are golden and death crosses a good bet?: https://insight.factset.com/are-golden-and-death-crosses-a-good-bet\nConnect ValuEdge to an AI assistant: https://valuedge.app/connect\n\nDisclosure: ValuEdge makes this video and the tool shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Moving-average crosses describe past prices and do not predict future prices.\n\n#GoldenCross #DeathCross #TechnicalAnalysis",
+ "facts": [
+  {
+   "claim": "SPY 21 Dec 2026: close 731.48, SMA50 741.0566, SMA200 735.26525 (gap +0.79%); 7 Oct 2026 SMA50 765.19 / SMA200 720.14 (gap +6.26%). No 50/200 cross 7 Oct to 21 Dec.",
+   "sources": [
+    "ValuEdge Technical Analysis get_stock_technicals SPY, technicalAsOf 2026-12-21, retrieved 2026-12-22T03:05:57Z",
+    "ValuEdge get_historical_stock_prices AMEX:SPY 1Y, retrieved 2026-12-22T03:06:33Z (seo/data/SPY-1Y-raw-2026-12-22.json)",
+    "seo/data/golden-cross-2026-12-22.json (rebuilt by the .py next to it)"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "claim": "QQQ: SMA50 676.6674 / SMA200 687.2344 on 21 Dec 2026; death cross 15 Dec 2026 (SMA50 683.75 < SMA200 686.00; 14 Dec 686.34 > 685.90); 7 Oct gap +7.65%. Closing high 759.66 on 6 Oct, lowest close after it 608.45 on 20 Nov (-19.90%); cross-day close 626.53 (+2.97% vs low, -17.52% vs high), 16 sessions after the low; 21 Dec close 677.99 (+8.21% vs cross day).",
+   "sources": [
+    "ValuEdge get_historical_stock_prices NASDAQ:QQQ 1Y, retrieved 2026-12-22T03:07:57Z (seo/data/QQQ-1Y-raw-2026-12-22.json)",
+    "ValuEdge Technical Analysis get_stock_technicals QQQ (compare), technicalAsOf 2026-12-21, retrieved 2026-12-22T03:07:18Z (sma50 676.6674, sma200 687.2344, sma50Vs200State below)",
+    "seo/data/golden-cross-2026-12-22.json (rebuilt by the .py next to it)"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "claim": "News reported a Nasdaq-100 death cross in the week of 15 Dec 2026.",
+   "sources": [
+    "https://www.zerohedge.com/news/2026-12-15/nasdaq-100-death-cross-watch-21-dma-marketterminalcoms-tuesday-premarket-121526 (title, WebSearch 2026-12-22)",
+    "https://trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "claim": "Trefis (16 Dec 2026): Nasdaq-100 data from 1986, 24 earlier death crosses; index higher at the next golden cross (50-day back above 200-day) than on the death-cross day in 21 of 24; higher a year later in 20 of 24; median further decline after the cross 5.1%.",
+   "sources": [
+    "https://trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16"
+   ],
+   "checked": "2026-12-22 (WebFetch)"
+  },
+  {
+   "claim": "FactSet: crosses 31 Dec 1998 to 31 Mar 2018, US companies >= $300M; 'death crosses also have positive returns and even outperform golden crosses in our current bull market'.",
+   "sources": [
+    "https://insight.factset.com/are-golden-and-death-crosses-a-good-bet"
+   ],
+   "checked": "2026-12-22 (WebFetch, stored copy)"
+  },
+  {
+   "claim": "Golden cross = 50-day SMA crosses above 200-day SMA; death cross = 50-day crosses below 200-day (standard definitions).",
+   "sources": [
+    "https://www.nasdaq.com/articles/understanding-golden-crosses-and-death-crosses/",
+    "https://www.cmcmarkets.com/en-gb/technical-analysis/golden-cross-and-death-cross-explained"
+   ],
+   "checked": "2026-12-22 (WebSearch titles)"
+  },
+  {
+   "claim": "ValuEdge Free plan $0, shared stock research 3 uses per 7 days; /connect: full MCP server and focused Stock Analysis connector include daily technical analysis; technicals use the account allowance.",
+   "sources": [
+    "https://valuedge.app/pricing (WebFetch 2026-12-22, page copy served 2026-12-21 06:27 UTC)",
+    "https://valuedge.app/connect (WebFetch 2026-12-22)"
+   ],
+   "checked": "2026-12-22"
+  }
+ ],
+ "research": {
+  "volumes": "NOT AVAILABLE - Ahrefs keywords-explorer-overview returned 'Insufficient plan' (HTTP 400) on 2026-12-22",
+  "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+  "demand_evidence_serp_2026-12-22": {
+   "'golden cross vs death cross explained stocks'": [
+    "nasdaq.com: Understanding Golden Crosses and Death Crosses",
+    "cmcmarkets.com: Golden Cross and Death Cross Explained",
+    "cointelegraph.com: Golden cross vs death cross explained",
+    "investing.com, supermoney.com, tradezero.com, kotaksecurities.com, wallstreetmojo.com, coinmarketcap.com, binance.us: dedicated pages",
+    "insight.factset.com: Are golden and death crosses a good bet"
+   ],
+   "'what is a golden cross stock moving average 50 200'": [
+    "seekingalpha.com, corporatefinanceinstitute.com (2 pages), fool.com, fool.ca, foxbusiness.com, sofi.com, moomoo.com, kraken.com, plus500.com: 'What is a golden cross' pages"
+   ],
+   "news, 'Nasdaq QQQ death cross December 2026'": [
+    "247wallst.com 15 Dec 2026: The Nasdaq-100 Is About to Flash a Death Cross",
+    "trefis.com 16 Dec 2026: The Nasdaq Just Flashed A Death Cross",
+    "zerohedge.com 15 Dec 2026, pro.thestreet.com, financefeeds.com, fourweekmba.com"
+   ]
+  },
+  "why_this_topic": "Evergreen technical-analysis definition query with a deep SERP of brokers, publishers and crypto sites, plus a live news hook (Nasdaq-100 death cross on 15 Dec 2026, SPY 0.8% from one). ValuEdge's connectors return the 50/200-day averages, so the CTA (connect to ChatGPT/Claude) follows directly.",
+  "serp_gap": "Top pages define the crosses with generic or illustrative charts and present them as buy/sell signals; none shows a dated, current cross with the lag measured (QQQ's came 16 trading days after its lowest close, 17.5% below its high) or the gap shrinking on SPY with every number traced to data.",
+  "cannibalization": "No library entry targets moving averages or crosses. Closest: 2026-12-10 'how to read rsi' and 2026-12-11 'how to read macd' (different indicators, different intent). Trefis/FactSet history is context only. No Short in the last 15 posted.json entries covers moving-average crosses.",
+  "candidates_scored": [
+   "golden cross vs death cross (chosen: deep SERP, live dated example, connector data, no overlap)",
+   "what is a good P/E ratio (deep SERP: Fidelity, Nasdaq, SmartAsset; good later candidate)",
+   "stock market MCP server (commercial, but valuedge.app/blog/stock-market-mcp already targets it on the web)",
+   "reverse dcf (narrow; would follow yesterday's DCF video)",
+   "golden-cross screen of fresh crosses: ValuEdge technical screen returned data_source_unavailable three times (session still being verified), so no live golden-cross list"
+  ],
+  "competitor_urls": [
+   "https://www.nasdaq.com/articles/understanding-golden-crosses-and-death-crosses/",
+   "https://www.cmcmarkets.com/en-gb/technical-analysis/golden-cross-and-death-cross-explained",
+   "https://cointelegraph.com/explained/golden-cross-vs-death-cross-explained",
+   "https://www.fool.com/terms/g/golden-cross"
+  ]
+ }
+}
