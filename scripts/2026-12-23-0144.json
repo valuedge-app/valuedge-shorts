@@ -1,0 +1,119 @@
+{
+ "slug": "2026-12-23-0144",
+ "title": "Four Letters on the Door",
+ "film": true,
+ "seed": 41,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Clicky Carl (the viewer 'you'), the sleepy pickle company, its workers, the sign painter, the bakery and all sets are invented cartoon illustrations of the studied firms; no real company, logo or living researcher is named or depicted.",
+ "tiktok_beats": [
+  0,
+  2,
+  4,
+  6,
+  10,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "Companies added dot com to their names. Their stocks jumped seventy-four percent."
+  },
+  {
+   "text": "It's the late nineteen-nineties, and you're Clicky Carl, glued to the internet craze."
+  },
+  {
+   "text": "One morning, a sleepy old company paints dot com onto its door."
+  },
+  {
+   "text": "Same desks. Same coffee. Shiny new sign."
+  },
+  {
+   "text": "Researchers counted: around a change like that, shares jumped about seventy-four percent in ten days."
+  },
+  {
+   "text": "Carl hunts for name changes before breakfast."
+  },
+  {
+   "text": "So how can four letters be worth more than the factory?"
+  },
+  {
+   "text": "It barely mattered how much internet business the company really did."
+  },
+  {
+   "text": "You see, it's like a bakery that writes homemade on its window. Same bread, longer line."
+  },
+  {
+   "text": "Investors were buying the label, and the crowd right behind them."
+  },
+  {
+   "text": "Then, in two thousand, the bubble burst."
+  },
+  {
+   "text": "Dot com started to sound like a disease, so companies scraped the letters off.",
+   "twist": true
+  },
+  {
+   "text": "And their shares jumped again.",
+   "finale": true
+  },
+  {
+   "text": "Would you have bought the new name? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Firms announcing name changes to Internet-related dot-com names had cumulative abnormal returns on the order of 74% over the ten days around the announcement (Cooper, Dimitrov & Rau, 'A Rose.com by Any Other Name', Journal of Finance 56(6), 2001)",
+   "sources": [
+    "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+    "https://www.raghurau.com/research_investors.html",
+    "https://data.zhenzhi.com/details/1/905408541"
+   ]
+  },
+  {
+   "claim": "The gain was similar regardless of how involved the firm was with the Internet; firms with little or no Internet business still gained",
+   "sources": [
+    "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+    "https://www.raghurau.com/research_investors.html",
+    "https://www.aol.com/2011/07/29/a-sneaky-way-companies-boost-their-stock-price/"
+   ]
+  },
+  {
+   "claim": "The name changes happened in the dot-com bubble of the late 1990s (sample from June 1998)",
+   "sources": [
+    "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605",
+    "https://www.aol.com/2011/07/29/a-sneaky-way-companies-boost-their-stock-price/"
+   ]
+  },
+  {
+   "claim": "The Internet crash came in mid-2000; afterwards dot-com additions fell and deletions rose",
+   "sources": [
+    "https://data.zhenzhi.com/details/1/875157550",
+    "https://www.raghurau.com/research_investors.html"
+   ]
+  },
+  {
+   "claim": "Firms that removed dot-com from their names after the crash saw their shares rise (Cooper, Khorana, Osobov, Patel & Rau, Journal of Corporate Finance 11, 2005: about 64% cumulative abnormal return over the 60 days around the announcement; Gulf News/LA Times: deleters up 10% on the day, 29% a month later)",
+   "sources": [
+    "https://www.raghurau.com/research_investors.html",
+    "https://data.zhenzhi.com/details/1/875157550",
+    "https://www.techdirt.com/2002/12/18/new-names-good-for-dot-coms/",
+    "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"
+   ]
+  }
+ ],
+ "caption": "Companies added dot com to their names. Their stocks jumped 74%.\nIn the late 1990s, firms that added dot com to their names jumped about 74% in ten days around the change, whatever their real internet business. After the 2000 crash, firms that scraped it off rose too.\n#investing #stockmarkethistory #dotcom #behavioralfinance #valueinvesting #longterminvesting\nWould you have bought the new name? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Companies Added .com to Their Names. Their Stocks Jumped 74%.",
+ "sources": [
+  "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+  "https://www.raghurau.com/research_investors.html",
+  "https://data.zhenzhi.com/details/1/905408541",
+  "https://data.zhenzhi.com/details/1/875157550",
+  "https://econpapers.repec.org/RePEc:eee:corfin:v:11:y:2005:i:1-2:p:319-335",
+  "https://www.aol.com/2011/07/29/a-sneaky-way-companies-boost-their-stock-price/",
+  "https://www.techdirt.com/2002/12/18/new-names-good-for-dot-coms/",
+  "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"
+ ]
+}
