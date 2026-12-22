@@ -1,0 +1,157 @@
+{
+ "slug": "2026-12-22-0144",
+ "title": "The Fund Made the Climb",
+ "film": true,
+ "seed": 37,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Late Larry (the viewer 'you'), the other investors, the newsstand, the highway, the glass elevator and all sets are invented cartoon illustrations. The fund's manager (a living person) is never named or depicted; the fund appears only as an object (a glass elevator / a gold trophy).",
+ "tiktok_beats": [
+  0,
+  2,
+  3,
+  4,
+  7,
+  8,
+  12,
+  13,
+  14,
+  15
+ ],
+ "beats": [
+  {
+   "text": "The decade's best stock fund lost its average investor money."
+  },
+  {
+   "text": "It's two thousand seven, and you're Late Larry, reading the business pages."
+  },
+  {
+   "text": "One fund just gained eighty percent in a single year."
+  },
+  {
+   "text": "You jump in. So does everyone else. Billions pour in."
+  },
+  {
+   "text": "Then comes two thousand eight, and the fund drops forty-eight percent."
+  },
+  {
+   "text": "Plenty of people bail out."
+  },
+  {
+   "text": "A year later, it's crowned the best stock fund of the decade, about eighteen percent a year."
+  },
+  {
+   "text": "Its average investor? Minus eleven percent a year."
+  },
+  {
+   "text": "So how do you lose money inside a winner?"
+  },
+  {
+   "text": "You see, it's like traffic. You switch into the fast lane, and it stops."
+  },
+  {
+   "text": "A fund's return counts every dollar from day one."
+  },
+  {
+   "text": "Left alone, one dollar became about five."
+  },
+  {
+   "text": "But most of the money climbed aboard near the top."
+  },
+  {
+   "text": "So the average investor's dollar shrank to about thirty cents.",
+   "twist": true
+  },
+  {
+   "text": "The fund made the climb. Its money mostly took the fall.",
+   "finale": true
+  },
+  {
+   "text": "Would you have bought after eighty percent? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "CGM Focus Fund was named the best U.S. stock fund of the decade (WSJ, 31 Dec 2009); ranked first among domestic equity funds for the ten years ended 2009",
+   "sources": [
+    "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+    "https://thefelderreport.com/2009/12/31/how-the-best-stock-fund-of-the-decade-had-the-worst-investor-returns/",
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+    "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765"
+   ]
+  },
+  {
+   "claim": "Its ten-year return was about 18% a year (18% WSJ; 17.9% CBS MoneyWatch; 17.8% Morningstar's Russel Kinnel in Kiplinger)",
+   "sources": [
+    "https://thefelderreport.com/2009/12/31/how-the-best-stock-fund-of-the-decade-had-the-worst-investor-returns/",
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+    "https://kiplinger.com/article/investing/t031-c000-s002-why-your-results-stink.html"
+   ]
+  },
+  {
+   "claim": "The fund gained about 80% in 2007",
+   "sources": [
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+    "https://kiplinger.com/article/investing/t031-c000-s002-why-your-results-stink.html",
+    "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765"
+   ]
+  },
+  {
+   "claim": "Investors piled in after 2007: billions in new money in 2008 ($2.6 billion per the WSJ summary; $3.3 billion net deposits through August 2008 per Bloomberg/InvestmentNews)",
+   "sources": [
+    "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+    "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765",
+    "https://kiplinger.com/article/investing/t031-c000-s002-why-your-results-stink.html"
+   ]
+  },
+  {
+   "claim": "The fund fell 48% in 2008 (-48.2%)",
+   "sources": [
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+    "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+    "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765"
+   ]
+  },
+  {
+   "claim": "Investors then withdrew money (more than $750 million per the WSJ summary; $1.8 billion net withdrawals since August 2008 per Morningstar via Bloomberg)",
+   "sources": [
+    "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+    "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765"
+   ]
+  },
+  {
+   "claim": "Morningstar: the average investor's (dollar-weighted) return over the decade was about -11% a year (-10.8% through 2009 per CBS MoneyWatch; 'lose 11% per year' per WSJ). Kinnel's earlier window to Sept 2009 gave -16.8%, so the narration uses the end-of-decade figure",
+   "sources": [
+    "https://thefelderreport.com/2009/12/31/how-the-best-stock-fund-of-the-decade-had-the-worst-investor-returns/",
+    "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund"
+   ]
+  },
+  {
+   "claim": "$1 held for the decade grew to about $5 ($5.19 per CBS; 1.18^10 = 5.2 from the two-sourced 18% a year); the average investor's dollar fell to about 30 cents ($0.32 per CBS; 0.89^10 = 0.31 from the two-sourced -11% a year)",
+   "sources": [
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+    "https://thefelderreport.com/2009/12/31/how-the-best-stock-fund-of-the-decade-had-the-worst-investor-returns/"
+   ]
+  },
+  {
+   "claim": "Most of the money arrived near the top: assets were $69 million at the start of the decade and peaked at $10.3 billion in mid-2008, after the 80% year",
+   "sources": [
+    "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+    "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765",
+    "https://kiplinger.com/article/investing/t031-c000-s002-why-your-results-stink.html"
+   ]
+  }
+ ],
+ "caption": "The decade's best stock fund lost its average investor money.\nIt made about 18% a year for ten years. But most of the money arrived after its 80% year in 2007, just before a 48% drop in 2008. Morningstar put the average investor at about minus 11% a year.\n#investing #mutualfunds #behavioralfinance #longterminvesting #stockmarkethistory #valueinvesting\nWould you have bought after 80%? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The Best Stock Fund of the Decade Lost Its Average Investor Money",
+ "sources": [
+  "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+  "https://kiplinger.com/article/investing/t031-c000-s002-why-your-results-stink.html",
+  "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+  "https://thefelderreport.com/2009/12/31/how-the-best-stock-fund-of-the-decade-had-the-worst-investor-returns/",
+  "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765",
+  "https://www.cbsnews.com/news/another-top-mutual-fund-loses-its-touch"
+ ]
+}

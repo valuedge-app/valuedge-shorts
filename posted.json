@@ -5936,5 +5936,44 @@
   "avg_shot_s": 1.47,
   "duration": 51.566667,
   "retry": null
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "2026-12-22-0144",
+  "title": "The Fund Made the Climb",
+  "yt_title": "The Best Stock Fund of the Decade Lost Its Average Investor Money",
+  "story": "CGM Focus Fund: named the best U.S. stock fund of the decade (WSJ, 31 Dec 2009; about 18% a year, 17.8-18% across sources), yet Morningstar put its average (dollar-weighted) investor at about -11% a year (-10.8% through 2009; Kinnel's window to Sept 2009 gave -16.8%): billions poured in after +80% in 2007 ($2.6bn per WSJ; $3.3bn net through Aug 2008 per Bloomberg), then -48% in 2008 and withdrawals. $1 held -> about $5; the average investor's dollar -> about 30 cents (CBS $5.19 / $0.32). The manager (living) is never named or shown. Late Larry ('you'), investors, vendor, newspaper, magazine and all sets are illustrations.",
+  "theme": "investor return vs fund return (performance chasing)",
+  "theme_kind": "market",
+  "hook": "The decade's best stock fund lost its average investor money.",
+  "sources": [
+   "https://www.cbsnews.com/news/why-you-should-avoid-the-decades-top-fund",
+   "https://kiplinger.com/article/investing/t031-c000-s002-why-your-results-stink.html",
+   "https://gurufocus.com/news/80345/wsj-best-stock-fund-of-the-decade-cgm-focus",
+   "https://thefelderreport.com/2009/12/31/how-the-best-stock-fund-of-the-decade-had-the-worst-investor-returns/",
+   "https://www.investmentnews.com/industry-news/once-americas-hottest-investor-cmgs-heebner-on-a-cold-streak/29765",
+   "https://www.cbsnews.com/news/another-top-mutual-fund-loses-its-touch"
+  ],
+  "buffer": {
+   "instagram": "6b29c3f3b73269c5660afd39",
+   "tiktok": "6b29c3f3b3b57be55d06aa54",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-23T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 320 characters left this month, below narration ~800 + 300)",
+  "cta": "Would you have bought after eighty percent? Yes or no.",
+  "sets": [
+   "night metaphor tower: a glass elevator labelled THE FUND rockets up a glass shaft past floors $1..$5 with fireworks (frame 0, title BEST FUND, LOSING INVESTORS?), a top landing (THE TOP) where a crowd piles in, a glowing climb trail, the cab dropping and slamming down (THUD!); a dollar coin shrinking to 30 cents on a palm",
+   "Late Larry's 2007 breakfast kitchen: red-check floor, wall clock, laptop chart, a giant newspaper headline ONE FUND +80% IN A YEAR!; calm question shot",
+   "fund-company sales lobby: lilac walls, BUY SHARES counter, wall chart (+80% then -48% in red danger light), giant glass jar THE FUND filling with raining money bags, investors stampeding out of a red EXIT door",
+   "snowy December 2009 brick street at night: green NEWS kiosk, vendor in a red beanie, magazine cover BEST FUND OF THE DECADE with a gold trophy, Larry with empty pockets (-11% A YEAR)",
+   "sunny multi-lane highway (analogy): Larry in a red convertible switches into the FAST LANE, which jams with brake lights (STOP!)"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.01,
+  "duration_s": 54.4,
+  "tiktok_cut": "out/2026-12-22-0144_tt.mp4, 33.8 s (beats 0,2,3,4,7,8,12-15)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-22/2026-12-22-0144.mp4",
+  "retry": null
  }
 ]
