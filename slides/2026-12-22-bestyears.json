@@ -1,0 +1,113 @@
+{
+ "slug": "2026-12-22-bestyears",
+ "title": "S&P 500's 5 best years since 1958 and the year before each: 3 of 5 followed a down year",
+ "film": "films/slides/2026-12-22-bestyears.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "ranked list with numbers",
+ "slides": [
+  {
+   "text": "5 best s&p years.\ncheck the year before",
+   "position": "top",
+   "size": 90
+  },
+  {
+   "text": "#5: 2013, up 29.6%.\nthe year before:\nup 13.4%",
+   "position": "top"
+  },
+  {
+   "text": "#4: 1997, up 31%.\nthe year before:\nup 20.3%",
+   "position": "top"
+  },
+  {
+   "text": "#3: 1975, up 31.5%.\nthe year before:\ndown 29.7%",
+   "position": "top"
+  },
+  {
+   "text": "#2: 1995, up 34.1%.\nthe year before:\ndown 1.5%",
+   "position": "top"
+  },
+  {
+   "text": "#1: 1958, up 38.1%.\nthe year before:\ndown 14.3%",
+   "position": "top"
+  },
+  {
+   "text": "after a red year,\nwould you buy more?",
+   "position": "top"
+  }
+ ],
+ "caption": "S&P 500's best years since 1958 and the year before each: 1958 +38.1% (after -14.3%), 1995 +34.1% (after -1.5%), 1975 +31.5% (after -29.7%), 1997 +31.0% (after +20.3%), 2013 +29.6% (after +13.4%). Three of the five best years came right after a down year.\nS&P 500 price index, calendar years 1958-2025 (2026 so far is about +7%), before dividends and inflation. Past data, not a prediction.\nAfter a red year, would you buy more?\n\n#sp500 #stockmarkethistory #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "S&P 500 best years since 1958: +38%, +34%, +31.5% and the year before each",
+ "hashtags": [
+  "#sp500",
+  "#stockmarkethistory",
+  "#longterminvesting"
+ ],
+ "facts": [
+  {
+   "claim": "Since 1958 (the 500-stock S&P 500 launched in March 1957), the five best calendar years by price return are 1958 +38.06%, 1995 +34.11%, 1975 +31.55%, 1997 +31.01%, 2013 +29.60%; next is 2019 +28.88%; 2026 to Dec 21 is +7.36%",
+   "sources": [
+    "https://www.slickcharts.com/sp500/returns/details: full price-return table 1956-2026 (2026 YTD 7.36% at the 2026-12-21 close)",
+    "https://www.fool.com/investing/stock-market/indexes/sp-500/annual-returns: nominal returns 1958-2024; only 1958, 1975, 1995, 1997, 2013, 2019 at 28% or more"
+   ]
+  },
+  {
+   "claim": "2013 +29.60%; 2012 +13.41%",
+   "sources": [
+    "https://www.slickcharts.com/sp500/returns/details: 29.60 / 13.41",
+    "https://www.davemanuel.com/sp500-historical-data.php: 1,426.19 -> 1,848.36 (+29.60%); 1,257.60 -> 1,426.19 (+13.41%)",
+    "https://www.fool.com/investing/stock-market/indexes/sp-500/annual-returns"
+   ]
+  },
+  {
+   "claim": "1997 +31.01%; 1996 +20.26%",
+   "sources": [
+    "https://www.slickcharts.com/sp500/returns/details: 31.01 / 20.26",
+    "https://www.davemanuel.com/sp500-historical-data.php: 615.93 -> 740.74 -> 970.43",
+    "https://www.fool.com/investing/stock-market/indexes/sp-500/annual-returns: 31.01 / 20.26"
+   ]
+  },
+  {
+   "claim": "1975 +31.55%; 1974 -29.72%",
+   "sources": [
+    "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP_files/sheet002.htm (Damodaran, NYU Stern): index 97.55 -> 68.56 -> 90.19",
+    "https://www.slickcharts.com/sp500/returns/details: 31.55 / -29.72",
+    "https://www.davemanuel.com/sp500-historical-data.php"
+   ]
+  },
+  {
+   "claim": "1995 +34.11%; 1994 -1.54%",
+   "sources": [
+    "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP_files/sheet002.htm: 466.45 -> 459.27 -> 615.93",
+    "https://www.slickcharts.com/sp500/returns/details: 34.11 / -1.54",
+    "https://www.davemanuel.com/sp500-historical-data.php"
+   ]
+  },
+  {
+   "claim": "1958 +38.06%; 1957 -14.31%",
+   "sources": [
+    "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP_files/sheet002.htm: 46.67 -> 39.99 -> 55.21",
+    "https://www.slickcharts.com/sp500/returns/details: 38.06 / -14.31",
+    "https://www.davemanuel.com/sp500-historical-data.php"
+   ]
+  },
+  {
+   "claim": "3 of the 5 best years (1958, 1975, 1995) followed a down year",
+   "sources": [
+    "derived from the rows above"
+   ]
+  }
+ ],
+ "hook_alternatives": [
+  "5 best s&p years. check the year before (picked)",
+  "the best stock years started in the red",
+  "three of the 5 best years began after losses",
+  "the market's best years followed its worst moods",
+  "up 38% in one year. right after a loss",
+  "best year ever? look what came right before",
+  "the best years never looked safe beforehand",
+  "your best year might follow a bad one"
+ ]
+}
