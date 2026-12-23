@@ -1389,7 +1389,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=CG-P99JWUBw",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-23",
+     "note": "checkpoint window (slot 2026-12-18 + 7d = 12-25, ±2 days); metrics as of Buffer metricsUpdatedAt 2026-12-22T12:20:08Z, about 4.2 days after the slot",
+     "buffer_youtube": {
+      "views": 11,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-23 (modified 2026-12-22T05:52Z): latest refresh attempt 2026-12-22T05:51Z GSC FAILED (connector HTTP 429), GA4 FAILED (tunnel-client HTTP 404), Supabase FAILED; last-good GSC/GA4 datasets end Oct 2026, STALE (>72 h)",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs not on plan (Insufficient plan on keywords-explorer, 23 Dec 2026)",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=CG-P99JWUBw",
+     "lesson": "11 Buffer-reported views after ~4.2 days, the best d7 of any SEO video so far (previous best 2). AI-integration topic (Claude + screener) outperformed definition topics; worth weighing when picking the next topic, but the sample is tiny and there is no search or signup data."
+    },
     "d30": null,
     "d90": null
    },
@@ -1872,6 +1887,131 @@
    "slot": "2026-12-22T13:00:00+02:00",
    "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-22 05:25 Asia/Jerusalem; previous upload 2026-12-21 12:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-22/2026-12-22-golden-cross-vs-death-cross.mp4",
+   "status": "held",
+   "youtube_url": null,
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "notes": "engine.js/film-ledger.css fix this run: chart legend (legend: true) now draws the series-1 label and both legend lines in ledger colours (the series-1 label was near-white on the white sheet). Only affects charts with legend in the ledger look. ValuEdge technical screen (sma50Vs200State crossed_above) returned data_source_unavailable 3 times, so no live golden-cross list was shown. git push reported the repo moved to valuedge-app/valuedge-shorts; the kkfir13 raw URL still serves the file (HTTP 200). 2026-12-23 run: Buffer get_post shows this post as status 'draft' (updatedAt 2026-12-22T07:10:40Z, dueAt 12-22 13:00 passed, never sent, error null). It was moved to draft 4 seconds before the account owner created a separate YouTube post ('Find Stocks by Chart Pattern in Claude', sent 12-22 16:01), so it looks like a deliberate owner hold. Not rescheduled by this automation; the raw MP4 is still served on seo-media (HTTP 200, 12,189,147 bytes, checked 2026-12-23). The owner can re-queue it in Buffer."
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "2026-12-23-good-pe-ratio",
+   "primary_keyword": "what is a good pe ratio",
+   "secondary_keywords": [
+    "pe ratio explained",
+    "good pe ratio for stocks",
+    "trailing vs forward pe",
+    "peg ratio",
+    "s&p 500 pe ratio"
+   ],
+   "intent": "informational / definition and how to judge a valuation metric, with tool sub-intent (check P/E, estimates and peers in ChatGPT or Claude)",
+   "cluster": "Valuation",
+   "title": "What Is a Good P/E Ratio? 6 Checks on Real Stocks",
+   "example_ticker": "KO, MU, NVDA, MSFT, JPM, XOM (examples only)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/connect",
+   "utm_link": "https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-23-good-pe-ratio",
+   "destination_verified": true,
+   "destination_note": "2026-12-23: WebFetch of https://valuedge.app/connect loaded H1 'Connect your AI assistant to ValuEdge' (read-only MCP connector for ChatGPT, Claude and others; fair value, screening, comparisons, fundamentals; valuation/fundamentals/comparisons need sign-in, usage limits apply). Pricing (WebFetch, stored copy 2026-12-22 10:38 UTC): Free $0, shared stock research 3 uses per 7 days. /features/intrinsic-value/screener was also read (P/E only as a sort, not a filter), so /connect fits the prompt-based demo. Direct WebFetch of valuedge.app URLs first returned PROVENANCE_REQUIRED; it worked after a WebSearch returned https://valuedge.app/. Raw MP4: HTTP 200, 14,649,371 bytes (matches file).",
+   "research": {
+    "volumes": "NOT AVAILABLE - Ahrefs keywords-explorer-overview returned 'Insufficient plan' (HTTP 400) on 2026-12-23",
+    "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+    "demand_evidence_serp_2026-12-23": {
+     "'what is a good P/E ratio for a stock'": [
+      "fidelity.com learning center: P/E ratio",
+      "smartasset.com: What is a good P/E ratio (updated 21 Sep 2026)",
+      "stash.com, brokerchooser.com, tikr.com, ig.com: 'What is a good P/E ratio' pages",
+      "nasdaq.com, investing.com, time.com, money.com, sofi.com, consumeraffairs.com, finimize.com: P/E explainers"
+     ],
+     "'P/E ratio explained what is a good PE ratio video'": [
+      "seekingalpha.com: What Is A Good P/E Ratio? Yes, It Still Matters (Video)",
+      "Khan Academy P/E videos, ryanoconnellfinance.com P/E video, bbae.com P/E video explainer, advisorperspectives.com (F.A.S.T. Graphs) P/E commentaries"
+     ],
+     "'PEG ratio explained what is a good PEG ratio'": [
+      "schwab.com, wikipedia, investing.com, stockanalysis.com, aaii.com, wallstreetprep.com, smartasset.com"
+     ]
+    },
+    "why_this_topic": "Evergreen valuation-metric query with one of the deepest SERPs in the cluster (brokers, Fidelity, SmartAsset, Nasdaq) plus several competing videos. ValuEdge's connectors return price, quarterly EPS, consensus estimates and P/E, so the CTA (connect to ChatGPT/Claude and compare P/Es) follows directly. Logged as a good later candidate in the 2026-12-22 entry.",
+    "serp_gap": "Top pages say 'it depends' and give an unsourced 20-25 market range (SmartAsset), hypothetical examples (Fidelity's XYZ) or stale tickers (SmartAsset's March 2026 list, Fidelity's January 2025 sector averages). None shows one dated set of real P/Es checked six ways: formula traced from four quarters of EPS, market and sector yardsticks from FactSet's 18 Dec 2026 report, trailing vs forward, a cyclical peak (Micron EPS up 106x) and PEG.",
+    "cannibalization": "No library entry targets P/E or PEG. Closest: 2026-12-08 'how to find undervalued stocks' (screening intent) and 2026-12-21 'how to calculate intrinsic value of a stock' (DCF intent). Ticker fair-value intent is left to the Valuation Lab. Shorts: 2026-12-21 'Right About Radio' mentions RCA at 70 times earnings (historical story); not reused.",
+    "candidates_scored": [
+     "what is a good P/E ratio (chosen: deepest SERP, video competition shows video demand, all numbers from connector data, no overlap)",
+     "PEG ratio explained (narrower; folded in as step 6)",
+     "free cash flow yield (decent SERP: fool.com, CFI, wallstreetprep; later candidate)",
+     "stock market MCP server (valuedge.app/blog/stock-market-mcp already targets it on the web)",
+     "reverse DCF (narrow; would follow the 21 Dec DCF video)"
+    ],
+    "competitor_urls": [
+     "https://smartasset.com/investing/what-is-a-good-pe-ratio",
+     "https://www.fidelity.com/learning-center/trading-investing/pe-ratio",
+     "https://www.stash.com/learn/what-is-a-good-pe-ratio",
+     "https://seekingalpha.com/article/4428271-what-is-a-good-pe-ratio-yes-it-still-matters-video"
+    ]
+   },
+   "facts_sources": [
+    [
+     "ValuEdge Financial Data get_historical_stock_prices 1M (MU, JPM, XOM, NVDA), retrieved 2026-12-23T03:12:36-52Z",
+     "ValuEdge Financial Data get_stock_quotes (KO 93.28, MSFT 458.91, tradingDate 2026-12-22, status quote), retrieved 2026-12-23T03:12:09Z",
+     "seo/data/pe-ratio-2026-12-23-inputs.json"
+    ],
+    [
+     "ValuEdge Financial Data get_company_financials quarterly KO/MU/NVDA/MSFT with multiples, retrieved 2026-12-23T03:12:16-23Z",
+     "seo/data/pe-ratio-2026-12-23.json (rebuilt by seo/data/pe-ratio-2026-12-23.py)"
+    ],
+    [
+     "ValuEdge Investing Research compare_stocks JPM,MSFT,XOM,KO,NVDA,MU include forward_consensus, retrieved 2026-12-23T03:10:49Z",
+     "seo/data/pe-ratio-2026-12-23.json"
+    ],
+    [
+     "ValuEdge Financial Data compare_company_financials annual, retrieved 2026-12-23T03:10:57Z"
+    ],
+    [
+     "seo/data/pe-ratio-2026-12-23.json (from the ValuEdge inputs above)"
+    ],
+    [
+     "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf (WebFetch 2026-12-23, stored copy 2026-12-22 05:56 UTC)"
+    ],
+    [
+     "https://www.schwab.com/learn/story/what-is-peg-ratio-basics-formula-and-risks (3 Jun 2026, WebFetch 2026-12-23)"
+    ],
+    [
+     "https://www.fidelity.com/learning-center/trading-investing/pe-ratio (WebFetch 2026-12-23, stored copy)"
+    ],
+    [
+     "https://valuedge.app/pricing (WebFetch 2026-12-23, stored copy 2026-12-22 10:38 UTC)",
+     "https://valuedge.app/connect (WebFetch 2026-12-23)"
+    ]
+   ],
+   "transcript": "seo/published/2026-12-23-good-pe-ratio/transcript.txt",
+   "thumbnail": "seo/published/2026-12-23-good-pe-ratio/thumbnail.jpg (1280x720; upload by hand in YouTube Studio, Buffer cannot set it)",
+   "qa": {
+    "pass": true,
+    "duration_s": 272.6,
+    "size_mb": 14.6,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.5,
+    "caption_words": 682,
+    "hook_score": 90,
+    "gate": {
+     "hook": true,
+     "package": true,
+     "queries": true,
+     "answer": true,
+     "sources": true,
+     "cta": true,
+     "humanizer": true,
+     "claims": true,
+     "opening": true
+    },
+    "manual": "Every on-screen number traced to seo/data/pe-ratio-2026-12-23.json (ValuEdge closes, quarterly EPS, consensus EPS) or FactSet Earnings Insight 18 Dec 2026 / Schwab PEG article. Contact sheet, thumbnail frame, stills and two frames of the final MP4 reviewed; one label fixed ('forward 12-month P/E' broke across lines). Transcript read against the slides. Answer starts at 19.4 s (limit 20 s). Human ear-check of voice and music still recommended."
+   },
+   "buffer_post_id": "6b2b4171c966e5f43c04763d",
+   "slot": "2026-12-23T17:00:00+02:00",
+   "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-23 05:35 Asia/Jerusalem; previous upload 2026-12-22 16:01 (owner's chart-pattern video)",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-23/2026-12-23-good-pe-ratio.mp4",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -1879,7 +2019,7 @@
     "d30": null,
     "d90": null
    },
-   "notes": "engine.js/film-ledger.css fix this run: chart legend (legend: true) now draws the series-1 label and both legend lines in ledger colours (the series-1 label was near-white on the white sheet). Only affects charts with legend in the ledger look. ValuEdge technical screen (sma50Vs200State crossed_above) returned data_source_unavailable 3 times, so no live golden-cross list was shown. git push reported the repo moved to valuedge-app/valuedge-shorts; the kkfir13 raw URL still serves the file (HTTP 200)."
+   "notes": "All six snapshot P/Es were recomputed from the last four quarters of EPS and match ValuEdge's snapshot multiples to 4 decimals; every number on screen is rebuilt by seo/data/pe-ratio-2026-12-23.py from seo/data/pe-ratio-2026-12-23-inputs.json. Video P/Es use the 22 Dec 2026 closes (Nvidia's snapshot used the 21 Dec close, 15.1; the video shows 14.4 at the 22 Dec close). PEG uses trailing P/E over estimated EPS growth from the current fiscal year to the next."
   }
  ]
 }

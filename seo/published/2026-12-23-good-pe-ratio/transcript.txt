@@ -1,0 +1,63 @@
+Before you trust a low P/E, check this: Micron's is 6.9, Coca-Cola's is 27. Which is actually cheaper, and what could guessing cost you?
+
+I pulled the numbers with valuedge dot app, the tool we make, and I'd start there. Here's how to judge a P/E, in six steps.
+
+The short answer: there's no single good P/E ratio. It only means something next to the right comparison.
+
+FactSet puts the S&P 500's trailing P/E at twenty-two point six, near its ten-year average of twenty-three point seven.
+
+So compare a stock with its sector, its forward earnings and its growth, and check that profits aren't at a peak. ValuEdge puts those numbers side by side, with dates.
+
+Step one. Know what the number measures. P/E is the share price divided by earnings per share over the last twelve months.
+
+Coca-Cola closed at ninety-three dollars and twenty-eight cents on December twenty-second. Its last four quarters of earnings add up to three dollars and forty cents a share.
+
+Ninety-three twenty-eight divided by three forty is twenty-seven point four. You pay about twenty-seven dollars for each dollar of yearly profit.
+
+Step two. Compare it with the market.
+
+FactSet's December eighteenth report puts the S&P 500 at twenty-two point six times trailing earnings. Its ten-year average is twenty-three point seven.
+
+On expected earnings for the next twelve months, the index is at sixteen point nine, below its ten-year average of nineteen point one.
+
+So Coca-Cola, at twenty-seven, costs more than the average stock, and Micron, under seven, costs far less. That still doesn't tell you which is the better deal.
+
+Step three. Compare it with companies in the same sector, because sectors trade at very different P/Es.
+
+Divide each price by analysts' twenty twenty-seven earnings estimate. JPMorgan comes out at twelve, under FactSet's fourteen for financials.
+
+Exxon is at thirteen, a little above energy's eleven point six. Coca-Cola is at twenty-six point five, above twenty-two point six for consumer staples.
+
+So Coca-Cola carries a premium even inside its own sector. Whether it has earned that premium depends on the next three steps.
+
+You don't need a spreadsheet for this. Connect ValuEdge to ChatGPT or Claude, and ask for any stock's P/E, its earnings estimates and its peers, with the data date.
+
+The free plan includes three shared research uses every seven days. The link is in the description.
+
+Step four. Check the trailing P/E against the forward one.
+
+Nvidia closed at one hundred thirty-four ninety-three. On its last four quarters of earnings, that's fourteen point four times.
+
+On analysts' estimate for the fiscal year ending January twenty twenty-seven, it's fourteen. On the year after, it's eight point two.
+
+A forward P/E that low holds only if earnings really grow that fast. Estimates can miss in either direction.
+
+Step five. Watch for peak earnings. This is where Micron's low P/E comes from.
+
+Micron earned seventy cents a share in fiscal twenty twenty-four, seven fifty-nine in twenty twenty-five, and seventy-four thirty-three in twenty twenty-six. That's more than a hundredfold.
+
+Analysts expect about two hundred seven dollars a share in fiscal twenty twenty-eight, then less, one ninety-one, the year after.
+
+When profits jump like that, a low P/E can mean the market expects them to fall. Six point nine is cheap only if those earnings last.
+
+Step six. Weigh the P/E against growth. The PEG ratio divides the P/E by the expected yearly growth rate of earnings.
+
+Coca-Cola's estimates grow about five percent from this fiscal year to the next, so its PEG is about five point two. Microsoft's grow twenty percent, for a PEG near one point two.
+
+Nvidia's grow about seventy percent, for a PEG of zero point two. Schwab notes that many investors treat a PEG of one as fairly valued.
+
+But the growth rate you pick changes the answer a lot. Micron's fast growth sits on top of a possible peak.
+
+To check the P/E, estimates and peers for your own stocks, connect ValuEdge to your AI assistant. The link is in the description.
+
+This is research, not advice. A P/E describes today's price, not tomorrow's.

@@ -1,0 +1,45 @@
+What is a good P/E ratio (PE ratio) for stocks? The P/E ratio explained in 6 checks with real, dated data from ValuEdge (valuedge.app).
+Check any stock's P/E, estimates and peers in ChatGPT or Claude: https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-23-good-pe-ratio
+
+Chapters
+0:00 Micron at 6.9 vs Coca-Cola at 27
+0:19 The short answer
+0:45 Step 1: Know what the P/E ratio measures
+1:13 Step 2: Compare it with the market
+1:45 Step 3: Compare it with its sector
+2:37 Step 4: Check trailing vs forward P/E
+3:05 Step 5: Watch for peak earnings
+3:39 Step 6: Weigh the P/E against growth
+4:16 Check your own stocks
+
+The six checks
+1. Know what it measures: P/E = share price / earnings per share over the last 12 months.
+2. Compare it with the market (the S&P 500's P/E and its 10-year average).
+3. Compare it with companies in the same sector.
+4. Check the trailing P/E against the forward P/E (price / expected EPS).
+5. Watch for peak earnings: a low P/E after a big profit jump can mean the market expects profits to fall.
+6. Weigh the P/E against growth with the PEG ratio (P/E / expected EPS growth in %).
+
+Prompts used
+"What is Coca-Cola's P/E ratio? Show the price, the last four quarters of EPS and the dates."
+"Compare JPMorgan, Exxon Mobil and Coca-Cola on price divided by next year's EPS estimate, with the date."
+"Show the P/E, the estimated EPS growth from this fiscal year to the next, and the PEG for Coca-Cola, Microsoft and Nvidia."
+
+Data shown (ValuEdge, closes of 22 Dec 2026, retrieved 23 Dec 2026)
+Coca-Cola (KO): $93.28 / $3.40 EPS over the last four quarters = P/E 27.4. On the 2027 EPS estimate: 26.5.
+Micron (MU): P/E 6.9 ($773.92 / $112.29). Diluted EPS $0.70 (fiscal 2024), $7.59 (2025), $74.33 (2026). Estimates: $179.45 (2027), $207.65 (2028), $191.13 (2029).
+Nvidia (NVDA): P/E 14.4 ($134.93 / $9.35). On estimates for the fiscal years to Jan 2027 and Jan 2028: 14.0 and 8.2.
+JPMorgan (JPM) 12.0 and Exxon Mobil (XOM) 13.0 on 2027 EPS estimates.
+PEG (trailing P/E / estimated EPS growth from this fiscal year to the next): Coca-Cola 5.2 (5.3% growth), Microsoft 1.2 (P/E 23.9, 20.0%), Nvidia 0.2 (70.5%).
+S&P 500 (FactSet, 18 Dec 2026): trailing P/E 22.6 (10-year average 23.7); forward 12-month P/E 16.9 (10-year average 19.1). Sector forward P/E: Consumer Staples 22.6, Financials 14.0, Energy 11.6.
+
+Plans checked on valuedge.app/pricing (page as served 22 Dec 2026): Free $0 with 3 shared research uses per 7 days.
+
+Sources
+FactSet Earnings Insight, 18 Dec 2026: https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf
+Charles Schwab, What is the PEG ratio: https://www.schwab.com/learn/story/what-is-peg-ratio-basics-formula-and-risks
+Connect ValuEdge to an AI assistant: https://valuedge.app/connect
+
+Disclosure: ValuEdge makes this video and the tool shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Analyst estimates can be wrong, and a P/E describes the current price, not future returns.
+
+#PERatio #StockValuation #Investing

@@ -1,0 +1,82 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 90,
+  "band": "STRONG",
+  "formula": "The Question",
+  "parts": {
+   "SPECIFICITY": 91,
+   "ADDRESS": 96,
+   "STAKES": 88,
+   "CURIOSITY": 100,
+   "BREVITY": 86
+  },
+  "text": "Before you trust a low P/E, check this: Micron's is 6.9, Coca-Cola's is 27. Which is actually cheaper, and what could guessing cost you?"
+ },
+ "package": {
+  "ok": true,
+  "score": 88,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"What Is a Good P/E Ratio? 6 Checks on...\" - check the subject survives"
+   ],
+   [
+    "front-load",
+    "the first three words are all filler - move the subject forward"
+   ]
+  ],
+  "good": [
+   "49 characters, inside the 60-character desktop cut",
+   "1 all-caps word for emphasis",
+   "carries a concrete figure (6)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Cheap or peak?"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "what is a good pe ratio",
+   "pe ratio explained",
+   "good pe ratio for stocks"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 67,
+  "names_subject": true,
+  "starts_s": 19.368
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 6,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 11.571,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}
