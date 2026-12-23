@@ -1,0 +1,158 @@
+{
+ "slug": "2026-12-23-0944",
+ "title": "The Inventor Forgot His Hedge",
+ "film": true,
+ "seed": 71,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Copycat Cal (the viewer 'you'), the sailboat, the storm and all sets are invented cartoon illustrations. Alfred Winslow Jones (1900-1989) is shown as a respectful cartoon of a deceased historical figure; no living person is named or depicted, and no real logo is shown.",
+ "hook": "The man who invented the hedge fund forgot to hedge.",
+ "tiktok_beats": [
+  0,
+  3,
+  4,
+  6,
+  7,
+  8,
+  11,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "The man who invented the hedge fund forgot to hedge."
+  },
+  {
+   "text": "Meet Alfred Jones, a sociologist and magazine writer."
+  },
+  {
+   "text": "In nineteen forty-nine, at forty-eight, he raised a hundred thousand dollars."
+  },
+  {
+   "text": "His trick sounded backwards: buy the stocks you love, sell short the ones you hate."
+  },
+  {
+   "text": "Then borrow, and bet bigger."
+  },
+  {
+   "text": "Over ten years, he beat the best mutual fund almost two to one."
+  },
+  {
+   "text": "So how did he lose over a third in one year?"
+  },
+  {
+   "text": "You see, a hedge is the keel under a sailboat."
+  },
+  {
+   "text": "Borrowed money is the giant sail. The keel feels useless until a storm."
+  },
+  {
+   "text": "A magazine made him famous, and you're one of over a hundred copycats."
+  },
+  {
+   "text": "The market keeps rising, so you grow the sail and shrink the keel."
+  },
+  {
+   "text": "Then the market falls about a quarter."
+  },
+  {
+   "text": "And Jones loses over a third.",
+   "twist": true
+  },
+  {
+   "text": "He had shrunk his own keel too.",
+   "finale": true
+  },
+  {
+   "text": "Would you pay for a hedge? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Alfred Winslow Jones (1900-1989) is credited with the first hedged fund, A.W. Jones & Co., early 1949",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+    "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+    "https://commoncog.com/c/cases/aw-jones-hedge-fund/"
+   ]
+  },
+  {
+   "claim": "He was a sociologist (Columbia PhD) and a Fortune magazine writer",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+    "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+    "https://www.businessinsider.in/the-first-hedge-fund-manager-wasnt-a-finance-bro-he-was-a-sociologist-and-journalist/articleshow/53813952.cms"
+   ]
+  },
+  {
+   "claim": "He started at age forty-eight with $100,000 ($40,000 his own)",
+   "sources": [
+    "https://www.cfr.org/excerpt-more-money-god",
+    "https://www.businessinsider.in/the-first-hedge-fund-manager-wasnt-a-finance-bro-he-was-a-sociologist-and-journalist/articleshow/53813952.cms",
+    "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+    "https://commoncog.com/c/cases/aw-jones-hedge-fund/"
+   ]
+  },
+  {
+   "claim": "Method: buy promising stocks, sell short unpromising ones, use borrowed money (leverage) to bet bigger",
+   "sources": [
+    "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+    "https://www.cfr.org/excerpt-more-money-god",
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+    "https://www.businessinsider.in/the-first-hedge-fund-manager-wasnt-a-finance-bro-he-was-a-sociologist-and-journalist/articleshow/53813952.cms"
+   ]
+  },
+  {
+   "claim": "He kept 20% (one fifth) of profits",
+   "sources": [
+    "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+    "https://www.cfr.org/excerpt-more-money-god",
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones"
+   ]
+  },
+  {
+   "claim": "Ten years to May 1966: +670% vs +358% for the best mutual fund (Dreyfus), almost two to one",
+   "sources": [
+    "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+    "https://www.businessinsider.in/the-first-hedge-fund-manager-wasnt-a-finance-bro-he-was-a-sociologist-and-journalist/articleshow/53813952.cms",
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones"
+   ]
+  },
+  {
+   "claim": "Fortune's 1966 article 'The Jones Nobody Keeps Up With' made him famous; at least 130 hedge funds started in the next three years (Fortune 1970: about 150)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+    "https://fortune.com/2012/11/21/hard-times-come-to-the-hedge-funds/",
+    "https://commoncog.com/c/cases/aw-jones-hedge-fund/"
+   ]
+  },
+  {
+   "claim": "In the bull market managers cut back or abandoned the short side (hedging); Jones's funds were overleveraged and under-hedged, his late short increases 'too little, too late'",
+   "sources": [
+    "https://fortune.com/2012/11/21/hard-times-come-to-the-hedge-funds/",
+    "https://commoncog.com/c/cases/aw-jones-hedge-fund/",
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones"
+   ]
+  },
+  {
+   "claim": "Fiscal year to May 31, 1970: Jones lost 35.3% (over a third) while the S&P 500 fell 23.4% (about a quarter)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+    "https://commoncog.com/c/cases/aw-jones-hedge-fund/"
+   ]
+  }
+ ],
+ "caption": "The man who invented the hedge fund forgot to hedge.\nIn 1949 Alfred Winslow Jones paired stocks he liked with short sales of stocks he didn't, then used borrowed money to bet bigger. He beat the best mutual fund almost two to one over ten years. By 1969 the copycats, and Jones himself, had let the hedge shrink, and his funds lost 35% in a year.\n#investing #stockmarkethistory #hedgefund #leverage #riskmanagement #longterminvesting\nWould you pay for a hedge? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The Man Who Invented the Hedge Fund Forgot to Hedge",
+ "sources": [
+  "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+  "https://fortune.com/2012/11/21/hard-times-come-to-the-hedge-funds/",
+  "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+  "https://www.cfr.org/excerpt-more-money-god",
+  "https://commoncog.com/c/cases/aw-jones-hedge-fund/",
+  "https://www.businessinsider.in/the-first-hedge-fund-manager-wasnt-a-finance-bro-he-was-a-sociologist-and-journalist/articleshow/53813952.cms"
+ ]
+}

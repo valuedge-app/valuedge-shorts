@@ -6052,5 +6052,43 @@
   "duration": 52.233333,
   "tiktok_cut_s": 30.57,
   "retry": null
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "2026-12-23-0944",
+  "title": "The Inventor Forgot His Hedge",
+  "yt_title": "The Man Who Invented the Hedge Fund Forgot to Hedge",
+  "story": "Alfred Winslow Jones (1900-1989), sociologist and Fortune writer, started the first hedged fund in 1949 at 48 with $100,000 ($40,000 his own): long the stocks he liked, short the ones he didn't, leverage on top, 20% of profits. Ten years to May 1966: +670% vs +358% for the best mutual fund (Fortune 1966). After the 1966 article at least 130 copycats opened; in the bull market the short side shrank, Jones's too ('overleveraged and under-hedged'); fiscal year to May 1970 Jones lost 35.3% while the S&P 500 fell 23.4%. Copycat Cal ('you') and the sailboat/keel analogy are illustrations; no living person depicted.",
+  "theme": "hedging / leverage without a hedge (birth of the hedge fund)",
+  "theme_kind": "market",
+  "hook": "The man who invented the hedge fund forgot to hedge.",
+  "sources": [
+   "https://fortune.com/2015/12/29/hedge-funds-fortune-1966/",
+   "https://fortune.com/2012/11/21/hard-times-come-to-the-hedge-funds/",
+   "https://en.wikipedia.org/wiki/Alfred_Winslow_Jones",
+   "https://www.cfr.org/excerpt-more-money-god",
+   "https://commoncog.com/c/cases/aw-jones-hedge-fund/",
+   "https://www.businessinsider.in/the-first-hedge-fund-manager-wasnt-a-finance-bro-he-was-a-sociologist-and-journalist/articleshow/53813952.cms"
+  ],
+  "buffer": {
+   "instagram": "6b2b84069d1124b7842d0770",
+   "tiktok": "6b2b8406b381c8984ad7378b (28.7 s cut, _tt.mp4)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-24T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you pay for a hedge? Yes or no.",
+  "sets": [
+   "Jones's small 1949 Manhattan office: green wallpaper, desk with a typewriter and a growing cash pile ($100,000), wooden chart board (+670%, later a red -35% plunge), bookshelf, wall clock, skyline window; golden and night variants",
+   "navy LONG/SHORT stage: green LOVE: BUY bars rise with hearts, red HATE: SHORT bars with a down arrow, a BORROWED money bag drops and the green bars jump",
+   "sunny sea in aquarium cutaway (frame-0 tracking shot of a red sailboat, title HE FORGOT HIS OWN HEDGE): a translucent water slab shows the boat's orange keel (KEEL = HEDGE), the sail swells (BORROWED MONEY), a copycat fleet behind; storm variant with dark clouds, lightning, the fleet capsizing (MARKET -25%) and Jones's stub-keeled boat going over (SPLASH!)",
+   "1966 magazine print shop: brick wall, conveyor, rolling press drum, covers THE JONES NOBODY KEEPS UP WITH sliding out, pressman (FAMOUS!)",
+   "1960s copycat office: four identical desks with rising-chart screens, four identical Copycat Cals, wall signs HEDGE FUND #47/#88/#112/#130 (also the end-question shot)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 1.91,
+  "duration": 49.533333,
+  "tiktok_cut_s": 28.73,
+  "retry": null
  }
 ]
