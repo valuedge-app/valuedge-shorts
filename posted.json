@@ -6130,5 +6130,47 @@
   "avg_shot_s": 2.11,
   "duration": 52.766667,
   "retry": null
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "2026-12-23-2144",
+  "title": "The News Was Old",
+  "yt_title": "This Stock Opened 7x Higher on News That Was Five Months Old",
+  "story": "EntreMed, May 1998: a Sunday May 3 front-page newspaper special report on angiostatin and endostatin making tumors vanish in mice sent EntreMed (license holder) from a $12.06 Friday close to an $85 Monday open (close $51.81); ~23M shares traded vs ~12M outstanding; the week ended at $33.25, nearly triple. No new experiment or patient: Nature had published it in Nov 1997 (stock to $15.25, then back to ~$12) and the same paper had covered it on Nov 27, 1997 (Huberman & Regev, J. Finance 2001). Hank ('you'), the paperboy, the lab tech, readers, the movie-theatre analogy and all sets are illustrations; no researcher, journalist or living person depicted.",
+  "theme": "attention vs information / stale news moves prices (EntreMed)",
+  "theme_kind": "market",
+  "hook": "A stock opened seven times higher on five-month-old news.",
+  "sources": [
+   "https://scispace.com/pdf/contagious-speculation-and-a-cure-for-cancer-a-nonevent-that-28bccgwtj7.pdf",
+   "https://ideas.repec.org/a/bla/jfinan/v56y2001i1p387-396.html",
+   "https://business.columbia.edu/faculty/research/contagious-speculation-and-cure-cancer-non-event-made-stock-prices-soar",
+   "https://www.bioworld.com/articles/483741",
+   "https://money.cnn.com/1998/05/04/companies/entremed/",
+   "https://medicaleconomics.com/view/attention-grabbing",
+   "https://time.com/archive/6732776/the-hope-the-hype",
+   "https://www.nature.com/articles/nm0698-650b.pdf",
+   "https://finance.yahoo.com/news/day-market-history-york-times-113400822.html"
+  ],
+  "buffer": {
+   "instagram": "6b2c2ddc2880381f190fd0e7",
+   "tiktok": "6b2c2ddd0af4bcbb625ebe76 (26.6 s cut, _tt.mp4)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-24T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you have bought on Monday? Yes or no.",
+  "sets": [
+   "sunny 1990s suburban street with pastel houses and oaks: frame-0 tracking shot of a paperboy's rolled newspaper sailing to Hank (title OLD NEWS, 7X PRICE); dust puff, 5 MONTHS OLD",
+   "Hank's 1998 kitchen: blue/white tiles, red-check floor, table with coffee and the front page TUMORS VANISH IN MICE, MAY 3 wall calendar, toaster, boombox (SKIP), phone (Buy! Buy!), pink slippers; also the end-question shot",
+   "cold-lit mouse lab: white benches, wire trays, big cartoon mice, a red tumour that shrinks away, a NATURE NOV 1997 journal, lab tech (Same mice.)",
+   "neon ticker room: big price screen (FRI $12.06 -> MON OPEN $85 -> 1 WEEK LATER $33.25; NOV 1997 $15 -> $12), ENMD ticker strip, flood of share certificates, the small ENTREMED office with a LICENSE pop",
+   "red movie theatre (analogy): rows of red seats, the audience incl. Hank humming along (HMM)",
+   "purple spotlight stage: the same MOUSE NEWS box on a pedestal in the dark, then a spotlight and readers rushing in (ATTENTION); TRADED 23M vs EXIST 12M columns; a giant front page stamped OLD NEWS by a rubber stamp on the last word",
+   "wood-panelled newspaper archive: book walls, piles of old papers, desk lamp; close on THURSDAY, NOV. 27, 1997 TESTS ON MICE (5 MONTHS EARLIER)"
+  ],
+  "shots": 25,
+  "avg_shot_s": 2.18,
+  "duration": 54.5,
+  "retry": null
  }
 ]
