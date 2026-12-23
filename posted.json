@@ -5975,5 +5975,44 @@
   "tiktok_cut": "out/2026-12-22-0144_tt.mp4, 33.8 s (beats 0,2,3,4,7,8,12-15)",
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-22/2026-12-22-0144.mp4",
   "retry": null
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "2026-12-23-0144",
+  "title": "Four Letters on the Door",
+  "yt_title": "Companies Added .com to Their Names. Their Stocks Jumped 74%.",
+  "story": "Dot-com name changes: Cooper, Dimitrov & Rau (Journal of Finance 2001) found firms switching to Internet-related dot-com names had ~74% abnormal returns over the 10 days around the announcement, regardless of real Internet involvement; after the mid-2000 crash, firms that removed dot-com rose too (Cooper, Khorana, Osobov, Patel & Rau, J. Corporate Finance 2005: ~64% over 60 days; not narrated as a number). Clicky Carl ('you'), the Old Mill Pickle Co., painter, workers, bakery and sets are illustrations; no researcher is depicted.",
+  "theme": "labels / names vs business (hype premium)",
+  "theme_kind": "market",
+  "hook": "Companies added dot com to their names. Their stocks jumped seventy-four percent.",
+  "sources": [
+   "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+   "https://www.raghurau.com/research_investors.html",
+   "https://data.zhenzhi.com/details/1/905408541",
+   "https://data.zhenzhi.com/details/1/875157550",
+   "https://econpapers.repec.org/RePEc:eee:corfin:v:11:y:2005:i:1-2:p:319-335",
+   "https://www.aol.com/2011/07/29/a-sneaky-way-companies-boost-their-stock-price/",
+   "https://www.techdirt.com/2002/12/18/new-names-good-for-dot-coms/",
+   "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"
+  ],
+  "buffer": {
+   "instagram": "6b2b159926d3a0dbe55094ab",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-23T08:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 20 characters left this month, below narration ~800 + 300)",
+  "cta": "Would you have bought the new name? Yes or no.",
+  "sets": [
+   "brick Old Mill Pickle Co. factory front: wooden door, green sign, a ladder and painter adding gold .COM letters, a green arrow rocketing up (frame 0, title 4 LETTERS. +74%?); storm light later as the letters are scraped off and tumble, then the arrow blasts up again (UP AGAIN!)",
+   "Clicky Carl's late-90s den: blue wallpaper, desk with a beige CRT computer, .COM! poster, wall clock; night and breakfast light",
+   "pickle office inside: two desks, coffee mugs, shelf of pickle jars, a cobwebbed computer with an OFF note (SAME DESKS / SAME COFFEE / INTERNET?)",
+   "pink street bakery (analogy): striped awning, HOMEMADE window, loaves, a queue on the cobbles",
+   "violet metaphor stage: rising bars (+74%), a NAME CHANGES ledger under a magnifier, an hourglass (10 DAYS), a giant scale tipping toward four .COM letters over a mini factory, a gold .COM price tag mobbed by investors, a .COM soap bubble that pops (2000)"
+  ],
+  "shots": 25,
+  "avg_shot_s": 2.17,
+  "duration": 54.366667,
+  "retry": null
  }
 ]
