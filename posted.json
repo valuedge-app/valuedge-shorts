@@ -6014,5 +6014,43 @@
   "avg_shot_s": 2.17,
   "duration": 54.366667,
   "retry": null
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "2026-12-23-0544",
+  "title": "The Profit Was a Shrinking Theft",
+  "yt_title": "This Stock's Profits Soared Because the Owners Stole Less",
+  "story": "Crazy Eddie (New York electronics chain): before the IPO (13 Sep 1984, $8) the family skimmed a little less cash each year (about $3M FY1980 to $0 FY1984, Sam E. Antar's TCNJ lecture), so reported profits grew far faster than the real business; stock above $75 by early 1986 (~ninefold); family cashed in ~$90M; inventory faked (SEC LR-15251); bankrupt 1989. Quinn ('you'), clerk, the two family figures and all sets are illustrations; no living person is depicted.",
+  "theme": "earnings quality / fraud: growth manufactured by shrinking a hidden skim",
+  "theme_kind": "market",
+  "hook": "Wall Street loved this store's profit growth. It was just less stealing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crazy_Eddie",
+   "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf",
+   "https://www.fool.com/investing/2022/10/29/before-theranos-before-enron-there-was-crazy-eddie",
+   "https://thehustle.co/the-popular-electronics-chain-that-scammed-america",
+   "https://www.sec.gov/files/litigation/litreleases/lr15251.txt"
+  ],
+  "buffer": {
+   "instagram": "6b2b4e3e26d3a0dbe565494f",
+   "tiktok": "6b2b4e3fa30292cd8349495f (30.6 s cut, _tt.mp4)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-23T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you have sold at nine times? Yes or no.",
+  "sets": [
+   "neon 1980s electronics store: navy panel walls, a wall of twelve TVs drawing green PROFIT lines (frame 0 dolly, title PROFITS UP. THEFT DOWN.), red counter with a cash register drawer, stacked TV boxes (one lifts: EMPTY!)",
+   "1984 subway car: orange seats facing camera, steel poles, tunnel-light streaks, UPTOWN 1984 sign; Quinn with his MARKETS page (also the end-question shot)",
+   "brick New York street: blue ELECTRONICS storefront with TVs in the window between NEWS and DELI, a red car; by day the family hauls money bags (~$90 MILLION), at night the CLOSED sign slams down (BANKRUPT!)",
+   "late-night Brooklyn kitchen: red-check floor, hanging green lamp, cash piles on the table that shrink, a radiator with bundles slid under it (OFF THE BOOKS), a money sack",
+   "sunny backyard analogy: clear bucket on a crate under a garden tap (SALES), a hole spurting (SKIM) that a cork plugs; water level (PROFIT) rises; dusk for the twist, cork THUNK on the punch",
+   "deep-green ledger stage: ON PAPER gold bars vs REAL grey-green bars, five shrinking cash stacks 1980-1984 (THE SKIM -> 0), a paper PROFIT rocket"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.01,
+  "duration": 52.233333,
+  "tiktok_cut_s": 30.57,
+  "retry": null
  }
 ]

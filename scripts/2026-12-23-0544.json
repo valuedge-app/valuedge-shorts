@@ -1,0 +1,146 @@
+{
+ "slug": "2026-12-23-0544",
+ "title": "The Profit Was a Shrinking Theft",
+ "film": true,
+ "seed": 57,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Quarterly Quinn (the viewer 'you'), the store clerks, the shadowy family figures, the bucket and all sets are invented cartoon illustrations; no living person is named or depicted, and no real logo is shown.",
+ "hook": "Wall Street loved this store's profit growth. It was just less stealing.",
+ "tiktok_beats": [
+  0,
+  2,
+  4,
+  6,
+  7,
+  10,
+  13,
+  14,
+  15
+ ],
+ "beats": [
+  {
+   "text": "Wall Street loved this store's profit growth. It was just less stealing."
+  },
+  {
+   "text": "It's nineteen eighty-four, and you're Quarterly Quinn."
+  },
+  {
+   "text": "A New York electronics chain, Crazy Eddie, goes public at eight dollars."
+  },
+  {
+   "text": "Its profits jump every single year."
+  },
+  {
+   "text": "You buy. Within two years, it's up ninefold."
+  },
+  {
+   "text": "But for years, the family had pocketed cash off the books."
+  },
+  {
+   "text": "So why would they suddenly report more profit?"
+  },
+  {
+   "text": "Before going public, they skimmed a little less each year, down to zero."
+  },
+  {
+   "text": "You see, picture a leaky bucket. Plug the hole a bit more each week, and the water rises faster."
+  },
+  {
+   "text": "The tap never changed."
+  },
+  {
+   "text": "Real profits grew far slower. On paper, a rocket."
+  },
+  {
+   "text": "The family sold shares for about ninety million dollars."
+  },
+  {
+   "text": "Then came fake inventory, and bankruptcy."
+  },
+  {
+   "text": "The growth was never the business getting better.",
+   "twist": true
+  },
+  {
+   "text": "It was the stealing getting smaller.",
+   "finale": true
+  },
+  {
+   "text": "Would you have sold at nine times? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Crazy Eddie was a New York consumer-electronics chain; first store opened 1969 in Brooklyn",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Eddie",
+    "https://thehustle.co/the-popular-electronics-chain-that-scammed-america"
+   ]
+  },
+  {
+   "claim": "For years the family skimmed cash (sales tax, cash receipts) and paid employees off the books",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Eddie",
+    "https://thehustle.co/the-popular-electronics-chain-that-scammed-america",
+    "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf"
+   ]
+  },
+  {
+   "claim": "Before the IPO they reduced the skim each year (about $3M in FY1980 to $0 in FY1984), so reported profits grew much faster than underlying profits (reported pre-tax income 1.71M -> 7.98M vs skim-adjusted 4.71M -> 7.98M; reported profit growth exceeded underlying profit growth)",
+   "sources": [
+    "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf",
+    "https://en.wikipedia.org/wiki/Crazy_Eddie",
+    "https://www.fool.com/investing/2022/10/29/before-theranos-before-enron-there-was-crazy-eddie"
+   ]
+  },
+  {
+   "claim": "Reported profits rose every year FY1980-84 (reported pre-tax income growth 33%, 49.8%, 36.2%, 72%)",
+   "sources": [
+    "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf",
+    "https://www.fool.com/investing/2022/10/29/before-theranos-before-enron-there-was-crazy-eddie"
+   ]
+  },
+  {
+   "claim": "IPO on 13 Sep 1984 at $8 a share",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Eddie",
+    "https://thehustle.co/the-popular-electronics-chain-that-scammed-america",
+    "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf"
+   ]
+  },
+  {
+   "claim": "Within about two years the stock was above $75 (peak about $79), more than nine times the IPO price",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crazy_Eddie",
+    "https://thehustle.co/the-popular-electronics-chain-that-scammed-america",
+    "https://www.fool.com/investing/2022/10/29/before-theranos-before-enron-there-was-crazy-eddie"
+   ]
+  },
+  {
+   "claim": "Family members cashed in about $90 million selling shares in the years after the IPO",
+   "sources": [
+    "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf",
+    "https://thehustle.co/the-popular-electronics-chain-that-scammed-america"
+   ]
+  },
+  {
+   "claim": "Inventory was later overstated by millions (fake inventory); the chain filed for bankruptcy in 1989",
+   "sources": [
+    "https://www.sec.gov/files/litigation/litreleases/lr15251.txt",
+    "https://en.wikipedia.org/wiki/Crazy_Eddie",
+    "https://thehustle.co/the-popular-electronics-chain-that-scammed-america"
+   ]
+  }
+ ],
+ "caption": "Wall Street loved this store's profit growth. It was just less stealing.\nBefore its 1984 IPO, the family behind Crazy Eddie skimmed a little less cash each year, so reported profits soared while the real business barely grew. The stock rose about ninefold, then the chain went bankrupt in 1989.\n#investing #stockmarkethistory #fraud #earnings #valueinvesting #longterminvesting\nWould you have sold at nine times? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "This Stock's Profits Soared Because the Owners Stole Less",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Crazy_Eddie",
+  "https://business.tcnj.edu/wp-content/uploads/sites/219/2013/02/2011-09-07-The-Crazy-Eddie-Fraud-by-Sam-E.-Antar.pdf",
+  "https://www.fool.com/investing/2022/10/29/before-theranos-before-enron-there-was-crazy-eddie",
+  "https://thehustle.co/the-popular-electronics-chain-that-scammed-america",
+  "https://www.sec.gov/files/litigation/litreleases/lr15251.txt"
+ ]
+}
