@@ -6172,5 +6172,44 @@
   "avg_shot_s": 2.18,
   "duration": 54.5,
   "retry": null
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "2026-12-24-0144",
+  "title": "The Bubble Expert Missed It",
+  "yt_title": "The Man Who Wrote the Book on Bubbles Missed the Biggest One of His Life",
+  "story": "Charles Mackay (1814-1889) published Memoirs of Extraordinary Popular Delusions in 1841 (South Sea Bubble, Mississippi scheme, tulip mania) and became the authority on manias. As editor of the Glasgow Argus (c. Sept 1844 - mid 1847) he wrote in 1845 that railway-crisis alarmists exaggerated the danger: 'We think the alarmists are in error.' Railway shares crashed at the end of 1845 and kept falling to about 1849; investors lost about GBP 80 million. His revised 1852 edition mentions the Railway Mania only in a footnote (Odlyzko 2011; Harford, FT 2023). Tam ('you'), his barber, the dog, the smell analogy and the bubble metaphor are illustrations; Mackay (deceased) shown respectfully, no words put in his mouth beyond his printed line; no living person depicted.",
+  "theme": "expert blind spot: the bubble you are inside (Mackay and the Railway Mania)",
+  "theme_kind": "market",
+  "hook": "The man who wrote the book on bubbles walked into one.",
+  "sources": [
+   "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+   "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1927396",
+   "https://www-users.cse.umn.edu/~odlyzko/doc/hallucinations.pdf",
+   "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+   "https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds",
+   "https://en.wikipedia.org/wiki/Railway_Mania",
+   "https://climateerinvest.blogspot.com/2011/09/time-charles-popular-delusions-mackay.html"
+  ],
+  "buffer": {
+   "instagram": "6b2c698ef4651c6202c51f52",
+   "tiktok": "6b2c698eb187c1e57c8a966d (29.6 s cut, _tt.mp4)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-25T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you have sold your railway shares? Yes or no.",
+  "sets": [
+   "sunny 1841 London bookseller's street on cobbles (BOOKSELLER/TEA ROOM/HATTER shops, lamp posts): frame-0 soap bubble floats to Mackay reading as he walks (title BUBBLE EXPERT MISSED IT), POP!; a stall heaped with POPULAR DELUSIONS 1841, cheering crowd in bonnets/bowlers/top hats",
+   "Glasgow stone viaduct at golden hour (storm light for the crash): green steam train with red wheels on the arches, RAILWAY SHARES wooden booth, chalk SHARE PRICES board (climb, LATE 1845 crash, 1846-1848 slide), scattered scrip, a giant soap bubble swallowing the train behind Mackay (NOT A BUBBLE); also the end-question shot (Tam points up)",
+   "Tam's barber shop: blue wallpaper, red barber chair, striped pole, mirror and bottles, barber (Bought mine too!), a ball-built terrier with a SCRIP in its mouth",
+   "Glasgow Argus editor's office by lamplight (and by day for 1852): desk, quill, paper stacks, night window, printed leader THE ALARMISTS ARE IN ERROR, NEW EDITION 1852 card",
+   "Glasgow tenement parlour (smell analogy): friend's stove with stink lines (SNIFF), Tam's own armchair and pot",
+   "teal book stage (metaphor): giant open book (SOUTH SEA / TULIPS pages), floating bubbles with a tulip, wigged and tricorned figures from the past, a tiny train on the page, the footnote '* Railway Mania: one footnote', the book slams shut (SLAM!)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 1.96,
+  "duration": 51.0,
+  "retry": null
  }
 ]

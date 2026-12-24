@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-24-0144",
+  "title": "The Bubble Expert Missed It",
+  "film": true,
+  "seed": 53,
+  "narrator": "am_fenrir",
+  "theme_kind": "market",
+  "illustrative": "Tam (the viewer 'you'), his neighbour, the barber, the dog, the friend's house smell analogy, the glass-bubble metaphor and all sets are invented cartoon illustrations. Charles Mackay (1814-1889, deceased) appears respectfully as a period cartoon figure; no living person is depicted and no real logo is used. The Glasgow Argus is named as the historical newspaper; its masthead is not reproduced.",
+  "hook": "The man who wrote the book on bubbles walked into one.",
+  "tiktok_beats": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15
+  ],
+  "beats": [
+    {
+      "text": "The man who wrote the book on bubbles walked into one."
+    },
+    {
+      "text": "Charles Mackay's eighteen forty-one bestseller told of crowds gone mad over tulips."
+    },
+    {
+      "text": "He became Britain's expert on manias."
+    },
+    {
+      "text": "Four years later, you're Tam in Glasgow, and everyone's buying railway shares."
+    },
+    {
+      "text": "Your barber buys. Even your dog looks interested."
+    },
+    {
+      "text": "You ask the expert, editor of the Glasgow Argus."
+    },
+    {
+      "text": "His verdict? The alarmists are in error."
+    },
+    {
+      "text": "How could the bubble expert miss a bubble?"
+    },
+    {
+      "text": "In late eighteen forty-five, railway shares crashed, then slid for years."
+    },
+    {
+      "text": "Investors lost about eighty million pounds."
+    },
+    {
+      "text": "You see, you smell every friend's house, never your own."
+    },
+    {
+      "text": "Mackay's bubbles lived in the past, in powdered wigs."
+    },
+    {
+      "text": "Real steam engines? Then it couldn't be a bubble."
+    },
+    {
+      "text": "Seven years later, he updated his famous book.",
+      "twist": true
+    },
+    {
+      "text": "The railway mania got one footnote.",
+      "finale": true
+    },
+    {
+      "text": "Would you have sold your railway shares? Yes or no.",
+      "cta": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Charles Mackay (1814-1889) first published Memoirs of Extraordinary Popular Delusions in 1841; its money-mania chapters cover the South Sea Bubble, the Mississippi scheme and tulip mania; it was a bestseller that made him the go-to authority on manias.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds",
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf"
+      ]
+    },
+    {
+      "claim": "Mackay edited the Glasgow Argus in the mid-1840s (about September 1844 to mid-1847).",
+      "sources": [
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+        "https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds"
+      ]
+    },
+    {
+      "claim": "In 1845 Mackay wrote that those sounding the alarm of an approaching railway crisis had exaggerated the danger: 'We think the alarmists are in error' (2 October 1845 leader 'The progress of railway speculation').",
+      "sources": [
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+        "https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds"
+      ]
+    },
+    {
+      "claim": "Railway shares were bought on a small deposit (scrip, often about 5%) with the rest called later.",
+      "sources": [
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf"
+      ]
+    },
+    {
+      "claim": "Railway share prices crashed at the end of 1845 and kept falling for about four years (bottom around 1849-50); roughly a fifth within weeks and about two-thirds within a few years.",
+      "sources": [
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us"
+      ]
+    },
+    {
+      "claim": "Investor losses in the Railway Mania were about GBP 80 million (about a third of ~GBP 250 million invested by 1850).",
+      "sources": [
+        "https://www-users.cse.umn.edu/~odlyzko/doc/hallucinations.pdf",
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us"
+      ]
+    },
+    {
+      "claim": "Mackay was a technology enthusiast who never wavered in his belief that railways would bring abundant profits ('With Railways the foundation is broad and secure', unlike the South Sea scheme).",
+      "sources": [
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+        "https://climateerinvest.blogspot.com/2011/09/time-charles-popular-delusions-mackay.html"
+      ]
+    },
+    {
+      "claim": "The revised 1852 edition mentions the Railway Mania only in a footnote ('The first edition of these volumes was published some time before the outbreak of the Great Railway Mania').",
+      "sources": [
+        "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+        "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+        "https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds"
+      ]
+    }
+  ],
+  "caption": "The man who wrote the book on bubbles walked into one.\nCharles Mackay's 1841 bestseller on the South Sea Bubble and tulip mania made him Britain's expert on manias. In 1845, as editor of the Glasgow Argus, he wrote that railway-crash alarmists were \"in error.\" Railway shares crashed at the end of 1845, and the revised 1852 edition of his book gave the mania one footnote (Andrew Odlyzko, 2011).\n#investing #stockmarket #stockmarkethistory #bubble #behavioralfinance #longterminvesting\nWould you have sold your railway shares? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "The Man Who Wrote the Book on Bubbles Missed the Biggest One of His Life",
+  "sources": [
+    "https://www-users.cse.umn.edu/~odlyzko/doc/mania04.pdf",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1927396",
+    "https://www-users.cse.umn.edu/~odlyzko/doc/hallucinations.pdf",
+    "https://www.goodreads.com/author_blog_posts/23428899-what-the-poet-playboy-and-prophet-of-bubbles-can-still-teach-us",
+    "https://en.wikipedia.org/wiki/Extraordinary_Popular_Delusions_and_the_Madness_of_Crowds",
+    "https://en.wikipedia.org/wiki/Railway_Mania",
+    "https://climateerinvest.blogspot.com/2011/09/time-charles-popular-delusions-mackay.html"
+  ]
+}
