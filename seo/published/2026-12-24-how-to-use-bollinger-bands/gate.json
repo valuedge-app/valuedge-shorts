@@ -1,0 +1,77 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 82,
+  "band": "STRONG",
+  "formula": "The Statistic",
+  "parts": {
+   "SPECIFICITY": 74,
+   "ADDRESS": 96,
+   "STAKES": 88,
+   "CURIOSITY": 76,
+   "BREVITY": 100
+  },
+  "text": "Before you trust a Bollinger Band touch, check this: Nvidia closed below its lower band and still fell 34%. What could that cost you?"
+ },
+ "package": {
+  "ok": true,
+  "score": 98,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"How to Use Bollinger Bands: 6 Checks on...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "51 characters, inside the 60-character desktop cut",
+   "carries a concrete figure (6)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Still fell"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "how to use bollinger bands",
+   "bollinger bands explained",
+   "bollinger band squeeze"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 69,
+  "names_subject": true,
+  "starts_s": 18.385
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 6,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 10.396,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

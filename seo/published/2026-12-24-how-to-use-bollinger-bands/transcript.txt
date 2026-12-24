@@ -1,0 +1,59 @@
+Before you trust a Bollinger Band touch, check this: Nvidia closed below its lower band and still fell 34%. What could that cost you?
+
+I pulled the data with valuedge dot app, the tool we make, and I'd start there. Here's how to use Bollinger Bands, in six steps.
+
+The short answer: Bollinger Bands are three lines around a price. The middle is the twenty-day moving average. The outer bands sit two standard deviations above and below it.
+
+They show if a price is high or low against its recent range, and how volatile it is. A touch of a band is not a buy or sell signal.
+
+Pull them for any stock with a tool like ValuEdge.
+
+Step one. Build the three lines. Average the last twenty closing prices. That's the middle band.
+
+Then add two standard deviations of those same closes for the upper band, and subtract them for the lower band.
+
+For Coca-Cola on December twenty-third, the close was ninety-three fifty-nine. The middle band was ninety-four seventy-three, the upper band ninety-seven eighty-two, and the lower band ninety-one sixty-four.
+
+Step two. Read where the price sits inside the bands. The measure for that is called percent b.
+
+It's the close minus the lower band, divided by the distance between the bands. One means the price is on the upper band. Zero means it's on the lower band.
+
+Coca-Cola's percent b was zero point three two, in the lower third. Nvidia's was zero point five six, a little above the middle.
+
+Step three. Treat a touch of a band as a tag, not a signal. That's John Bollinger's own rule.
+
+Here's Nvidia. On November fifth it closed below its lower band, at one eighty-one sixty.
+
+It closed below the band four more times that month. By December fifteenth it was down to one nineteen twenty-two, thirty-four percent below that first close under the band.
+
+In a strong trend, the price can hug one band for weeks.
+
+You don't need a spreadsheet for this. Connect ValuEdge to ChatGPT or Claude, and ask for any stock's Bollinger Bands, with the data date.
+
+The free plan includes three shared research uses every seven days. The link is in the description.
+
+Step four. Watch how wide the bands are. Band width is the distance between the upper and lower bands, divided by the middle band.
+
+On October twenty-second, Nvidia's bands were thirteen point nine percent wide. By November twentieth, they were fifty-eight point six percent wide.
+
+On December twenty-third, Nvidia's were thirty-one point nine percent, and Coca-Cola's were six point five.
+
+Quiet stretches are often followed by big moves. But width doesn't tell you which way the next move goes.
+
+Step five. Spot a squeeze, and don't guess its direction. A squeeze is when the bands get unusually narrow.
+
+Coca-Cola's bands narrowed to five point two percent on November thirtieth, the narrowest point in this two-month chart.
+
+The next day it closed just below the lower band. A week later it was back at ninety-seven oh five, just above the middle band.
+
+ValuEdge flags a squeeze when the width ranks in the bottom twenty percent of the previous hundred and twenty-six sessions. Neither stock qualifies today.
+
+Step six. Confirm with a different kind of indicator. Bollinger suggests pairing the bands with momentum or volume, not two tools that measure the same thing.
+
+For Nvidia, the fourteen-day RSI dropped below thirty on December fifteenth, and crossed back above it the next day.
+
+On December twenty-third the close was one forty eighty-one, back above the middle band. That's one case, not a rule.
+
+To check the bands on your own stocks, connect ValuEdge to your AI assistant. The link is in the description.
+
+This is research, not advice. The bands describe past prices, and they don't predict the next move.

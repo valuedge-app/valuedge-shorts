@@ -109,6 +109,8 @@ def main():
         if sc["data"].get("closes_file"):
             cf = json.load(open(os.path.join(ROOT, sc["data"]["closes_file"]))); sc["data"]["closes"] = cf["closes"]
             if sc["data"].get("closes2_key"): sc["data"]["closes2"] = cf[sc["data"]["closes2_key"]]  # optional second series (e.g. buy and hold)
+            if sc["data"].get("band_keys"):  # optional shaded band, e.g. Bollinger upper/lower (2026-12-24)
+                sc["data"]["band_u"], sc["data"]["band_l"] = cf[sc["data"]["band_keys"][0]], cf[sc["data"]["band_keys"][1]]
     for j, s in enumerate(scenes): s["end"] = scenes[j + 1]["start"] if j + 1 < len(scenes) else end + 1
     chapters[0]["t"] = 0.0
     logo = "data:image/png;base64," + base64.b64encode(open(os.path.join(ROOT, "assets", "avatar.png"), "rb").read()).decode()

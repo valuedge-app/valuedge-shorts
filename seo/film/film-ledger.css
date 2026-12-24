@@ -133,3 +133,6 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
 .ledger .pin span,.ledger .mk span{color:#5B7083}
 .ledger .pin.below{padding-top:164px}
 .ledger .lg1{stroke:#12263A;stroke-width:5}.ledger .lg2{stroke:#2F6DA8;stroke-width:5}
+
+/* Bollinger-style shaded band on chart scenes (2026-12-24) */
+.bb{opacity:0}.bbfill{fill:rgba(47,109,168,.13)}.bbline{fill:none;stroke:#2F6DA8;stroke-width:3;stroke-dasharray:12 8}.bbtxt{fill:#2F6DA8;font-size:30px;font-weight:600;font-family:'Plex Cond'}

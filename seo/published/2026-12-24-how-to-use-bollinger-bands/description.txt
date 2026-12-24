@@ -1,0 +1,41 @@
+How to use Bollinger Bands, explained with real dated stock data: the 20-day bands, %b, band width and the Bollinger Band squeeze, with ValuEdge (valuedge.app).
+Check any stock's Bollinger Bands in ChatGPT or Claude: https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-24-how-to-use-bollinger-bands
+
+Chapters
+0:00 Nvidia fell 34% after the lower band
+0:18 The short answer
+0:41 Step 1: Build the three lines
+1:07 Step 2: Read where the price sits
+1:32 Step 3: Treat a touch as a tag, not a signal
+2:14 Step 4: Watch how wide the bands are
+2:45 Step 5: Spot a squeeze, then wait
+3:17 Step 6: Confirm with a different indicator
+3:42 Check your own stocks
+
+The six steps
+1. Build the three lines: the middle band is the 20-day simple moving average of closes; the upper and lower bands are 2 standard deviations above and below it.
+2. Read where the price sits with %b = (close - lower band) / (upper band - lower band). 1 = on the upper band, 0 = on the lower band.
+3. Treat a touch of a band as a tag, not a signal. In a strong trend, price can hug one band for weeks.
+4. Watch band width = (upper - lower) / middle. Wide bands mean high volatility, not a direction.
+5. Spot a squeeze (unusually narrow bands), and don't guess its direction.
+6. Confirm with a different kind of indicator, such as momentum or volume.
+
+Prompts used
+"Show Coca-Cola's latest close and its 20-day Bollinger Bands (2 standard deviations), with the data date."
+"For Nvidia, show the latest Bollinger Bands and the 14-day RSI with its recent crossings of 30, with dates."
+
+Data shown (20-day bands, 2 standard deviations, split-adjusted daily closes from ValuEdge, retrieved 24 Dec 2026)
+Coca-Cola (KO), 23 Dec 2026: close $93.59, middle $94.73, upper $97.82, lower $91.64; %b 0.32; band width 6.5%. Band width 5.2% on 30 Nov 2026 (narrowest from 22 Oct to 23 Dec); close $93.98 on 1 Dec, just below the lower band ($94.04); $97.05 on 8 Dec (middle band $96.88).
+Nvidia (NVDA): close $181.60 on 5 Nov 2026, below the lower band ($192.25); four more closes below it in November (6, 9, 10 and 20 Nov); lowest close $119.22 on 15 Dec 2026, 34.3% below the 5 Nov close. Band width 13.9% (22 Oct), 58.6% (20 Nov), 31.9% (23 Dec). 23 Dec: close $140.81, middle $137.95, upper $159.93, lower $115.98, %b 0.56. 14-day RSI crossed below 30 on 15 Dec and back above on 16 Dec.
+Squeeze check (ValuEdge Technical Analysis connector, 23 Dec 2026): band width percentile vs the previous 126 sessions, squeeze at 20 or lower. KO 33, NVDA 78: no squeeze.
+
+Plans checked on valuedge.app/pricing (page as served 23 Dec 2026): Free $0 with 3 shared research uses per 7 days.
+
+Sources
+John Bollinger, Bollinger Band rules: https://www.bollingerbands.com/bollinger-band-rules
+StockCharts ChartSchool, Bollinger Band Squeeze: https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/bollinger-band-squeeze
+Connect ValuEdge to an AI assistant: https://valuedge.app/connect
+
+Disclosure: ValuEdge makes this video and the tool shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Bollinger Bands describe past prices and do not predict future prices.
+
+#BollingerBands #TechnicalAnalysis #StockMarket

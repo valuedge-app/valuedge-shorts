@@ -1,0 +1,460 @@
+1
+00:00:01,150 --> 00:00:03,157
+Before you trust a Bollinger
+
+2
+00:00:03,017 --> 00:00:04,702
+Band touch, check this:
+
+3
+00:00:04,562 --> 00:00:06,633
+Nvidia closed below its lower
+
+4
+00:00:06,493 --> 00:00:08,243
+band and still fell 34%.
+
+5
+00:00:08,103 --> 00:00:09,956
+What could that cost you?
+
+6
+00:00:10,396 --> 00:00:12,942
+I pulled the data with valuedge dot app,
+
+7
+00:00:12,802 --> 00:00:13,998
+the tool we make,
+
+8
+00:00:13,858 --> 00:00:15,230
+and I'd start there.
+
+9
+00:00:15,090 --> 00:00:17,284
+Here's how to use Bollinger Bands,
+
+10
+00:00:17,144 --> 00:00:18,145
+in six steps.
+
+11
+00:00:18,385 --> 00:00:19,638
+The short answer:
+
+12
+00:00:19,498 --> 00:00:22,604
+Bollinger Bands are three lines around a price.
+
+13
+00:00:22,464 --> 00:00:25,385
+The middle is the twenty-day moving average.
+
+14
+00:00:25,245 --> 00:00:27,425
+The outer bands sit two standard
+
+15
+00:00:27,285 --> 00:00:29,381
+deviations above and below it.
+
+16
+00:00:29,621 --> 00:00:31,627
+They show if a price is high
+
+17
+00:00:31,487 --> 00:00:33,751
+or low against its recent range,
+
+18
+00:00:33,611 --> 00:00:35,296
+and how volatile it is.
+
+19
+00:00:35,156 --> 00:00:36,647
+A touch of a band is
+
+20
+00:00:36,507 --> 00:00:38,361
+not a buy or sell signal.
+
+21
+00:00:38,601 --> 00:00:40,064
+Pull them for any stock
+
+22
+00:00:39,924 --> 00:00:41,593
+with a tool like ValuEdge.
+
+23
+00:00:41,833 --> 00:00:43,987
+Step one. Build the three lines.
+
+24
+00:00:43,847 --> 00:00:46,427
+Average the last twenty closing prices.
+
+25
+00:00:46,287 --> 00:00:47,931
+That's the middle band.
+
+26
+00:00:48,171 --> 00:00:50,657
+Then add two standard deviations of those
+
+27
+00:00:50,517 --> 00:00:52,444
+same closes for the upper band,
+
+28
+00:00:52,304 --> 00:00:54,607
+and subtract them for the lower band.
+
+29
+00:00:54,847 --> 00:00:57,402
+For Coca-Cola on December twenty-third,
+
+30
+00:00:57,262 --> 00:00:59,757
+the close was ninety-three fifty-nine.
+
+31
+00:00:59,617 --> 00:01:02,596
+The middle band was ninety-four seventy-three,
+
+32
+00:01:02,456 --> 00:01:05,011
+the upper band ninety-seven eighty-two,
+
+33
+00:01:04,871 --> 00:01:08,531
+and the lower band ninety-one sixty-four. Step two.
+
+34
+00:01:08,391 --> 00:01:11,011
+Read where the price sits inside the bands.
+
+35
+00:01:10,871 --> 00:01:13,419
+The measure for that is called percent b.
+
+36
+00:01:13,659 --> 00:01:16,036
+It's the close minus the lower band,
+
+37
+00:01:15,896 --> 00:01:18,636
+divided by the distance between the bands.
+
+38
+00:01:18,496 --> 00:01:20,026
+One means the price is
+
+39
+00:01:19,886 --> 00:01:21,175
+on the upper band.
+
+40
+00:01:21,035 --> 00:01:23,331
+Zero means it's on the lower band.
+
+41
+00:01:23,571 --> 00:01:26,818
+Coca-Cola's percent b was zero point three two,
+
+42
+00:01:26,678 --> 00:01:28,113
+in the lower third.
+
+43
+00:01:27,973 --> 00:01:30,313
+Nvidia's was zero point five six,
+
+44
+00:01:30,173 --> 00:01:33,195
+a little above the middle. Step three.
+
+45
+00:01:33,055 --> 00:01:34,326
+Treat a touch of a
+
+46
+00:01:34,186 --> 00:01:35,219
+band as a tag,
+
+47
+00:01:35,079 --> 00:01:36,052
+not a signal.
+
+48
+00:01:35,912 --> 00:01:39,478
+That's John Bollinger's own rule. Here's Nvidia.
+
+49
+00:01:39,338 --> 00:01:41,311
+On November fifth it closed
+
+50
+00:01:41,171 --> 00:01:42,751
+below its lower band,
+
+51
+00:01:42,611 --> 00:01:44,428
+at one eighty-one sixty.
+
+52
+00:01:44,668 --> 00:01:46,285
+It closed below the band
+
+53
+00:01:46,145 --> 00:01:47,940
+four more times that month.
+
+54
+00:01:47,800 --> 00:01:49,653
+By December fifteenth it was
+
+55
+00:01:49,513 --> 00:01:51,603
+down to one nineteen twenty-two,
+
+56
+00:01:51,463 --> 00:01:53,790
+thirty-four percent below that first
+
+57
+00:01:53,650 --> 00:01:55,130
+close under the band.
+
+58
+00:01:55,370 --> 00:01:56,568
+In a strong trend,
+
+59
+00:01:56,428 --> 00:01:58,724
+the price can hug one band for weeks.
+
+60
+00:01:58,964 --> 00:02:01,579
+You don't need a spreadsheet for this.
+
+61
+00:02:01,439 --> 00:02:04,055
+Connect ValuEdge to ChatGPT or Claude,
+
+62
+00:02:03,915 --> 00:02:06,657
+and ask for any stock's Bollinger Bands,
+
+63
+00:02:06,517 --> 00:02:07,967
+with the data date.
+
+64
+00:02:08,207 --> 00:02:10,512
+The free plan includes three shared
+
+65
+00:02:10,372 --> 00:02:12,437
+research uses every seven days.
+
+66
+00:02:12,297 --> 00:02:15,433
+The link is in the description. Step four.
+
+67
+00:02:15,293 --> 00:02:17,209
+Watch how wide the bands are.
+
+68
+00:02:17,069 --> 00:02:19,281
+Band width is the distance between
+
+69
+00:02:19,141 --> 00:02:20,879
+the upper and lower bands,
+
+70
+00:02:20,739 --> 00:02:22,576
+divided by the middle band.
+
+71
+00:02:22,816 --> 00:02:24,549
+On October twenty-second,
+
+72
+00:02:24,409 --> 00:02:27,858
+Nvidia's bands were thirteen point nine percent wide.
+
+73
+00:02:27,718 --> 00:02:29,268
+By November twentieth,
+
+74
+00:02:29,128 --> 00:02:32,127
+they were fifty-eight point six percent wide.
+
+75
+00:02:32,367 --> 00:02:34,108
+On December twenty-third,
+
+76
+00:02:33,968 --> 00:02:36,879
+Nvidia's were thirty-one point nine percent,
+
+77
+00:02:36,739 --> 00:02:39,198
+and Coca-Cola's were six point five.
+
+78
+00:02:39,438 --> 00:02:42,414
+Quiet stretches are often followed by big moves.
+
+79
+00:02:42,274 --> 00:02:44,325
+But width doesn't tell you which
+
+80
+00:02:44,185 --> 00:02:45,754
+way the next move goes.
+
+81
+00:02:45,994 --> 00:02:47,720
+Step five. Spot a squeeze,
+
+82
+00:02:47,580 --> 00:02:49,540
+and don't guess its direction.
+
+83
+00:02:49,400 --> 00:02:50,832
+A squeeze is when the
+
+84
+00:02:50,692 --> 00:02:52,517
+bands get unusually narrow.
+
+85
+00:02:52,757 --> 00:02:55,221
+Coca-Cola's bands narrowed to five point
+
+86
+00:02:55,081 --> 00:02:57,206
+two percent on November thirtieth,
+
+87
+00:02:57,066 --> 00:02:59,798
+the narrowest point in this two-month chart.
+
+88
+00:03:00,038 --> 00:03:01,475
+The next day it closed
+
+89
+00:03:01,335 --> 00:03:02,997
+just below the lower band.
+
+90
+00:03:02,857 --> 00:03:04,125
+A week later it was
+
+91
+00:03:03,985 --> 00:03:05,817
+back at ninety-seven oh five,
+
+92
+00:03:05,677 --> 00:03:07,436
+just above the middle band.
+
+93
+00:03:07,676 --> 00:03:10,213
+ValuEdge flags a squeeze when the width
+
+94
+00:03:10,073 --> 00:03:12,491
+ranks in the bottom twenty percent of
+
+95
+00:03:12,351 --> 00:03:15,248
+the previous hundred and twenty-six sessions.
+
+96
+00:03:15,108 --> 00:03:18,145
+Neither stock qualifies today. Step six.
+
+97
+00:03:18,005 --> 00:03:20,868
+Confirm with a different kind of indicator.
+
+98
+00:03:20,728 --> 00:03:23,157
+Bollinger suggests pairing the bands
+
+99
+00:03:23,017 --> 00:03:24,705
+with momentum or volume,
+
+100
+00:03:24,565 --> 00:03:27,406
+not two tools that measure the same thing.
+
+101
+00:03:27,646 --> 00:03:28,520
+For Nvidia,
+
+102
+00:03:28,380 --> 00:03:30,663
+the fourteen-day RSI dropped below
+
+103
+00:03:30,523 --> 00:03:32,500
+thirty on December fifteenth,
+
+104
+00:03:32,360 --> 00:03:34,989
+and crossed back above it the next day.
+
+105
+00:03:35,229 --> 00:03:37,334
+On December twenty-third the close
+
+106
+00:03:37,194 --> 00:03:38,793
+was one forty eighty-one,
+
+107
+00:03:38,653 --> 00:03:40,365
+back above the middle band.
+
+108
+00:03:40,225 --> 00:03:41,319
+That's one case,
+
+109
+00:03:41,179 --> 00:03:42,033
+not a rule.
+
+110
+00:03:42,273 --> 00:03:44,774
+To check the bands on your own stocks,
+
+111
+00:03:44,634 --> 00:03:47,136
+connect ValuEdge to your AI assistant.
+
+112
+00:03:46,996 --> 00:03:49,113
+The link is in the description.
+
+113
+00:03:49,353 --> 00:03:51,280
+This is research, not advice.
+
+114
+00:03:51,140 --> 00:03:53,185
+The bands describe past prices,
+
+115
+00:03:53,045 --> 00:03:55,488
+and they don't predict the next move.
+

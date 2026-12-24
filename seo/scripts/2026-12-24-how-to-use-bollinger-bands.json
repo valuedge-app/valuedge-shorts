@@ -1,0 +1,665 @@
+{
+ "slug": "2026-12-24-how-to-use-bollinger-bands",
+ "title": "How to Use Bollinger Bands: 6 Checks on Real Charts",
+ "primary_keyword": "how to use bollinger bands",
+ "secondary_keywords": [
+  "bollinger bands explained",
+  "bollinger band squeeze",
+  "bollinger bands %b",
+  "bollinger band width",
+  "bollinger bands strategy"
+ ],
+ "queries": [
+  "how to use bollinger bands",
+  "bollinger bands explained",
+  "bollinger band squeeze"
+ ],
+ "intent": "informational / how to read a technical indicator, with tool sub-intent (check Bollinger Bands in ChatGPT or Claude)",
+ "cluster": "Technical analysis",
+ "destination": "https://valuedge.app/connect",
+ "destination_label": "ValuEdge 'Connect your AI assistant' page (checked 24 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "Still fell",
+  "figure": "-34%",
+  "figure_note": "after a close under the lower band",
+  "tag": "Nvidia, 5 Nov to 15 Dec 2026",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "Below the band, and still falling",
+   "rows": [
+    {
+     "label": "Nvidia close below its lower band, 5 Nov 2026",
+     "value": "$181.60"
+    },
+    {
+     "label": "More closes below the band in November",
+     "value": "4"
+    },
+    {
+     "label": "Lowest close, 15 Dec 2026",
+     "value": "$119.22 (-34%)",
+     "cls": "warn",
+     "mark_at": [
+      0,
+      17
+     ]
+    }
+   ],
+   "note": "Nvidia daily closes and 20-day Bollinger Bands, data from valuedge.app."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "How to use Bollinger Bands",
+   "text": "Three lines around the price.",
+   "items": [
+    {
+     "text": "Middle: the 20-day moving average",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "text": "Upper and lower: 2 standard deviations away",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "text": "A band touch is not a signal on its own",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "text": "Pull the bands with a tool like valuedge.app",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  "lines": {
+   "type": "prompt",
+   "kicker": "Step 1 of 6",
+   "title": "Build the three lines",
+   "prompt": "Show Coca-Cola's latest close and its 20-day Bollinger Bands (2 standard deviations), with the data date.",
+   "result_label": "Coca-Cola (KO), close of 23 Dec 2026",
+   "rows": [
+    {
+     "label": "Close",
+     "value": "$93.59",
+     "at": [
+      2,
+      6
+     ]
+    },
+    {
+     "label": "Middle band (20-day average)",
+     "value": "$94.73",
+     "at": [
+      2,
+      11
+     ]
+    },
+    {
+     "label": "Upper band (+2 SD)",
+     "value": "$97.82",
+     "at": [
+      2,
+      17
+     ]
+    },
+    {
+     "label": "Lower band (-2 SD)",
+     "value": "$91.64",
+     "at": [
+      2,
+      23
+     ],
+     "mark_at": [
+      2,
+      23
+     ]
+    }
+   ],
+   "source": "ValuEdge Technical Analysis connector (get_stock_technicals), data as of 23 Dec 2026, retrieved 24 Dec 2026. Matches our calculation from ValuEdge daily closes."
+  },
+  "pctb": {
+   "type": "bars",
+   "kicker": "Step 2 of 6",
+   "title": "Where the price sits: %b",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Coca-Cola, 23 Dec",
+     "value": 0.32,
+     "display": "0.32",
+     "at": [
+      2,
+      0
+     ],
+     "mark_at": [
+      2,
+      10
+     ]
+    },
+    {
+     "label": "Nvidia, 23 Dec",
+     "value": 0.56,
+     "display": "0.56",
+     "at": [
+      2,
+      12
+     ]
+    }
+   ],
+   "formula": "%b = (close - lower band) / (upper band - lower band). 1 = on the upper band, 0 = on the lower band",
+   "formula_at": [
+    1,
+    2
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "0.32",
+    "label": "Coca-Cola's %b, in the lower third of its bands",
+    "at": [
+     2,
+     10
+    ]
+   },
+   "source": "Our calculation from ValuEdge daily closes (get_historical_stock_prices), 23 Dec 2026; bands match the ValuEdge Technical Analysis connector."
+  },
+  "tag": {
+   "type": "chart",
+   "kicker": "Step 3 of 6",
+   "title": "Nvidia rode the lower band",
+   "closes_file": "seo/data/NVDA-bb-2026-12-24.json",
+   "closes2_key": "middle",
+   "band_keys": [
+    "upper",
+    "lower"
+   ],
+   "legend": true,
+   "price_label": "Nvidia close",
+   "label2": "20-day middle band",
+   "band_label": "Upper band",
+   "band_label_low": "Lower band",
+   "band_at": [
+    0,
+    4
+   ],
+   "pad": 8,
+   "pad_hi": 30,
+   "ch": 520,
+   "draw_s": 3.0,
+   "from_label": "22 Oct 2026",
+   "to_label": "23 Dec 2026",
+   "price_at": [
+    1,
+    1
+   ],
+   "s2_at": [
+    0,
+    4
+   ],
+   "label2_at": [
+    1,
+    0
+   ],
+   "aside": {
+    "value": "-34%",
+    "label": "from the 5 Nov close below the band to the 15 Dec low",
+    "at": [
+     2,
+     20
+    ]
+   },
+   "source": "Nvidia daily closes (split-adjusted) from ValuEdge get_historical_stock_prices, retrieved 24 Dec 2026; 20-day bands, 2 SD, our calculation. 23 Dec values match the ValuEdge Technical Analysis connector."
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it on any stock",
+   "title": "Skip the spreadsheet",
+   "steps": [
+    {
+     "text": "Connect ValuEdge to ChatGPT or Claude",
+     "at": [
+      0,
+      7
+     ]
+    },
+    {
+     "text": "Ask for a stock's Bollinger Bands",
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "text": "Check the data date",
+     "small": "Free plan: 3 shared research uses per 7 days",
+     "at": [
+      1,
+      1
+     ]
+    }
+   ],
+   "url": "valuedge.app/connect",
+   "url_label": "Connect your AI assistant",
+   "note": "Link in the description: valuedge.app/connect. Free plan $0. Checked 24 Dec 2026.",
+   "box_at": [
+    1,
+    12
+   ]
+  },
+  "width": {
+   "type": "bars",
+   "kicker": "Step 4 of 6",
+   "title": "Band width: how volatile",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Nvidia, 22 Oct",
+     "value": 13.9,
+     "display": "13.9%",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Nvidia, 20 Nov",
+     "value": 58.6,
+     "display": "58.6%",
+     "cls": "warn",
+     "at": [
+      1,
+      11
+     ],
+     "mark_at": [
+      1,
+      16
+     ]
+    },
+    {
+     "label": "Nvidia, 23 Dec",
+     "value": 31.9,
+     "display": "31.9%",
+     "at": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Coca-Cola, 23 Dec",
+     "value": 6.5,
+     "display": "6.5%",
+     "at": [
+      2,
+      10
+     ]
+    }
+   ],
+   "formula": "Band width = (upper band - lower band) / middle band",
+   "formula_at": [
+    0,
+    6
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "4.2x",
+    "label": "Nvidia's band width, 22 Oct to 20 Nov",
+    "at": [
+     3,
+     0
+    ]
+   },
+   "source": "Our calculation from ValuEdge daily closes (20-day bands, 2 SD), retrieved 24 Dec 2026. 23 Dec values match the ValuEdge Technical Analysis connector."
+  },
+  "squeeze": {
+   "type": "chart",
+   "kicker": "Step 5 of 6",
+   "title": "Coca-Cola's bands narrowed",
+   "closes_file": "seo/data/KO-bb-2026-12-24.json",
+   "closes2_key": "middle",
+   "band_keys": [
+    "upper",
+    "lower"
+   ],
+   "legend": true,
+   "price_label": "Coca-Cola close",
+   "label2": "20-day middle band",
+   "band_at": [
+    0,
+    4
+   ],
+   "pad": 2,
+   "pad_hi": 4,
+   "ch": 520,
+   "draw_s": 3.0,
+   "from_label": "22 Oct 2026",
+   "to_label": "23 Dec 2026",
+   "price_at": [
+    1,
+    0
+   ],
+   "s2_at": [
+    0,
+    4
+   ],
+   "label2_at": [
+    1,
+    2
+   ],
+   "aside": {
+    "value": "5.2%",
+    "label": "Coca-Cola's band width on 30 Nov, the narrowest in this chart",
+    "at": [
+     1,
+     4
+    ]
+   },
+   "source": "Coca-Cola daily closes from ValuEdge get_historical_stock_prices, retrieved 24 Dec 2026; 20-day bands, our calculation. Squeeze test: ValuEdge Technical Analysis connector (width percentile vs 126 prior windows; KO 33rd, NVDA 78th, 23 Dec 2026)."
+  },
+  "confirm": {
+   "type": "prompt",
+   "kicker": "Step 6 of 6",
+   "title": "Confirm with momentum",
+   "prompt": "For Nvidia, show the latest Bollinger Bands and the 14-day RSI with its recent crossings of 30, with dates.",
+   "result_label": "Nvidia (NVDA), data as of 23 Dec 2026",
+   "rows": [
+    {
+     "label": "RSI fell below 30",
+     "value": "15 Dec 2026",
+     "note": "close $119.22",
+     "at": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "RSI back above 30",
+     "value": "16 Dec 2026",
+     "at": [
+      1,
+      12
+     ]
+    },
+    {
+     "label": "Close, 23 Dec",
+     "value": "$140.81",
+     "at": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "Middle band, 23 Dec",
+     "value": "$137.95",
+     "at": [
+      2,
+      12
+     ],
+     "mark_at": [
+      2,
+      15
+     ]
+    }
+   ],
+   "source": "ValuEdge Technical Analysis connector (get_stock_technicals), data as of 23 Dec 2026, retrieved 24 Dec 2026."
+  },
+  "end": {
+   "type": "end",
+   "line": "A band touch is a tag, not a signal.",
+   "url": "valuedge.app/connect",
+   "fine": "Research only. Not financial advice. The bands describe past prices and don't predict future prices."
+  }
+ },
+ "beats": [
+  {
+   "scene": "hook",
+   "chapter": "Nvidia fell 34% after the lower band",
+   "text": "Before you trust a Bollinger Band touch, check this: Nvidia closed below its lower band and still fell 34%. What could that cost you?",
+   "say": "Before you trust a Bollinger Band touch, check this: Nvidia closed below its lower band and still fell thirty-four percent. What could that cost you?"
+  },
+  {
+   "scene": "hook",
+   "text": "I pulled the data with valuedge dot app, the tool we make, and I'd start there. Here's how to use Bollinger Bands, in six steps."
+  },
+  {
+   "scene": "answer",
+   "chapter": "The short answer",
+   "text": "The short answer: Bollinger Bands are three lines around a price. The middle is the twenty-day moving average. The outer bands sit two standard deviations above and below it."
+  },
+  {
+   "scene": "answer",
+   "text": "They show if a price is high or low against its recent range, and how volatile it is. A touch of a band is not a buy or sell signal."
+  },
+  {
+   "scene": "answer",
+   "text": "Pull them for any stock with a tool like ValuEdge."
+  },
+  {
+   "scene": "lines",
+   "chapter": "Step 1: Build the three lines",
+   "step": 1,
+   "text": "Step one. Build the three lines. Average the last twenty closing prices. That's the middle band."
+  },
+  {
+   "scene": "lines",
+   "text": "Then add two standard deviations of those same closes for the upper band, and subtract them for the lower band."
+  },
+  {
+   "scene": "lines",
+   "text": "For Coca-Cola on December twenty-third, the close was ninety-three fifty-nine. The middle band was ninety-four seventy-three, the upper band ninety-seven eighty-two, and the lower band ninety-one sixty-four."
+  },
+  {
+   "scene": "pctb",
+   "chapter": "Step 2: Read where the price sits",
+   "step": 2,
+   "text": "Step two. Read where the price sits inside the bands. The measure for that is called percent b.",
+   "say": "Step two. Read where the price sits inside the bands. The measure for that is called percent bee."
+  },
+  {
+   "scene": "pctb",
+   "text": "It's the close minus the lower band, divided by the distance between the bands. One means the price is on the upper band. Zero means it's on the lower band."
+  },
+  {
+   "scene": "pctb",
+   "text": "Coca-Cola's percent b was zero point three two, in the lower third. Nvidia's was zero point five six, a little above the middle.",
+   "say": "Coca-Cola's percent bee was zero point three two, in the lower third. Nvidia's was zero point five six, a little above the middle."
+  },
+  {
+   "scene": "tag",
+   "chapter": "Step 3: Treat a touch as a tag, not a signal",
+   "step": 3,
+   "text": "Step three. Treat a touch of a band as a tag, not a signal. That's John Bollinger's own rule."
+  },
+  {
+   "scene": "tag",
+   "text": "Here's Nvidia. On November fifth it closed below its lower band, at one eighty-one sixty."
+  },
+  {
+   "scene": "tag",
+   "text": "It closed below the band four more times that month. By December fifteenth it was down to one nineteen twenty-two, thirty-four percent below that first close under the band."
+  },
+  {
+   "scene": "tag",
+   "text": "In a strong trend, the price can hug one band for weeks."
+  },
+  {
+   "scene": "cta",
+   "text": "You don't need a spreadsheet for this. Connect ValuEdge to ChatGPT or Claude, and ask for any stock's Bollinger Bands, with the data date."
+  },
+  {
+   "scene": "cta",
+   "text": "The free plan includes three shared research uses every seven days. The link is in the description."
+  },
+  {
+   "scene": "width",
+   "chapter": "Step 4: Watch how wide the bands are",
+   "step": 4,
+   "text": "Step four. Watch how wide the bands are. Band width is the distance between the upper and lower bands, divided by the middle band."
+  },
+  {
+   "scene": "width",
+   "text": "On October twenty-second, Nvidia's bands were thirteen point nine percent wide. By November twentieth, they were fifty-eight point six percent wide."
+  },
+  {
+   "scene": "width",
+   "text": "On December twenty-third, Nvidia's were thirty-one point nine percent, and Coca-Cola's were six point five."
+  },
+  {
+   "scene": "width",
+   "text": "Quiet stretches are often followed by big moves. But width doesn't tell you which way the next move goes."
+  },
+  {
+   "scene": "squeeze",
+   "chapter": "Step 5: Spot a squeeze, then wait",
+   "step": 5,
+   "text": "Step five. Spot a squeeze, and don't guess its direction. A squeeze is when the bands get unusually narrow."
+  },
+  {
+   "scene": "squeeze",
+   "text": "Coca-Cola's bands narrowed to five point two percent on November thirtieth, the narrowest point in this two-month chart."
+  },
+  {
+   "scene": "squeeze",
+   "text": "The next day it closed just below the lower band. A week later it was back at ninety-seven oh five, just above the middle band."
+  },
+  {
+   "scene": "squeeze",
+   "text": "ValuEdge flags a squeeze when the width ranks in the bottom twenty percent of the previous hundred and twenty-six sessions. Neither stock qualifies today."
+  },
+  {
+   "scene": "confirm",
+   "chapter": "Step 6: Confirm with a different indicator",
+   "step": 6,
+   "text": "Step six. Confirm with a different kind of indicator. Bollinger suggests pairing the bands with momentum or volume, not two tools that measure the same thing."
+  },
+  {
+   "scene": "confirm",
+   "text": "For Nvidia, the fourteen-day RSI dropped below thirty on December fifteenth, and crossed back above it the next day.",
+   "say": "For Nvidia, the fourteen-day R S I dropped below thirty on December fifteenth, and crossed back above it the next day."
+  },
+  {
+   "scene": "confirm",
+   "text": "On December twenty-third the close was one forty eighty-one, back above the middle band. That's one case, not a rule."
+  },
+  {
+   "scene": "end",
+   "chapter": "Check your own stocks",
+   "text": "To check the bands on your own stocks, connect ValuEdge to your AI assistant. The link is in the description."
+  },
+  {
+   "scene": "end",
+   "text": "This is research, not advice. The bands describe past prices, and they don't predict the next move."
+  }
+ ],
+ "description": "How to use Bollinger Bands, explained with real dated stock data: the 20-day bands, %b, band width and the Bollinger Band squeeze, with ValuEdge (valuedge.app).\nCheck any stock's Bollinger Bands in ChatGPT or Claude: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Build the three lines: the middle band is the 20-day simple moving average of closes; the upper and lower bands are 2 standard deviations above and below it.\n2. Read where the price sits with %b = (close - lower band) / (upper band - lower band). 1 = on the upper band, 0 = on the lower band.\n3. Treat a touch of a band as a tag, not a signal. In a strong trend, price can hug one band for weeks.\n4. Watch band width = (upper - lower) / middle. Wide bands mean high volatility, not a direction.\n5. Spot a squeeze (unusually narrow bands), and don't guess its direction.\n6. Confirm with a different kind of indicator, such as momentum or volume.\n\nPrompts used\n\"Show Coca-Cola's latest close and its 20-day Bollinger Bands (2 standard deviations), with the data date.\"\n\"For Nvidia, show the latest Bollinger Bands and the 14-day RSI with its recent crossings of 30, with dates.\"\n\nData shown (20-day bands, 2 standard deviations, split-adjusted daily closes from ValuEdge, retrieved 24 Dec 2026)\nCoca-Cola (KO), 23 Dec 2026: close $93.59, middle $94.73, upper $97.82, lower $91.64; %b 0.32; band width 6.5%. Band width 5.2% on 30 Nov 2026 (narrowest from 22 Oct to 23 Dec); close $93.98 on 1 Dec, just below the lower band ($94.04); $97.05 on 8 Dec (middle band $96.88).\nNvidia (NVDA): close $181.60 on 5 Nov 2026, below the lower band ($192.25); four more closes below it in November (6, 9, 10 and 20 Nov); lowest close $119.22 on 15 Dec 2026, 34.3% below the 5 Nov close. Band width 13.9% (22 Oct), 58.6% (20 Nov), 31.9% (23 Dec). 23 Dec: close $140.81, middle $137.95, upper $159.93, lower $115.98, %b 0.56. 14-day RSI crossed below 30 on 15 Dec and back above on 16 Dec.\nSqueeze check (ValuEdge Technical Analysis connector, 23 Dec 2026): band width percentile vs the previous 126 sessions, squeeze at 20 or lower. KO 33, NVDA 78: no squeeze.\n\nPlans checked on valuedge.app/pricing (page as served 23 Dec 2026): Free $0 with 3 shared research uses per 7 days.\n\nSources\nJohn Bollinger, Bollinger Band rules: https://www.bollingerbands.com/bollinger-band-rules\nStockCharts ChartSchool, Bollinger Band Squeeze: https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/bollinger-band-squeeze\nConnect ValuEdge to an AI assistant: https://valuedge.app/connect\n\nDisclosure: ValuEdge makes this video and the tool shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Bollinger Bands describe past prices and do not predict future prices.\n\n#BollingerBands #TechnicalAnalysis #StockMarket",
+ "facts": [
+  {
+   "claim": "Bollinger Bands: middle band = 20-period simple moving average; upper/lower = 2 standard deviations; band tags are not signals in themselves; prices can ride a band in trends; pair with momentum/volume rather than related indicators; %b and BandWidth definitions.",
+   "sources": [
+    "https://www.bollingerbands.com/bollinger-band-rules (WebFetch 2026-12-24, stored copy 2026-12-23 19:02 UTC; rules 1, 4, 6, 7, 9, 12, 15, 18, 19)"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "claim": "Squeeze = bands narrow on lower volatility; gives no directional clue; 'periods of low volatility are often followed by periods of high volatility'.",
+   "sources": [
+    "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/bollinger-band-squeeze (WebFetch 2026-12-24, stored copy 2026-12-23 11:53 UTC)"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "claim": "KO 23 Dec 2026: close 93.59; bollinger20 lower 91.6443, middle 94.7305, upper 97.8167; %b 0.3152; band width 6.5157%; band-width percentile 33.3 of 126 prior windows, squeeze false (rule: percentile <= 20).",
+   "sources": [
+    "ValuEdge Technical Analysis get_stock_technicals KO, technicalAsOf 2026-12-23, retrieved 2026-12-24T03:01:14Z",
+    "ValuEdge get_historical_stock_prices NYSE:KO 1Y, retrieved 2026-12-24T03:02:11Z (seo/data/KO-1Y-2026-12-24.json)",
+    "seo/data/bollinger-2026-12-24.json (rebuilt by seo/data/bollinger-2026-12-24.py)"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "claim": "NVDA 23 Dec 2026: close 140.81; bollinger20 lower 115.9771, middle 137.9525, upper 159.9279; %b 0.565; band width 31.8594%; percentile 77.8, squeeze false. RSI14 crossed below 30 on 2026-12-15 (close 119.22) and above 30 on 2026-12-16.",
+   "sources": [
+    "ValuEdge Technical Analysis get_stock_technicals NVDA, technicalAsOf 2026-12-23, retrieved 2026-12-24T03:02:30Z",
+    "ValuEdge get_historical_stock_prices NASDAQ:NVDA 1Y, retrieved 2026-12-24T03:02:11Z (seo/data/NVDA-1Y-2026-12-24.json)"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "claim": "NVDA closes below the lower band (bands from windows inside 25 Sep-23 Dec 2026): 5 Nov 181.60 (lower 192.2469), 6 Nov 186.64, 9 Nov 178.67, 10 Nov 168.89, 20 Nov 125.53. Lowest close 119.22 on 15 Dec = -34.35% vs 5 Nov. Band width 13.8583% on 22 Oct, 58.5806% on 20 Nov (4.23x).",
+   "sources": [
+    "seo/data/bollinger-2026-12-24.json and seo/data/NVDA-bb-2026-12-24.json (rebuilt by seo/data/bollinger-2026-12-24.py from the ValuEdge closes)"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "claim": "KO band width 5.2306% on 30 Nov 2026 (minimum of 22 Oct-23 Dec); 1 Dec close 93.98 below lower band 94.0412; 8 Dec close 97.05 vs middle 96.878; 13 Nov close 99.25 was the only close above the upper band in the window.",
+   "sources": [
+    "seo/data/bollinger-2026-12-24.json and seo/data/KO-bb-2026-12-24.json (rebuilt by seo/data/bollinger-2026-12-24.py)"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "claim": "ValuEdge Free plan $0 with shared stock research 3 uses per 7 days; /connect explains connecting ValuEdge MCP to ChatGPT or Claude, daily technical analysis needs sign-in and usage limits apply.",
+   "sources": [
+    "https://valuedge.app/pricing (WebFetch 2026-12-24, stored copy 2026-12-23 11:47 UTC)",
+    "https://valuedge.app/connect (WebFetch 2026-12-24)"
+   ],
+   "checked": "2026-12-24"
+  }
+ ],
+ "research": {
+  "date": "2026-12-24",
+  "volumes": "NOT AVAILABLE - Ahrefs not on plan ('Insufficient plan' on keywords-explorer in the 22 and 23 Dec 2026 runs); not retried. No volume or difficulty figures are claimed.",
+  "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+  "demand_evidence_serp_2026-12-24": {
+   "'bollinger bands explained how to use bollinger bands'": [
+    "schwab.com: Bollinger Bands: What They Are and How to Use Them (also workplace.schwab.com, international.schwab.com)",
+    "binance.com academy, sofi.com, forex.com (2 locales), ig.com (2 pages), coinmarketcap.com academy, capital.com: dedicated explainers",
+    "tradingview.com ideas: 'Bollinger Bands Explained, All you need to know'"
+   ],
+   "'bollinger band squeeze bandwidth John Bollinger rules'": [
+    "chartschool.stockcharts.com: Bollinger BandWidth and Bollinger Band Squeeze pages",
+    "bollingerbands.com: Bollinger Band Rules",
+    "nasdaq.com, babypips.com, fool.com, luxalgo.com, oanda.com, fxempire.com"
+   ],
+   "'bollinger bands video tutorial beginners'": [
+    "tradingview.com 'Bollinger Bands for Beginners', cosmolearning video lecture, interactivebrokers.com campus trading lesson, mstock.com share-market video, tradingwithrayner.com lesson, bollingerbands.com DVD"
+   ]
+  },
+  "why_this_topic": "Evergreen technical-analysis how-to query with a deep SERP (Schwab, IG, SoFi, StockCharts, Fool) and several video tutorials, so video demand is visible. ValuEdge's Technical Analysis connector returns 20-day Bollinger Bands and a band-width squeeze percentile, so the CTA (ask ChatGPT or Claude for the bands) follows directly. Financial Data, Dividend and Investing Research connectors returned 'veFeedback is not defined' on every call this run, which ruled out the FCF-yield and ex-dividend candidates.",
+  "serp_gap": "Top pages define the bands on generic or illustrative charts and repeat 'buy at the lower band'; none shows one dated case where closes below the lower band kept going lower (Nvidia, 5 Nov to 15 Dec 2026, -34%), measures band width expanding 4.2x, or applies a stated squeeze test (percentile vs 126 sessions), with every number traced to data.",
+  "cannibalization": "No library entry targets Bollinger Bands, volatility or squeezes. Closest: 2026-12-10 'how to read rsi', 2026-12-11 'how to read macd' and 2026-12-22 'golden cross vs death cross' (different indicators, different intent); RSI appears only as the confirming indicator in step 6. No Short in the last 15 posted.json entries covers Bollinger Bands.",
+  "candidates_scored": [
+   "how to use bollinger bands (chosen: deep SERP plus video tutorials, connector data verified to 4 decimals, no overlap)",
+   "how to track insider buying (deep SERP: SEC, investor.gov, Fool, TIKR; but the ValuEdge Form 4 snapshot covers only filings of 30 Nov-1 Dec 2026, marked stale)",
+   "what is free cash flow yield (deep SERP: CFI, Fool, Wall Street Prep; Financial Data connector down this run)",
+   "what is an ex-dividend date (deep SERP: SEC, investor.gov, Schwab; Dividend connector down this run)",
+   "three valuation videos in four days already (intrinsic value, P/E); a technical topic adds variety"
+  ],
+  "competitor_urls": [
+   "https://www.schwab.com/learn/story/bollinger-bands-what-they-are-and-how-to-use-them",
+   "https://www.ig.com/us/trading-strategies/what-are-bollinger-bands-and-how-do-you-use-them-in-trading--200129",
+   "https://sofi.com/learn/content/bollinger-bands-technical-indicator",
+   "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/bollinger-band-squeeze"
+  ]
+ }
+}

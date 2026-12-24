@@ -1535,7 +1535,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=EYHgYtzslkU",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-24",
+     "note": "checkpoint window (slot 2026-12-19 + 7d = 12-26, ±2 days); metrics as of Buffer metricsUpdatedAt 2026-12-23T16:10:00Z, about 4.3 days after the slot",
+     "buffer_youtube": {
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-24: latest refresh attempt 2026-12-23T05:38Z GSC FAILED (connector HTTP 429), GA4 FAILED (tunnel-client HTTP 404), Supabase SUCCESS (aggregate only); last-good GSC/GA4 datasets STALE (>72 h); no utm_content row for this slug",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs not on plan (Insufficient plan, 22-23 Dec 2026; not retried)",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=EYHgYtzslkU",
+     "lesson": "2 Buffer-reported views after ~4.3 days, in line with the definition/how-to videos (0-2) and below the Claude screener video (11). Still no search or signup data, so no cluster change."
+    },
     "d30": null,
     "d90": null
    },
@@ -2012,6 +2027,105 @@
    "slot": "2026-12-23T17:00:00+02:00",
    "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-23 05:35 Asia/Jerusalem; previous upload 2026-12-22 16:01 (owner's chart-pattern video)",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-23/2026-12-23-good-pe-ratio.mp4",
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=uMGIld5fnIU",
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "notes": "All six snapshot P/Es were recomputed from the last four quarters of EPS and match ValuEdge's snapshot multiples to 4 decimals; every number on screen is rebuilt by seo/data/pe-ratio-2026-12-23.py from seo/data/pe-ratio-2026-12-23-inputs.json. Video P/Es use the 22 Dec 2026 closes (Nvidia's snapshot used the 21 Dec close, 15.1; the video shows 14.4 at the 22 Dec close). PEG uses trailing P/E over estimated EPS growth from the current fiscal year to the next.",
+   "published_note": "Buffer get_post 2026-12-24: status sent, sentAt 2026-12-23T15:02:17Z, externalLink returned."
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "2026-12-24-how-to-use-bollinger-bands",
+   "primary_keyword": "how to use bollinger bands",
+   "secondary_keywords": [
+    "bollinger bands explained",
+    "bollinger band squeeze",
+    "bollinger bands %b",
+    "bollinger band width",
+    "bollinger bands strategy"
+   ],
+   "intent": "informational / how to read a technical indicator, with tool sub-intent (check Bollinger Bands in ChatGPT or Claude)",
+   "cluster": "Technical analysis",
+   "title": "How to Use Bollinger Bands: 6 Checks on Real Charts",
+   "example_ticker": "NVDA and KO (examples only)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/connect",
+   "utm_link": "https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-24-how-to-use-bollinger-bands",
+   "destination_verified": true,
+   "destination_note": "2026-12-24: WebFetch of https://valuedge.app/connect (after a WebSearch returned https://valuedge.app/ and that page linked /connect) loaded title 'ValuEdge MCP Server | Stock Analysis, Screener & Portfolio', H1 'Connect your AI assistant to ValuEdge'; 'Connect ValuEdge MCP to ChatGPT or Claude'; 'daily technical analysis' needs sign-in, usage limits apply. Pricing (WebFetch, stored copy 2026-12-23 11:47 UTC): Free $0, shared stock research 3 uses per 7 days. Raw MP4: HTTP 200, 13,040,266 bytes (matches file).",
+   "research": {
+    "date": "2026-12-24",
+    "volumes": "NOT AVAILABLE - Ahrefs not on plan ('Insufficient plan' on keywords-explorer in the 22 and 23 Dec 2026 runs); not retried. No volume or difficulty figures are claimed.",
+    "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+    "demand_evidence_serp_2026-12-24": {
+     "'bollinger bands explained how to use bollinger bands'": [
+      "schwab.com: Bollinger Bands: What They Are and How to Use Them (also workplace.schwab.com, international.schwab.com)",
+      "binance.com academy, sofi.com, forex.com (2 locales), ig.com (2 pages), coinmarketcap.com academy, capital.com: dedicated explainers",
+      "tradingview.com ideas: 'Bollinger Bands Explained, All you need to know'"
+     ],
+     "'bollinger band squeeze bandwidth John Bollinger rules'": [
+      "chartschool.stockcharts.com: Bollinger BandWidth and Bollinger Band Squeeze pages",
+      "bollingerbands.com: Bollinger Band Rules",
+      "nasdaq.com, babypips.com, fool.com, luxalgo.com, oanda.com, fxempire.com"
+     ],
+     "'bollinger bands video tutorial beginners'": [
+      "tradingview.com 'Bollinger Bands for Beginners', cosmolearning video lecture, interactivebrokers.com campus trading lesson, mstock.com share-market video, tradingwithrayner.com lesson, bollingerbands.com DVD"
+     ]
+    },
+    "why_this_topic": "Evergreen technical-analysis how-to query with a deep SERP (Schwab, IG, SoFi, StockCharts, Fool) and several video tutorials, so video demand is visible. ValuEdge's Technical Analysis connector returns 20-day Bollinger Bands and a band-width squeeze percentile, so the CTA (ask ChatGPT or Claude for the bands) follows directly. Financial Data, Dividend and Investing Research connectors returned 'veFeedback is not defined' on every call this run, which ruled out the FCF-yield and ex-dividend candidates.",
+    "serp_gap": "Top pages define the bands on generic or illustrative charts and repeat 'buy at the lower band'; none shows one dated case where closes below the lower band kept going lower (Nvidia, 5 Nov to 15 Dec 2026, -34%), measures band width expanding 4.2x, or applies a stated squeeze test (percentile vs 126 sessions), with every number traced to data.",
+    "cannibalization": "No library entry targets Bollinger Bands, volatility or squeezes. Closest: 2026-12-10 'how to read rsi', 2026-12-11 'how to read macd' and 2026-12-22 'golden cross vs death cross' (different indicators, different intent); RSI appears only as the confirming indicator in step 6. No Short in the last 15 posted.json entries covers Bollinger Bands.",
+    "candidates_scored": [
+     "how to use bollinger bands (chosen: deep SERP plus video tutorials, connector data verified to 4 decimals, no overlap)",
+     "how to track insider buying (deep SERP: SEC, investor.gov, Fool, TIKR; but the ValuEdge Form 4 snapshot covers only filings of 30 Nov-1 Dec 2026, marked stale)",
+     "what is free cash flow yield (deep SERP: CFI, Fool, Wall Street Prep; Financial Data connector down this run)",
+     "what is an ex-dividend date (deep SERP: SEC, investor.gov, Schwab; Dividend connector down this run)",
+     "three valuation videos in four days already (intrinsic value, P/E); a technical topic adds variety"
+    ],
+    "competitor_urls": [
+     "https://www.schwab.com/learn/story/bollinger-bands-what-they-are-and-how-to-use-them",
+     "https://www.ig.com/us/trading-strategies/what-are-bollinger-bands-and-how-do-you-use-them-in-trading--200129",
+     "https://sofi.com/learn/content/bollinger-bands-technical-indicator",
+     "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/bollinger-band-squeeze"
+    ]
+   },
+   "facts_sources": [
+    [
+     "https://www.bollingerbands.com/bollinger-band-rules (WebFetch 2026-12-24, stored copy 2026-12-23 19:02 UTC; rules 1, 4, 6, 7, 9, 12, 15, 18, 19)"
+    ],
+    [
+     "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/bollinger-band-squeeze (WebFetch 2026-12-24, stored copy 2026-12-23 11:53 UTC)"
+    ],
+    [
+     "ValuEdge Technical Analysis get_stock_technicals KO, technicalAsOf 2026-12-23, retrieved 2026-12-24T03:01:14Z",
+     "ValuEdge get_historical_stock_prices NYSE:KO 1Y, retrieved 2026-12-24T03:02:11Z (seo/data/KO-1Y-2026-12-24.json)",
+     "seo/data/bollinger-2026-12-24.json (rebuilt by seo/data/bollinger-2026-12-24.py)"
+    ],
+    [
+     "ValuEdge Technical Analysis get_stock_technicals NVDA, technicalAsOf 2026-12-23, retrieved 2026-12-24T03:02:30Z",
+     "ValuEdge get_historical_stock_prices NASDAQ:NVDA 1Y, retrieved 2026-12-24T03:02:11Z (seo/data/NVDA-1Y-2026-12-24.json)"
+    ],
+    [
+     "seo/data/bollinger-2026-12-24.json and seo/data/NVDA-bb-2026-12-24.json (rebuilt by seo/data/bollinger-2026-12-24.py from the ValuEdge closes)"
+    ],
+    [
+     "seo/data/bollinger-2026-12-24.json and seo/data/KO-bb-2026-12-24.json (rebuilt by seo/data/bollinger-2026-12-24.py)"
+    ],
+    [
+     "https://valuedge.app/pricing (WebFetch 2026-12-24, stored copy 2026-12-23 11:47 UTC)",
+     "https://valuedge.app/connect (WebFetch 2026-12-24)"
+    ]
+   ],
+   "transcript": "seo/published/2026-12-24-how-to-use-bollinger-bands/transcript.txt",
+   "thumbnail": "seo/published/2026-12-24-how-to-use-bollinger-bands/thumbnail.jpg (1280x720; upload by hand in YouTube Studio, Buffer cannot set it)",
+   "buffer_post_id": "6b2c9179fbf01ead73e94710",
+   "slot": "2026-12-24T18:00:00+02:00",
+   "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-24 05:28 Asia/Jerusalem; previous upload 2026-12-23 17:02 (P/E video)",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-24/2026-12-24-how-to-use-bollinger-bands.mp4",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -2019,7 +2133,28 @@
     "d30": null,
     "d90": null
    },
-   "notes": "All six snapshot P/Es were recomputed from the last four quarters of EPS and match ValuEdge's snapshot multiples to 4 decimals; every number on screen is rebuilt by seo/data/pe-ratio-2026-12-23.py from seo/data/pe-ratio-2026-12-23-inputs.json. Video P/Es use the 22 Dec 2026 closes (Nvidia's snapshot used the 21 Dec close, 15.1; the video shows 14.4 at the 22 Dec close). PEG uses trailing P/E over estimated EPS growth from the current fiscal year to the next."
+   "qa": {
+    "pass": true,
+    "duration_s": 237.87,
+    "size_mb": 13.0,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.6,
+    "caption_words": 635,
+    "hook_score": 82,
+    "gate": {
+     "hook": true,
+     "package": true,
+     "queries": true,
+     "answer": true,
+     "sources": true,
+     "cta": true,
+     "humanizer": true,
+     "claims": true,
+     "opening": true
+    },
+    "manual": "Every on-screen number rebuilt by seo/data/bollinger-2026-12-24.py from the saved ValuEdge closes; the 23 Dec bands of KO and NVDA match the ValuEdge Technical Analysis connector's bollinger20 to 4 decimals, and SMA50 matches it for every checked date whose window starts 25 Sep or later. Squeeze percentiles (KO 33, NVDA 78) and the RSI 30 crossings (15/16 Dec) are from the connector. Contact sheet, thumbnail frame, stills and two frames of the final MP4 reviewed; band label overlap fixed before the full build. Transcript read against the slides. Answer starts at 18.4 s. Human ear-check of voice and music still recommended."
+   },
+   "notes": "Data caveat: ValuEdge's 1Y price history and its Technical Analysis series use different adjustment bases before about 25 Sep 2026 (KO SMA50 sums differ by up to 10.6 in Aug-Sep, NVDA by up to 4.2), so the video only uses 20-day windows inside 25 Sep-23 Dec 2026 (bands dated 22 Oct onward). Financial Data, Dividend Tracker, Investing Research and the Hebrew ValuEdge connector returned 'veFeedback is not defined' on every call this run (quotes, history and technicals on other servers worked). engine.js/make_explainer.py: chart scenes accept band_keys [upper, lower] for a shaded band with optional band_label/band_label_low (new this run; film-ledger.css .bb* styles). The ValuEdge Form 4 snapshot (Congress & Insider connector) covers only filings of 30 Nov-1 Dec 2026 and is marked stale."
   }
  ]
 }

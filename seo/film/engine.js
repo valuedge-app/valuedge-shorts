@@ -98,10 +98,12 @@
   };
 
   B.chart = (d) => {
-    const xs = d.closes, n = xs.length, x2 = d.closes2 || [], pad = d.pad ?? 4, zs = d.zones || [], zv = zs.flatMap((z) => [z.lo, z.hi]), fvv = d.fv == null ? [] : [d.fv], lo = Math.min(...xs, ...x2, ...fvv, ...zv) - pad, hi = Math.max(...xs, ...x2, ...fvv, ...zv) + (d.pad_hi ?? pad);
+    const xs = d.closes, n = xs.length, x2 = d.closes2 || [], bu = d.band_u || [], bl = d.band_l || [], pad = d.pad ?? 4, zs = d.zones || [], zv = zs.flatMap((z) => [z.lo, z.hi]), fvv = d.fv == null ? [] : [d.fv], lo = Math.min(...xs, ...x2, ...bl, ...fvv, ...zv) - pad, hi = Math.max(...xs, ...x2, ...bu, ...fvv, ...zv) + (d.pad_hi ?? pad);
     const cw = d.cw || (LEDGER ? 870 : 1500), ch = d.ch || 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
     let path = ""; xs.forEach((v, i) => path += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1));
     let path2 = ""; const X2 = (i) => (i / Math.max(1, x2.length - 1)) * cw; x2.forEach((v, i) => path2 += (i ? "L" : "M") + X2(i).toFixed(1) + " " + Y(v).toFixed(1));
+    let bup = "", blp = "", bpoly = ""; bu.forEach((v, i) => bup += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1)); bl.forEach((v, i) => blp += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1));
+    if (bu.length) { bpoly = bup + bl.map((v, i) => [i, v]).reverse().map(([i, v]) => "L" + X(i).toFixed(1) + " " + Y(v).toFixed(1)).join("") + "Z"; }
     const below = d.label_below ? !x2.length || x2[x2.length - 1] <= xs[n - 1] : x2.length && x2[x2.length - 1] > xs[n - 1];
     const tstep = (d.unit !== undefined ? [1, 2, 5] : []).concat([10, 20, 25, 50, 100, 200, 250, 500, 1000]).find((k) => (hi - lo) / k <= 8) || 1000;
     const ticks = []; for (let v = Math.ceil(lo / tstep) * tstep; v <= hi; v += tstep) ticks.push(v);
@@ -110,16 +112,18 @@
       <text x="0" y="${ch + 40}" class="tick">${esc(d.from_label)}</text><text x="${cw}" y="${ch + 40}" class="tick" text-anchor="end">${esc(d.to_label)}</text>
       ${x2.length ? `<path d="${path2}" class="price2" pathLength="1000"/><g class="pt2"><circle cx="${X2(x2.length - 1)}" cy="${Y(x2[x2.length - 1])}" r="10" class="dot2"/><text x="${X2(x2.length - 1) - 22}" y="${Y(x2[x2.length - 1]) + (below ? -24 : 50)}" class="ptxt2" text-anchor="end">${x2.length && d.legend ? "" : esc(d.label2 || "")}</text>${d.legend ? `<line x1="30" x2="80" y1="64" y2="64" class="lg2"/><text x="96" y="75" class="ptxt2">${esc(d.label2 || "")}</text>` : ""}</g>` : ""}
       ${zs.map((z) => `<g class="zone ${z.cls || ""}"><rect x="0" width="${cw}" y="${Y(z.hi)}" height="${Y(z.lo) - Y(z.hi)}" class="zrect"/><text x="${z.right ? cw - 14 : 14}" y="${z.inside ? Y(z.hi) + 40 : z.below ? Y(z.lo) + 38 : Y(z.hi) - 14}" class="ztxt"${z.right ? ' text-anchor="end"' : ""}>${esc(z.label)}</text></g>`).join("")}
+      ${bu.length ? `<g class="bb"><path d="${bpoly}" class="bbfill"/><path d="${bup}" class="bbline"/><path d="${blp}" class="bbline"/>${d.band_label ? `<text x="${cw - 14}" y="${Y(Math.max(...bu.slice(Math.floor(n * 0.78)))) - 16}" class="bbtxt" text-anchor="end">${esc(d.band_label)}</text>` : ""}${d.band_label_low ? `<text x="${cw - 14}" y="${Y(Math.min(...bl.slice(Math.floor(n * 0.78)))) + 40}" class="bbtxt" text-anchor="end">${esc(d.band_label_low)}</text>` : ""}</g>` : ""}
       <path d="${path}" class="price" pathLength="1000"/>
       <g class="fv">${d.fv == null ? "" : `<line x1="0" x2="${cw}" y1="${Y(d.fv)}" y2="${Y(d.fv)}" class="fvline"/><text x="${d.fv_label_right ? cw - 14 : 14}" y="${Y(d.fv) - 18}" class="fvtxt"${d.fv_label_right ? ' text-anchor="end"' : ""}>${esc(d.fv_label)}</text>`}</g>
       <g class="pt"><circle cx="${X(n - 1)}" cy="${Y(xs[n - 1])}" r="11" class="dot"/><text x="${X(n - 1) - 22}" y="${Y(xs[n - 1]) + (below ? 50 : -24)}" class="ptxt" text-anchor="end">${x2.length && d.legend ? "" : esc(d.price_label)}</text>${x2.length && d.legend ? `<line x1="30" x2="80" y1="16" y2="16" class="lg1"/><text x="96" y="27" class="ptxt" style="fill:${LEDGER ? "#12263A" : "#e8f3f0"}">${esc(d.price_label)}</text>` : ""}</g>
     </svg></div></div>${d.source ? `<div class="src">${esc(d.source)}</div>` : ""}</div>`);
     const p = el.querySelector(".price"), fv = el.querySelector(".fv"), pt = el.querySelector(".pt"), box = el.querySelector(".chartbox");
-    const p2 = el.querySelector(".price2"), pt2 = el.querySelector(".pt2"), zg = [...el.querySelectorAll(".zone")];
+    const p2 = el.querySelector(".price2"), pt2 = el.querySelector(".pt2"), zg = [...el.querySelectorAll(".zone")], bbg = el.querySelector(".bb");
     return { el, update(t, ev) {
       reveal(box, t, ev[0] - 0.2, 12);
       const k = easeInOut((t - ev[0]) / (d.draw_s || 2.6)); p.style.strokeDashoffset = 1000 * (1 - k);
       zg.forEach((g, i) => g.style.opacity = easeOut((t - at(ev, zs[i].at)) / 0.6));
+      if (bbg) bbg.style.opacity = easeOut((t - (d.band_at ? at(ev, d.band_at) : ev[0])) / 0.6);
       fv.style.opacity = d.fv === undefined || d.fv === null ? 0 : easeOut((t - at(ev, d.fv_at)) / 0.5); pt.style.opacity = easeOut((t - at(ev, d.price_at)) / 0.5);
       if (p2) { const t2 = d.s2_at ? at(ev, d.s2_at) : ev[0]; const k2 = easeInOut((t - t2) / (d.draw_s || 2.6)); p2.style.strokeDashoffset = 1000 * (1 - k2); pt2.style.opacity = easeOut((t - (d.label2_at ? at(ev, d.label2_at) : t2 + (d.draw_s || 2.6))) / 0.5); }
     } };
