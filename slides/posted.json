@@ -715,13 +715,13 @@
   "set": "snowy victorian street at night, quote board on a stand, decorated pine; character ivy (red coat, green beanie)",
   "stats_read_today": "2-14 day slideshows: top 3 by views lumpsum 157 (myth vs data), bestdays 156 (myth vs data), templeton 143 (step story); bottom 3 zerostocks 114 (ranked list, but 38.2s avg watch), dow12 121 (then vs now), nyseseat 133 (then vs now). Likes cluster on step stories (janitor 5, templeton 3). Read 2026-12-11 18:25Z, Buffer metricsUpdatedAt 2026-12-11T11:36Z.",
   "stats": {
-   "views": 316,
+   "views": 324,
    "reactions": 2,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 13.03,
-   "reach": 312,
-   "updated": "2026-12-22T00:47:32.469Z"
+   "reach": 317,
+   "avg_watch_s": 12.96,
+   "updated": "2026-12-24T21:50:31.875Z"
   }
  },
  {
@@ -801,9 +801,9 @@
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 7.12,
    "reach": 312,
-   "updated": "2026-12-22T00:47:32.469Z"
+   "avg_watch_s": 7.12,
+   "updated": "2026-12-24T21:50:31.875Z"
   },
   "stats_read_note": "2026-12-12 run: slideshows 2-14 days old all 113-157 views, 0 comments; top 3 by views lumpsum 157 & bestdays 156 (both myth vs. data, hook about the viewer's own behaviour) and templeton 143 (step story); bottom 3 groner 113, zerostocks 114 (ranked list), dow12 121 (then vs. now). Step stories get the most likes (janitor 5, templeton 3)."
  },
@@ -875,9 +875,9 @@
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.9,
    "reach": 114,
-   "updated": "2026-12-22T00:47:32.469Z"
+   "avg_watch_s": 19.3,
+   "updated": "2026-12-24T21:50:31.875Z"
   }
  },
  {
@@ -955,9 +955,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 2.52,
    "reach": 137,
-   "updated": "2026-12-22T00:47:32.469Z"
+   "avg_watch_s": 2.27,
+   "updated": "2026-12-24T21:50:31.874Z"
   }
  },
  {
@@ -1022,9 +1022,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 4.62,
    "reach": 142,
-   "updated": "2026-12-22T00:47:32.468Z"
+   "avg_watch_s": 3.92,
+   "updated": "2026-12-24T21:50:31.874Z"
   }
  },
  {
@@ -1109,13 +1109,13 @@
   "set": "1970s brokerage branch customer room (walnut panels, orange carpet, quote board, orange waiting chairs, wall clock); character Walt, ages dark->grey->white",
   "stats_note_2026-12-16": "TikTok views 2-14 days (Buffer, updated 2026-12-16): top santa 312, brkdips 312, lumpsum 157 (famous market names/moments + a yes/no question); bottom groner 113, zerostocks 114, spiva 115 (less-known names/terms; hooks opening on a year or a quote). Avg watch mostly 3-8 s; zerostocks 38 s avg but few views.",
   "stats": {
-   "views": 259,
+   "views": 318,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 5.62,
    "reach": 252,
-   "updated": "2026-12-22T00:47:32.468Z"
+   "avg_watch_s": 4.58,
+   "updated": "2026-12-24T21:50:31.874Z"
   },
   "stats_instagram": {
    "views": 2,
@@ -1125,6 +1125,15 @@
    "saves": 0,
    "reach": 1,
    "updated": "2026-12-22T13:05:10.963Z"
+  },
+  "instagram_stats": {
+   "views": 2,
+   "reach": 1,
+   "reactions": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "updated": "2026-12-25T13:05:39.480Z"
   }
  },
  {
@@ -1204,13 +1213,13 @@
   "set": "backyard spring garden: raised flower bed (winners, green + stake) and wilted weed bed (losers, red - stake), white fence, harvest basket; Nell the gardener in green jacket and mustard cap; snow for December",
   "stats_note_2026-12-18": "TikTok views (Buffer, updated 2026-12-18 04:43Z): top 3 santa 312, brkdips 312, dow1000 233 — famous market names (Santa rally, Berkshire, the Dow) + a myth/'be honest' or hold-through question, two of them after the 8-word no-date-first rule; bottom 3 groner 113, zerostocks 114, spiva 115 — hooks opening with a year, a number or a quote, less-known names (though groner/zerostocks had the longest watch times). Instagram carousel dow1000: 2 views. No slideshow had a comment.",
   "stats": {
-   "views": 186,
+   "views": 222,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 2.56,
-   "reach": 120,
-   "updated": "2026-12-22T00:47:32.468Z"
+   "reach": 203,
+   "avg_watch_s": 2.83,
+   "updated": "2026-12-24T21:50:31.874Z"
   },
   "stats_instagram": {
    "views": 9,
@@ -1220,6 +1229,15 @@
    "saves": 0,
    "reach": 2,
    "updated": "2026-12-22T13:05:10.970Z"
+  },
+  "instagram_stats": {
+   "views": 9,
+   "reach": 2,
+   "reactions": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "updated": "2026-12-25T13:05:39.476Z"
   }
  },
  {
@@ -1492,6 +1510,101 @@
    "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-22/2026-12-22-bestyears/ig/slide-07.jpg"
   ],
   "instagram_post_id": "6b2ac1d5d6281654a1456a9e",
-  "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:32Z"
+  "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:32Z",
+  "stats": {
+   "views": 420,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "reach": 131,
+   "avg_watch_s": 3.87,
+   "updated": "2026-12-24T21:50:31.873Z"
+  },
+  "instagram_stats": {
+   "views": 0,
+   "reach": 0,
+   "reactions": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "updated": "2026-12-25T13:05:39.419Z"
+  }
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "2026-12-25-applesplits",
+  "title": "One Apple share from the 1980 IPO ($22) is 224 shares today, about $77,400",
+  "format": "then vs. now",
+  "hook": "one apple share\nfrom 1980\nis now 224",
+  "slide_texts": [
+   "one apple share\nfrom 1980\nis now 224",
+   "dec 12, 1980:\napple goes public\nat $22 a share",
+   "1987, 2000, 2005:\nthree 2-for-1 splits.\n1 share became 8",
+   "2014: 7-for-1. now 56.\n2020: 4-for-1.\nnow 224 shares",
+   "224 x $345.67\n= about $77,400.\nfrom one $22 share",
+   "would you have\nheld for 46 years?"
+  ],
+  "caption": "One Apple share from the 1980 IPO is 224 shares today: IPO Dec 12, 1980 at $22, then 2-for-1 splits in 1987, 2000 and 2005, a 7-for-1 in 2014 and a 4-for-1 in 2020. At the Dec 24, 2026 close of $345.67, 224 shares are worth about $77,400.\nShare price only, before dividends, taxes and inflation; 46 years of history, not a prediction or a recommendation.\nWould you have held for 46 years?\n\n#stocksplit #stockmarkethistory #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "One Apple share from the 1980 IPO at $22 is now 224 shares",
+  "facts": [
+   {
+    "claim": "Apple's IPO was on Dec 12, 1980 at $22 per share",
+    "sources": [
+     "https://www.fool.com/investing/how-to-invest/stocks/stock-split/apple-history: 'Dec. 12, 1980, at $22 per share'",
+     "https://www.fool.com/investing/2024/11/14/if-you-bought-1-share-of-apple-at-its-ipo-heres-ho: 'at a price of $22 per share' in 1980",
+     "https://www.foxbusiness.com/markets/apples-stock-split-history: 'Going public at $22 in 1980'"
+    ]
+   },
+   {
+    "claim": "Splits: 2-for-1 June 16 1987, 2-for-1 June 21 2000, 2-for-1 Feb 28 2005 (1 share -> 8)",
+    "sources": [
+     "https://www.fool.com/investing/how-to-invest/stocks/stock-split/apple-history (split table)",
+     "https://www.foxbusiness.com/markets/apples-stock-split-history (same dates and ratios)",
+     "https://finance.yahoo.com/news/apples-stock-split-history-everything-150100867.html"
+    ]
+   },
+   {
+    "claim": "7-for-1 split June 9 2014 (56 shares) and 4-for-1 split Aug 2020 (224 shares); one IPO share = 224 shares today",
+    "sources": [
+     "https://www.fool.com/investing/2024/11/14/if-you-bought-1-share-of-apple-at-its-ipo-heres-ho: 'you would hold 224 shares today' (table 2014 56, 2020 224)",
+     "https://finance.yahoo.com/news/apples-stock-split-history-everything-150100867.html: 4 x 7 x 2 x 2 x 2 = 224; IPO 'just 10 cents' split-adjusted",
+     "https://www.fool.com/investing/how-to-invest/stocks/stock-split/apple-history: '$0.10 per share when adjusting for the five stock splits'"
+    ]
+   },
+   {
+    "claim": "AAPL closed at $345.67 on Dec 24, 2026",
+    "sources": [
+     "ValuEdge get_stock_quotes NASDAQ:AAPL: 345.67, latest_close, tradingDate 2026-12-24 (source fmp_eod_bulk_verified)",
+     "https://stockanalysis.com/stocks/aapl/: 'At close: Dec 24, 2026, 1:00 PM EST' 345.67"
+    ]
+   },
+   {
+    "claim": "224 x $345.67 = $77,430 (about $77,400), before dividends; 1980 to 2026 = 46 years",
+    "sources": [
+     "arithmetic from the rows above; Fool 2024: figure 'does not include dividends'"
+    ]
+   }
+  ],
+  "set": "wood-panelled cabin study under a lamp (desk, framed '1 SHARE' certificate, growing gold coin stack, money bag); character Nora, ageing from brown to grey to white hair",
+  "buffer_post_id": "6b2eb5d1b153ef714d4603e3",
+  "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
+  "media": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/slide-06.jpg"
+  ],
+  "media_instagram": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-06.jpg"
+  ],
+  "instagram_post_id": "6b2eb5e79150bd720a59c8b9",
+  "instagram_status": "shareNow; Buffer status 'sending', 6 images (1080x1350), no error at 18:28Z"
  }
 ]

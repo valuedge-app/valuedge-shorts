@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-25-applesplits",
+ "title": "One Apple share from the 1980 IPO ($22) is 224 shares today, about $77,400",
+ "film": "films/slides/2026-12-25-applesplits.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "then vs. now",
+ "slides": [
+  {
+   "text": "one apple share\nfrom 1980\nis now 224",
+   "position": "top",
+   "size": 90
+  },
+  {
+   "text": "dec 12, 1980:\napple goes public\nat $22 a share",
+   "position": "top"
+  },
+  {
+   "text": "1987, 2000, 2005:\nthree 2-for-1 splits.\n1 share became 8",
+   "position": "top"
+  },
+  {
+   "text": "2014: 7-for-1. now 56.\n2020: 4-for-1.\nnow 224 shares",
+   "position": "top"
+  },
+  {
+   "text": "224 x $345.67\n= about $77,400.\nfrom one $22 share",
+   "position": "top"
+  },
+  {
+   "text": "would you have\nheld for 46 years?",
+   "position": "top"
+  }
+ ],
+ "caption": "One Apple share from the 1980 IPO is 224 shares today: IPO Dec 12, 1980 at $22, then 2-for-1 splits in 1987, 2000 and 2005, a 7-for-1 in 2014 and a 4-for-1 in 2020. At the Dec 24, 2026 close of $345.67, 224 shares are worth about $77,400.\nShare price only, before dividends, taxes and inflation; 46 years of history, not a prediction or a recommendation.\nWould you have held for 46 years?\n\n#stocksplit #stockmarkethistory #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "One Apple share from the 1980 IPO at $22 is now 224 shares",
+ "hashtags": [
+  "#stocksplit",
+  "#stockmarkethistory",
+  "#longterminvesting"
+ ],
+ "facts": [
+  {
+   "claim": "Apple's IPO was on Dec 12, 1980 at $22 per share",
+   "sources": [
+    "https://www.fool.com/investing/how-to-invest/stocks/stock-split/apple-history: 'Dec. 12, 1980, at $22 per share'",
+    "https://www.fool.com/investing/2024/11/14/if-you-bought-1-share-of-apple-at-its-ipo-heres-ho: 'at a price of $22 per share' in 1980",
+    "https://www.foxbusiness.com/markets/apples-stock-split-history: 'Going public at $22 in 1980'"
+   ]
+  },
+  {
+   "claim": "Splits: 2-for-1 June 16 1987, 2-for-1 June 21 2000, 2-for-1 Feb 28 2005 (1 share -> 8)",
+   "sources": [
+    "https://www.fool.com/investing/how-to-invest/stocks/stock-split/apple-history (split table)",
+    "https://www.foxbusiness.com/markets/apples-stock-split-history (same dates and ratios)",
+    "https://finance.yahoo.com/news/apples-stock-split-history-everything-150100867.html"
+   ]
+  },
+  {
+   "claim": "7-for-1 split June 9 2014 (56 shares) and 4-for-1 split Aug 2020 (224 shares); one IPO share = 224 shares today",
+   "sources": [
+    "https://www.fool.com/investing/2024/11/14/if-you-bought-1-share-of-apple-at-its-ipo-heres-ho: 'you would hold 224 shares today' (table 2014 56, 2020 224)",
+    "https://finance.yahoo.com/news/apples-stock-split-history-everything-150100867.html: 4 x 7 x 2 x 2 x 2 = 224; IPO 'just 10 cents' split-adjusted",
+    "https://www.fool.com/investing/how-to-invest/stocks/stock-split/apple-history: '$0.10 per share when adjusting for the five stock splits'"
+   ]
+  },
+  {
+   "claim": "AAPL closed at $345.67 on Dec 24, 2026",
+   "sources": [
+    "ValuEdge get_stock_quotes NASDAQ:AAPL: 345.67, latest_close, tradingDate 2026-12-24 (source fmp_eod_bulk_verified)",
+    "https://stockanalysis.com/stocks/aapl/: 'At close: Dec 24, 2026, 1:00 PM EST' 345.67"
+   ]
+  },
+  {
+   "claim": "224 x $345.67 = $77,430 (about $77,400), before dividends; 1980 to 2026 = 46 years",
+   "sources": [
+    "arithmetic from the rows above; Fool 2024: figure 'does not include dividends'"
+   ]
+  }
+ ],
+ "hook_alternatives": [
+  "one apple share from 1980 is now 224 (picked)",
+  "apple's $22 ipo share is worth $77,400",
+  "you bought 1 apple share. you own 224",
+  "apple split five times. here's your math",
+  "the $22 apple share that kept multiplying",
+  "one share in, 224 shares out",
+  "apple's ipo price, split-adjusted: 10 cents",
+  "what one apple ipo share became"
+ ]
+}
