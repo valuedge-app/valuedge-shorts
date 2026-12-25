@@ -21,7 +21,6 @@ Data behind them: TikTok slideshows stop at ~140 views with 3–6 s total watch 
    - Record the Instagram post id and status in slides/posted.json.
 3. **Stats (section 7)** include the Instagram carousel's numbers too.
 4. **TikTok failure does not stop Instagram (owner, 2026-12-24).** If Buffer rejects the TikTok photo post, report the exact error, then still make and post the Instagram carousel as in rule 2. This replaces "and stop" in section 5 for Instagram only; never retry TikTok more than once and never fall back to a video.
-5. **One-time, the Dec 24 2026 run only (owner, 2026-12-24): post the waiting Christmas Eve slideshow instead of a new one.** Do not build a new slideshow tonight. Publish `2026-12-21-xmaseve` (spec `slides/2026-12-21-xmaseve.json`, images already on the slides-media branch) with its stored caption and tiktok_title: first to TikTok as a photo post from its 7 1080x1920 slides, then to Instagram as a carousel from its 7 `ig/` slides, both shareNow, as in rule 2. Read both back, and record both post ids and statuses on the existing xmaseve entry in slides/posted.json. Then delete this rule 5 from the file in the same commit.
 
 ## 1. What a slideshow is
 - **5–7 slides, 1080×1920, a native TikTok photo post** (several image assets in one Buffer post), never a video.

@@ -1412,9 +1412,10 @@
    "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-21/2026-12-21-xmaseve/ig/slide-07.jpg"
   ],
   "buffer_post_id": "6b296f9d7a792a6c59a0ff04",
-  "status": "error: Buffer TikTok photo post failed at creation (2026-12-21T18:27Z): 'TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue'; 7 images attached; not retried (open incident on status.buffer.com), Instagram not posted (run stopped per playbook)",
-  "instagram_post_id": null,
-  "instagram_status": "not posted (run stopped after the TikTok error)"
+  "status": "published 2026-12-25T19:13Z (re-sent by owner's approval after the TikTok photo-post outage; first attempt 2026-12-21 failed)",
+  "instagram_post_id": "6b2ebff31190b2fe84b5dfc5",
+  "instagram_status": "published 2026-12-25T19:12Z (shareNow, 7 images 1080x1350)",
+  "published_at": "2026-12-25T19:13:13Z"
  },
  {
   "date": "2026-12-22",
