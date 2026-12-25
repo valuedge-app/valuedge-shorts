@@ -6250,5 +6250,43 @@
   "avg_shot_s": 1.95,
   "duration": 54.533333,
   "retry": null
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "2026-12-25-2144",
+  "title": "Stuck in the Cotton Mud",
+  "yt_title": "He Made Millions in the 1907 Panic. Then One Cotton Tip Took It Back",
+  "story": "Jesse Livermore (1877-1940): shorted stocks in the Panic of 1907 and came out worth about $3 million (Time 1934, Wikipedia, GuruFocus, FinanceFeeds); then took cotton trader Teddy Price's advice to buy cotton, kept adding to the losing position and lost most of the 1907 profits (Wikipedia, CFI, FinanceFeeds). Reminiscences of a Stock Operator (Lefevre, 1923): 'It never was my thinking that made the big money for me. It always was my sitting.' (paraphrased). The 1929 $100M figure and the 1934 bankruptcy were left out of the narration (sources disagree on details). Copycat Carl ('you'), the crowds, the car-in-mud analogy and all sets are illustrations; no living person depicted.",
+  "theme": "adding to a losing position / sitting tight only pays when you're right (Livermore's cotton trade)",
+  "theme_kind": "market",
+  "hook": "He made millions betting on a crash. Then he took a tip.",
+  "sources": [
+   "https://time.com/archive/6894439/business-fourth-down/",
+   "https://en.wikipedia.org/wiki/Jesse_Lauriston_Livermore",
+   "https://raw.githubusercontent.com/cfi-co/articles/main/articles/2014/6680-jesse-lauriston-livermore-the-boy-plunger.md",
+   "https://financefeeds.com/this-day-in-history-october-21-1907-jesse-lauriston-livermore-rockets-to-fame-we-look-at-his-illustrious-trading-career/",
+   "https://www.gurufocus.com/news/896184/big-mistakes-jesse-livermore",
+   "https://gutenberg.org/cache/epub/60979/pg60979-images.html"
+  ],
+  "buffer": {
+   "instagram": "6b2ed0e820526577bb7cd20a",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-26T08:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs has 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you have bought more cotton? Yes or no.",
+  "sets": [
+   "Edwardian Wall Street under storm clouds: frame-0 camera rush over cobbles past a panicked bowler-hat crowd and flying newspapers (title HE BET ON THE CRASH), TRUST CO. with a CLOSED sign; the same street in golden light for the $3 million stroll",
+   "Livermore's green-walled brokerage office: chalk quote board of falling prices, ticker-tape machine under a glass dome spilling tape",
+   "marble cotton exchange: white bales with straps, COTTON price board that plunges, bales piling up (MORE! MORE!)",
+   "cotton field at golden hour with fluffy white bolls and a red barn",
+   "muddy meadow road (metaphor): red car sinking in a mud pit, wheels spraying mud, bills flying in, Carl ends up sitting on the roof (SPLAT!)",
+   "1923 wood-panelled study: giant open book on a lectern (NOT FROM THINKING / FROM SITTING), red armchair"
+  ],
+  "shots": 25,
+  "avg_shot_s": 2.03,
+  "duration": 50.866667,
+  "retry": null
  }
 ]

@@ -1,0 +1,43 @@
+{
+ "slug": "2026-12-25-2144",
+ "title": "Stuck in the Cotton Mud",
+ "film": true,
+ "seed": 73,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Copycat Carl (the viewer 'you'), the cotton trader's face, the crowds, the car stuck in mud and all sets are invented cartoon illustrations. Jesse Livermore (1877-1940, deceased) appears as a plain period cartoon figure with no words put in his mouth; the book line is a paraphrase of Reminiscences of a Stock Operator (Edwin Lefevre, 1923). No living person is depicted; no real logo.",
+ "hook": "He made millions betting on a crash. Then he took a tip.",
+ "tiktok_beats": [0, 2, 4, 5, 6, 9, 10, 11, 12],
+ "beats": [
+  {"text": "He made millions betting on a crash. Then he took a tip."},
+  {"text": "New York, nineteen oh seven. Banks fail, and Jesse Livermore bets on falling stocks."},
+  {"text": "He walks out worth about three million dollars."},
+  {"text": "Imagine you're Copycat Carl, his clerk, copying every trade. Even his haircut."},
+  {"text": "Then a famous cotton trader tells Livermore to buy cotton. You both buy."},
+  {"text": "Cotton drops. Instead of getting out, he buys more. Then more."},
+  {"text": "How do you lose three million dollars on fluffy white plants?"},
+  {"text": "You see, it's a car stuck in mud. Press the gas, and you only sink deeper."},
+  {"text": "Adding money to a losing trade is pressing the gas."},
+  {"text": "Most of his panic profits sink with it."},
+  {"text": "Years later, a book about his life says his big money never came from thinking. It came from sitting.", "twist": true},
+  {"text": "Sitting only pays when you're right. Wrong, you're just sitting in mud.", "finale": true},
+  {"text": "Would you have bought more cotton? Yes or no.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "In the Panic of 1907 Jesse Livermore (1877-1940) sold stocks short as the market crashed.", "sources": ["https://en.wikipedia.org/wiki/Jesse_Lauriston_Livermore", "https://financefeeds.com/this-day-in-history-october-21-1907-jesse-lauriston-livermore-rockets-to-fame-we-look-at-his-illustrious-trading-career/", "https://raw.githubusercontent.com/cfi-co/articles/main/articles/2014/6680-jesse-lauriston-livermore-the-boy-plunger.md"]},
+  {"claim": "After the 1907 panic he was worth about $3 million (Time 1934: profits of about $3,000,000 from the 1907 panic).", "sources": ["https://time.com/archive/6894439/business-fourth-down/", "https://en.wikipedia.org/wiki/Jesse_Lauriston_Livermore", "https://www.gurufocus.com/news/896184/big-mistakes-jesse-livermore", "https://financefeeds.com/this-day-in-history-october-21-1907-jesse-lauriston-livermore-rockets-to-fame-we-look-at-his-illustrious-trading-career/"]},
+  {"claim": "He then followed the advice of cotton trader Theodore H. 'Teddy' Price to buy cotton and kept adding funds to the losing position, losing most of his 1907 profits (CFI: lost the $3 million on a cotton trade gone awry; FinanceFeeds: added capital to a losing position).", "sources": ["https://en.wikipedia.org/wiki/Jesse_Lauriston_Livermore", "https://raw.githubusercontent.com/cfi-co/articles/main/articles/2014/6680-jesse-lauriston-livermore-the-boy-plunger.md", "https://financefeeds.com/this-day-in-history-october-21-1907-jesse-lauriston-livermore-rockets-to-fame-we-look-at-his-illustrious-trading-career/"]},
+  {"claim": "Reminiscences of a Stock Operator (Edwin Lefevre, 1923), the book based on Livermore's life: 'It never was my thinking that made the big money for me. It always was my sitting.' (paraphrased in the narration)", "sources": ["https://gutenberg.org/cache/epub/60979/pg60979-images.html", "https://awealthofcommonsense.com/timeless-advice-jesse-livermore/", "https://www.goodreads.com/work/quotes/97175"]},
+  {"claim": "Not in narration (caption only): he went bankrupt again in March 1934 with debts over $2 million.", "sources": ["https://time.com/archive/6894439/business-fourth-down/", "https://en.wikipedia.org/wiki/Jesse_Lauriston_Livermore"]}
+ ],
+ "caption": "He made millions betting on a crash. Then he took a tip.\nIn the 1907 panic Jesse Livermore made about $3 million shorting stocks. Then he followed a cotton trader's advice, kept adding to a losing position and lost most of it. The book based on his life says the big money came from sitting, not thinking.\n#investing #stockmarket #trading #behavioralfinance #longterminvesting #markethistory\nWould you have bought more cotton? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "He Made Millions in the 1907 Panic. Then One Cotton Tip Took It Back",
+ "sources": [
+  "https://time.com/archive/6894439/business-fourth-down/",
+  "https://en.wikipedia.org/wiki/Jesse_Lauriston_Livermore",
+  "https://raw.githubusercontent.com/cfi-co/articles/main/articles/2014/6680-jesse-lauriston-livermore-the-boy-plunger.md",
+  "https://financefeeds.com/this-day-in-history-october-21-1907-jesse-lauriston-livermore-rockets-to-fame-we-look-at-his-illustrious-trading-career/",
+  "https://www.gurufocus.com/news/896184/big-mistakes-jesse-livermore",
+  "https://gutenberg.org/cache/epub/60979/pg60979-images.html"
+ ]
+}
