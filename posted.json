@@ -6211,5 +6211,44 @@
   "avg_shot_s": 1.96,
   "duration": 51.0,
   "retry": null
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "2026-12-25-1744",
+  "title": "The Line That Never Wiggled",
+  "yt_title": "Madoff's Fund Almost Never Lost. That Was the Clue",
+  "story": "Bernie Madoff (1938-2021): MARHedge (May 2001) reported his fund had losses of no more than 55 basis points in just four of 139 consecutive months (~15% net a year, $6-7bn via feeder funds); skeptics questioned the consistency (also Barron's 2001). In the first week of Dec 2008 clients asked for about $7 billion back; on Dec 10, 2008 he told two senior employees it was 'all just one big lie' / 'basically, a giant Ponzi scheme'; arrested Dec 11, 2008. Smooth Sid ('you'), the guests, the crowd, the bathroom-scale analogy and the drawn-line metaphor are illustrations; no living person depicted.",
+  "theme": "too-smooth returns as a red flag (Madoff)",
+  "theme_kind": "market",
+  "hook": "The safest-looking fund in America had one flaw: it almost never lost.",
+  "sources": [
+   "https://www.institutionalinvestor.com/article/b150q7h1dm0mw2/madoff-scheme-had-early-skeptics",
+   "https://www.sec.gov/files/oig-509-exec-summary.pdf",
+   "https://www.sec.gov/files/litigation/complaints/2008/comp-madoff121108.pdf",
+   "https://www.justice.gov/archive/usao/nys/pressreleases/December08/madoffarrestpr.pdf",
+   "https://www.sec.gov/news/press/2008/2008-293.htm",
+   "https://en.wikipedia.org/wiki/Madoff_fraud",
+   "https://www.npr.org/2009/08/17/111959024/madoff-scheme-too-good-to-be-true"
+  ],
+  "buffer": {
+   "instagram": "6b2e97fe6a8dfd2bf7d780d1",
+   "tiktok": "6b2e97ff73b72b98a4bd8994 (32.5 s cut, _tt.mp4)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-26T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs has 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you have trusted that smooth line? Yes or no.",
+  "sets": [
+   "New York tower plaza at dusk: frame-0 camera rush to a giant billboard chart drawing a staircase line (title IT ALMOST NEVER LOST), yellow taxis, THE FUND glass entrance; storm light for the crash (billboard plunges, CRASH!) and the clients' crowd with scattered statements",
+   "trade-magazine desk from above: open spread HOW DOES HE DO IT? with a magnifier; wall chart of 139 green monthly bars with four tiny red ones",
+   "the fund's dark-red office at night: Madoff at his lamplit desk, THE FUND plaque, a safe that swings open empty",
+   "Smooth Sid's warm living room: armchair, wall of gold-framed +1% statements, TV staircase chart, dinner guests (Not the statements again!), night version for the mystery; also the end-question shot",
+   "Sid's tiled bathroom: dial scale wobbling, then frozen while the calendar flips; ZAP, BROKEN",
+   "navy graph-paper drawing stage (metaphor): real stocks bouncing on springs, newspapers knocking them, a glowing staircase line drawn by Madoff with a giant pencil that collapses on 'happened' (POOF!)"
+  ],
+  "shots": 28,
+  "avg_shot_s": 1.95,
+  "duration": 54.533333,
+  "retry": null
  }
 ]

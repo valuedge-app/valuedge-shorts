@@ -1,0 +1,123 @@
+{
+ "slug": "2026-12-25-1744",
+ "title": "The Line That Never Wiggled",
+ "film": true,
+ "seed": 61,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Smooth Sid (the viewer 'you'), his dinner guests, the bathroom-scale analogy, the hand drawing the line and all sets are invented cartoon illustrations. Bernard Madoff (1938-2021, deceased) appears as a plain period cartoon figure with no words put in his mouth beyond the documented 'one big lie'. No living person (employees, family, journalists, analysts, investors) is depicted; no real logo or magazine masthead is reproduced.",
+ "hook": "The safest-looking fund in America had one flaw: it almost never lost.",
+ "tiktok_beats": [
+  0,
+  2,
+  5,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "The safest-looking fund in America had one flaw: it almost never lost."
+  },
+  {
+   "text": "New York, two thousand one. A magazine studies Bernie Madoff's fund."
+  },
+  {
+   "text": "Just four losing months in a hundred thirty-nine, each tiny."
+  },
+  {
+   "text": "Imagine you're Smooth Sid, watching your statement climb like a staircase."
+  },
+  {
+   "text": "Sid frames his statements like baby photos."
+  },
+  {
+   "text": "So why is that perfect record the scariest thing here?"
+  },
+  {
+   "text": "You see, your bathroom scale wobbles. Up a pound, down a pound."
+  },
+  {
+   "text": "If it showed the same number all year, you'd know it was broken."
+  },
+  {
+   "text": "Real stocks wiggle, because real news pushes them around."
+  },
+  {
+   "text": "A line that only climbs isn't measuring anything. Someone is drawing it."
+  },
+  {
+   "text": "Then the market crashed, and clients asked for about seven billion dollars back."
+  },
+  {
+   "text": "The money wasn't there. Madoff called it one big lie.",
+   "twist": true
+  },
+  {
+   "text": "The only investment with no bad months is one that never happened.",
+   "finale": true
+  },
+  {
+   "text": "Would you have trusted that smooth line? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MARHedge (Michael Ocrant), May 2001, 'Madoff Tops Charts; Skeptics Ask How': Madoff's fund 'reported losses of no more than 55 basis points in just four of the past 139 consecutive months' (net ~15% a year; $6-7 billion via feeder funds); skeptics questioned the consistency of the returns.",
+   "sources": [
+    "https://www.institutionalinvestor.com/article/b150q7h1dm0mw2/madoff-scheme-had-early-skeptics",
+    "https://www.sec.gov/files/oig-509-exec-summary.pdf"
+   ]
+  },
+  {
+   "claim": "Barron's (Erin Arvedlund), 2001, 'Don't Ask, Don't Tell', also questioned how Madoff produced such steady returns; the 2001 articles failed to sound the alarm.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Madoff_fraud",
+    "https://www.npr.org/2009/08/17/111959024/madoff-scheme-too-good-to-be-true"
+   ]
+  },
+  {
+   "claim": "Madoff's reported returns were 'unusually consistent'; analysts later called them impossible; the 2005 submission to the SEC called a Ponzi scheme 'highly likely' and listed ~30 red flags.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Madoff_fraud",
+    "https://www.sec.gov/files/oig-509-exec-summary.pdf"
+   ]
+  },
+  {
+   "claim": "In about the first week of December 2008 Madoff told a senior employee there had been client requests for approximately $7 billion in redemptions (Wikipedia: investors tried to withdraw $7 billion in 2008 as the market fell).",
+   "sources": [
+    "https://www.sec.gov/files/litigation/complaints/2008/comp-madoff121108.pdf",
+    "https://en.wikipedia.org/wiki/Madoff_fraud"
+   ]
+  },
+  {
+   "claim": "On about December 10, 2008 Madoff told two senior employees he had 'absolutely nothing', that 'it's all just one big lie' and 'basically, a giant Ponzi scheme'; he was arrested December 11, 2008.",
+   "sources": [
+    "https://www.justice.gov/archive/usao/nys/pressreleases/December08/madoffarrestpr.pdf",
+    "https://www.sec.gov/news/press/2008/2008-293.htm",
+    "https://www.sec.gov/files/litigation/complaints/2008/comp-madoff121108.pdf"
+   ]
+  },
+  {
+   "claim": "There were no real trades behind the statements: the SEC OIG found one feeder fund's statement showing about $2.5 billion of S&P 100 stocks while DTC records showed under $18 million; Madoff was sentenced to 150 years on June 29, 2009 and died in prison in 2021.",
+   "sources": [
+    "https://www.sec.gov/files/oig-509-exec-summary.pdf",
+    "https://en.wikipedia.org/wiki/Madoff_fraud"
+   ]
+  }
+ ],
+ "caption": "The safest-looking fund in America had one flaw: it almost never lost.\nIn May 2001 a trade magazine reported that Bernie Madoff's fund had losses in just four of 139 months, none worse than about half a percent. Real investments wobble. In December 2008, after clients asked for about $7 billion back, Madoff told employees it was \"all just one big lie\" (SEC, DOJ).\n#investing #stockmarket #madoff #fraud #duediligence #longterminvesting\nWould you have trusted that smooth line? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Madoff's Fund Almost Never Lost. That Was the Clue",
+ "sources": [
+  "https://www.institutionalinvestor.com/article/b150q7h1dm0mw2/madoff-scheme-had-early-skeptics",
+  "https://www.sec.gov/files/oig-509-exec-summary.pdf",
+  "https://www.sec.gov/files/litigation/complaints/2008/comp-madoff121108.pdf",
+  "https://www.justice.gov/archive/usao/nys/pressreleases/December08/madoffarrestpr.pdf",
+  "https://www.sec.gov/news/press/2008/2008-293.htm",
+  "https://en.wikipedia.org/wiki/Madoff_fraud",
+  "https://www.npr.org/2009/08/17/111959024/madoff-scheme-too-good-to-be-true"
+ ]
+}
