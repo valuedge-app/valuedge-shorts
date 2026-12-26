@@ -18,5 +18,12 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2026-12-26T21:44:00+02:00",
+  "slug": "2026-12-26-2144",
+  "story": "Penn Central 1968-1970: Pennsylvania and New York Central rivals merge (Feb 1, 1968), red team vs green team, incompatible computers lose track of trains, dividends kept paid, bankrupt June 21, 1970 after 871 days, largest US bankruptcy then",
+  "theme": "mergers: two weak rivals don't make one strong company (Penn Central)",
+  "theme_kind": "market"
  }
 ]
