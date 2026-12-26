@@ -1,0 +1,109 @@
+{
+ "slug": "2026-12-26-worstdays",
+ "title": "The Dow's 5 worst days ever, ranked: what each did to $10,000 in one day",
+ "film": "films/slides/2026-12-26-worstdays.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "ranked list with numbers",
+ "slides": [
+  {
+   "text": "the dow's\n5 worst days.\nwhat $10,000 became",
+   "position": "top",
+   "size": 90
+  },
+  {
+   "text": "#5: march 12, 2020\n-9.99% in one day\n$10,000 → $9,001",
+   "position": "top"
+  },
+  {
+   "text": "#4: oct 29, 1929\n-11.73% in one day\n$10,000 → $8,827",
+   "position": "top"
+  },
+  {
+   "text": "#3: oct 28, 1929\n-12.82% in one day\n$10,000 → $8,718",
+   "position": "top"
+  },
+  {
+   "text": "#2: march 16, 2020\n-12.93% in one day\n$10,000 → $8,707",
+   "position": "top"
+  },
+  {
+   "text": "#1: oct 19, 1987\n-22.61% in one day\n$10,000 → $7,739",
+   "position": "top"
+  },
+  {
+   "text": "be honest:\non day #1, would\nyou buy more?",
+   "position": "top"
+  }
+ ],
+ "caption": "The Dow's 5 worst days ever, by percentage: Oct 19, 1987 -22.61%; Mar 16, 2020 -12.93%; Oct 28, 1929 -12.82%; Oct 29, 1929 -11.73%; Mar 12, 2020 -9.99%. Here is what each single day did to $10,000.\nDow Jones Industrial Average, close to close; each day counted on its own, not added up; price only, before dividends and inflation. History, not a prediction.\nBe honest: on day #1, would you buy more?\n\n#dowjones #stockmarketcrash #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "The Dow's 5 worst days ever, ranked: what $10,000 became",
+ "hashtags": [
+  "#dowjones",
+  "#stockmarketcrash",
+  "#stockmarkethistory"
+ ],
+ "hook_alternatives": [
+  "the dow's 5 worst days, ranked",
+  "your $10,000 on the dow's worst day",
+  "one day. $10,000 became $7,739",
+  "the dow's worst day took 22.61%",
+  "two of the dow's 5 worst days: 2020",
+  "the 5 days the dow fell hardest",
+  "wall street's 5 worst days, in dollars"
+ ],
+ "facts": [
+  {
+   "claim": "#1 Dow one-day % drop: Oct 19, 1987, -22.61%",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 1987-10-19 -22.61%",
+    "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'Oct. 19, 1987 (-22.61%)'",
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987: Dow 'dropped 22.6 percent'",
+    "https://www.fox5ny.com/news/stock-market-drops-worst-days-in-history-2025: 22.61%"
+   ]
+  },
+  {
+   "claim": "#2: Mar 16, 2020, -12.93%",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 2020-03-16 -12.93% (-2,997.10)",
+    "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'March 16, 2020 (-12.93%)'",
+    "https://wjla.com/news/nation-world/dow-dives-2999-points-on-fears-virus-will-cause-recession: 'plunged 2,997 points, or 12.9%'",
+    "https://www.fox5ny.com/news/stock-market-drops-worst-days-in-history-2025: 12.9%"
+   ]
+  },
+  {
+   "claim": "#3: Oct 28, 1929, -12.82%",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 1929-10-28 -12.82%",
+    "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'Oct. 28, 1929 (-12.82%)'",
+    "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929: '38.33 points, or 12.82%'",
+    "https://www.fox5ny.com/news/stock-market-drops-worst-days-in-history-2025: 12.8%"
+   ]
+  },
+  {
+   "claim": "#4: Oct 29, 1929, -11.73%",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 1929-10-29 -11.73%",
+    "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'Oct. 29, 1929 (-11.73%)'",
+    "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929: '30.57 points, or 11.73%'"
+   ]
+  },
+  {
+   "claim": "#5: Mar 12, 2020, -9.99% (next is Nov 6, 1929 at -9.92%)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 2020-03-12 -9.99%; #6 1929-11-06 -9.92%",
+    "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'March 12, 2020 (-9.99%)'",
+    "https://wjla.com/news/nation-world/dow-dives-2999-points-on-fears-virus-will-cause-recession: 'Thursday's loss of 10% for the Dow'"
+   ]
+  },
+  {
+   "claim": "$10,000 after each one-day drop: 9,001 / 8,827 / 8,718 / 8,707 / 7,739",
+   "sources": [
+    "arithmetic: 10,000 x (1 - pct), rounded to the dollar; each day separately"
+   ]
+  }
+ ],
+ "set": "steel bank vault (round vault door, safe, desk with ten green cash bricks shrinking 10->9->8, wall monitor drawing that day's plunge with its % label, hanging lamp; slide 6 in danger-red light); character Hal, night clerk in a burgundy jacket with a moustache"
+}

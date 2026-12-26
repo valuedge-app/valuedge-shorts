@@ -803,7 +803,7 @@
    "shares": 0,
    "reach": 312,
    "avg_watch_s": 7.12,
-   "updated": "2026-12-24T21:50:31.875Z"
+   "updated": "2026-12-25T20:51:27.132Z"
   },
   "stats_read_note": "2026-12-12 run: slideshows 2-14 days old all 113-157 views, 0 comments; top 3 by views lumpsum 157 & bestdays 156 (both myth vs. data, hook about the viewer's own behaviour) and templeton 143 (step story); bottom 3 groner 113, zerostocks 114 (ranked list), dow12 121 (then vs. now). Step stories get the most likes (janitor 5, templeton 3)."
  },
@@ -877,7 +877,7 @@
    "shares": 0,
    "reach": 114,
    "avg_watch_s": 19.3,
-   "updated": "2026-12-24T21:50:31.875Z"
+   "updated": "2026-12-25T20:51:27.132Z"
   }
  },
  {
@@ -957,7 +957,7 @@
    "shares": 0,
    "reach": 137,
    "avg_watch_s": 2.27,
-   "updated": "2026-12-24T21:50:31.874Z"
+   "updated": "2026-12-25T20:51:27.132Z"
   }
  },
  {
@@ -1024,7 +1024,7 @@
    "shares": 0,
    "reach": 142,
    "avg_watch_s": 3.92,
-   "updated": "2026-12-24T21:50:31.874Z"
+   "updated": "2026-12-25T20:51:27.132Z"
   }
  },
  {
@@ -1109,13 +1109,13 @@
   "set": "1970s brokerage branch customer room (walnut panels, orange carpet, quote board, orange waiting chairs, wall clock); character Walt, ages dark->grey->white",
   "stats_note_2026-12-16": "TikTok views 2-14 days (Buffer, updated 2026-12-16): top santa 312, brkdips 312, lumpsum 157 (famous market names/moments + a yes/no question); bottom groner 113, zerostocks 114, spiva 115 (less-known names/terms; hooks opening on a year or a quote). Avg watch mostly 3-8 s; zerostocks 38 s avg but few views.",
   "stats": {
-   "views": 318,
+   "views": 323,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "reach": 252,
-   "avg_watch_s": 4.58,
-   "updated": "2026-12-24T21:50:31.874Z"
+   "reach": 307,
+   "avg_watch_s": 4.84,
+   "updated": "2026-12-25T20:51:27.132Z"
   },
   "stats_instagram": {
    "views": 2,
@@ -1128,12 +1128,12 @@
   },
   "instagram_stats": {
    "views": 2,
-   "reach": 1,
    "reactions": 0,
    "comments": 0,
-   "saves": 0,
    "shares": 0,
-   "updated": "2026-12-25T13:05:39.480Z"
+   "saves": 0,
+   "reach": 1,
+   "updated": "2026-12-26T13:05:45.960Z"
   }
  },
  {
@@ -1213,13 +1213,13 @@
   "set": "backyard spring garden: raised flower bed (winners, green + stake) and wilted weed bed (losers, red - stake), white fence, harvest basket; Nell the gardener in green jacket and mustard cap; snow for December",
   "stats_note_2026-12-18": "TikTok views (Buffer, updated 2026-12-18 04:43Z): top 3 santa 312, brkdips 312, dow1000 233 — famous market names (Santa rally, Berkshire, the Dow) + a myth/'be honest' or hold-through question, two of them after the 8-word no-date-first rule; bottom 3 groner 113, zerostocks 114, spiva 115 — hooks opening with a year, a number or a quote, less-known names (though groner/zerostocks had the longest watch times). Instagram carousel dow1000: 2 views. No slideshow had a comment.",
   "stats": {
-   "views": 222,
+   "views": 227,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "reach": 203,
-   "avg_watch_s": 2.83,
-   "updated": "2026-12-24T21:50:31.874Z"
+   "reach": 215,
+   "avg_watch_s": 2.87,
+   "updated": "2026-12-25T20:51:27.132Z"
   },
   "stats_instagram": {
    "views": 9,
@@ -1232,12 +1232,12 @@
   },
   "instagram_stats": {
    "views": 9,
-   "reach": 2,
    "reactions": 0,
    "comments": 0,
-   "saves": 0,
    "shares": 0,
-   "updated": "2026-12-25T13:05:39.476Z"
+   "saves": 0,
+   "reach": 2,
+   "updated": "2026-12-26T13:05:45.933Z"
   }
  },
  {
@@ -1415,7 +1415,16 @@
   "status": "published 2026-12-25T19:13Z (re-sent by owner's approval after the TikTok photo-post outage; first attempt 2026-12-21 failed)",
   "instagram_post_id": "6b2ebff31190b2fe84b5dfc5",
   "instagram_status": "published 2026-12-25T19:12Z (shareNow, 7 images 1080x1350)",
-  "published_at": "2026-12-25T19:13:13Z"
+  "published_at": "2026-12-25T19:13:13Z",
+  "stats": {
+   "views": 48,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "reach": 0,
+   "avg_watch_s": 4.56,
+   "updated": "2026-12-25T20:51:27.131Z"
+  }
  },
  {
   "date": "2026-12-22",
@@ -1513,22 +1522,22 @@
   "instagram_post_id": "6b2ac1d5d6281654a1456a9e",
   "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:32Z",
   "stats": {
-   "views": 420,
+   "views": 421,
    "reactions": 2,
    "comments": 0,
    "shares": 0,
-   "reach": 131,
+   "reach": 411,
    "avg_watch_s": 3.87,
-   "updated": "2026-12-24T21:50:31.873Z"
+   "updated": "2026-12-25T20:51:27.131Z"
   },
   "instagram_stats": {
    "views": 0,
-   "reach": 0,
    "reactions": 0,
    "comments": 0,
-   "saves": 0,
    "shares": 0,
-   "updated": "2026-12-25T13:05:39.419Z"
+   "saves": 0,
+   "reach": 0,
+   "updated": "2026-12-26T13:05:45.962Z"
   }
  },
  {
@@ -1607,5 +1616,98 @@
   ],
   "instagram_post_id": "6b2eb5e79150bd720a59c8b9",
   "instagram_status": "shareNow; Buffer status 'sending', 6 images (1080x1350), no error at 18:28Z"
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "2026-12-26-worstdays",
+  "title": "The Dow's 5 worst days ever, ranked: what each did to $10,000 in one day",
+  "format": "ranked list with numbers",
+  "hook": "the dow's\n5 worst days.\nwhat $10,000 became",
+  "slide_texts": [
+   "the dow's\n5 worst days.\nwhat $10,000 became",
+   "#5: march 12, 2020\n-9.99% in one day\n$10,000 → $9,001",
+   "#4: oct 29, 1929\n-11.73% in one day\n$10,000 → $8,827",
+   "#3: oct 28, 1929\n-12.82% in one day\n$10,000 → $8,718",
+   "#2: march 16, 2020\n-12.93% in one day\n$10,000 → $8,707",
+   "#1: oct 19, 1987\n-22.61% in one day\n$10,000 → $7,739",
+   "be honest:\non day #1, would\nyou buy more?"
+  ],
+  "caption": "The Dow's 5 worst days ever, by percentage: Oct 19, 1987 -22.61%; Mar 16, 2020 -12.93%; Oct 28, 1929 -12.82%; Oct 29, 1929 -11.73%; Mar 12, 2020 -9.99%. Here is what each single day did to $10,000.\nDow Jones Industrial Average, close to close; each day counted on its own, not added up; price only, before dividends and inflation. History, not a prediction.\nBe honest: on day #1, would you buy more?\n\n#dowjones #stockmarketcrash #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "The Dow's 5 worst days ever, ranked: what $10,000 became",
+  "facts": [
+   {
+    "claim": "#1 Dow one-day % drop: Oct 19, 1987, -22.61%",
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 1987-10-19 -22.61%",
+     "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'Oct. 19, 1987 (-22.61%)'",
+     "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987: Dow 'dropped 22.6 percent'",
+     "https://www.fox5ny.com/news/stock-market-drops-worst-days-in-history-2025: 22.61%"
+    ]
+   },
+   {
+    "claim": "#2: Mar 16, 2020, -12.93%",
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 2020-03-16 -12.93% (-2,997.10)",
+     "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'March 16, 2020 (-12.93%)'",
+     "https://wjla.com/news/nation-world/dow-dives-2999-points-on-fears-virus-will-cause-recession: 'plunged 2,997 points, or 12.9%'",
+     "https://www.fox5ny.com/news/stock-market-drops-worst-days-in-history-2025: 12.9%"
+    ]
+   },
+   {
+    "claim": "#3: Oct 28, 1929, -12.82%",
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 1929-10-28 -12.82%",
+     "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'Oct. 28, 1929 (-12.82%)'",
+     "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929: '38.33 points, or 12.82%'",
+     "https://www.fox5ny.com/news/stock-market-drops-worst-days-in-history-2025: 12.8%"
+    ]
+   },
+   {
+    "claim": "#4: Oct 29, 1929, -11.73%",
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 1929-10-29 -11.73%",
+     "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'Oct. 29, 1929 (-11.73%)'",
+     "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929: '30.57 points, or 11.73%'"
+    ]
+   },
+   {
+    "claim": "#5: Mar 12, 2020, -9.99% (next is Nov 6, 1929 at -9.92%)",
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_Dow_Jones_Industrial_Average (table of largest percentage declines): 2020-03-12 -9.99%; #6 1929-11-06 -9.92%",
+     "https://abc7ny.com/post/here-are-worst-days-history-us-stock-market/16140269/ (worst Dow days by percentage list): 'March 12, 2020 (-9.99%)'",
+     "https://wjla.com/news/nation-world/dow-dives-2999-points-on-fears-virus-will-cause-recession: 'Thursday's loss of 10% for the Dow'"
+    ]
+   },
+   {
+    "claim": "$10,000 after each one-day drop: 9,001 / 8,827 / 8,718 / 8,707 / 7,739",
+    "sources": [
+     "arithmetic: 10,000 x (1 - pct), rounded to the dollar; each day separately"
+    ]
+   }
+  ],
+  "set": "steel bank vault (round vault door, safe, desk with ten green cash bricks shrinking 10->9->8, wall monitor drawing that day's plunge with its % label, hanging lamp; slide 6 in danger-red light); character Hal, night clerk in a burgundy jacket with a moustache",
+  "buffer_post_id": "6b30079deecc05c0d39e3ef1",
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:30Z",
+  "media": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-06.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/slide-07.jpg"
+  ],
+  "media_instagram": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-06.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-26/2026-12-26-worstdays/ig/slide-07.jpg"
+  ],
+  "instagram_post_id": "6b3007b56a8dfd2bf7564312",
+  "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:30Z",
+  "stats_note": "stats read 2026-12-26 (Buffer metrics updated 2026-12-25T20:51Z): top 3 bestyears 421, dow1000 323, brkdips 312 (famous index/name + concrete drop or milestone numbers); bottom 3 spiva 115, investorgap 138, dipyears 148 (study/abstract data). Instagram carousels 0-9 views."
  }
 ]
