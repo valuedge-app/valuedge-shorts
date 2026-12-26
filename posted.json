@@ -6288,5 +6288,47 @@
   "avg_shot_s": 2.03,
   "duration": 50.866667,
   "retry": null
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "2026-12-26-0144",
+  "title": "The Time to Sell Is Almost Never",
+  "yt_title": "He Bought a Radio Maker in 1955 and Never Sold: Philip Fisher's Scuttlebutt",
+  "story": "Philip A. Fisher (1907-2004) bought Motorola in 1955, when it was still a radio maker, and held it until his death in 2004 at 96 (NYT obituary 2004, Wikipedia, FinNotes; one page says 1977, outvoted). Scuttlebutt = talk to competitors, suppliers, customers (NYT, hedgefundalpha, Wikipedia). Common Stocks and Uncommon Profits (1958): 'the time to sell it is almost never.' Scuttlebutt etymology: ship's water cask where sailors gossiped (Merriam-Webster, World Wide Words). Motorola's first handheld cellphone call, New York, April 3 1973 (Motorola Solutions, Guinness). Rookie Ray ('you'), rival, supplier, customer, sailors, fishmonger and all sets are illustrations; no living person depicted.",
+  "theme": "long hold of a growth company / scuttlebutt research (Philip Fisher)",
+  "theme_kind": "market",
+  "hook": "He bought a radio maker's stock and didn't sell for almost fifty years.",
+  "sources": [
+   "https://myinvestingnotes.blogspot.com/2010/09/philip-fisher-wrote-key-investment-book.html",
+   "https://en.wikipedia.org/wiki/Philip_Arthur_Fisher",
+   "https://finnotes.org/people/philip-fisher",
+   "https://hedgefundalpha.com/philip-fisher-resource-page/",
+   "https://www.gsb.stanford.edu/index%2ephp/node/628186",
+   "https://www.merriam-webster.com/dictionary/scuttlebutt",
+   "https://www.worldwidewords.org/qa-scu1.html",
+   "https://motorolasolutions.com/en_us/about/history/timeline.html",
+   "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html",
+   "https://www.guinnessworldrecords.com/news/2015/8/60/1973-first-mobile-phone-call-392969"
+  ],
+  "buffer": {
+   "instagram": "6b2f0c2c1190b2fe84cf40eb",
+   "tiktok": "6b2f0c2d3b7750b7eac581b7 (30-s cut, 36.0 s)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-26T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs has 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you hold one stock for fifty years? Yes or no.",
+  "sets": [
+   "1955 radio factory: brick walls, a RADIOS sign, a long conveyor of wooden car radios sliding past; frame-0 camera race down the belt to Fisher (title HE NEVER SOLD)",
+   "Fisher's 1950s wood-panelled office: framed MOTOROLA 100 SHARES certificate, desk with a red SELL drawer that slams shut on 'never' (NEVER!), cup of twelve yellow pencils, the blue 1958 book, coat rack; by lamplight for HELD TO 2004",
+   "chrome-and-tile 1950s diner: red-topped counter, red stools, pie case, DINER sign; rival in a cap, supplier in a hardhat, customer in pink (WHO THEY FEAR / WHO PAYS)",
+   "sailing ship's deck at night (metaphor): plank deck on dark water, mast, lantern, the big FRESH WATER barrel with a dipper, two sailors gossiping (Heard the news?)",
+   "brick restaurant alley at dawn (analogy): RESTAURANT/FISH shopfronts on cobbles, fish crates with fish, fishmonger in a beanie (They buy the best!)",
+   "1973 New York sidewalk: glass towers and brick fronts, a green NEWS stand with a giant beige brick cellphone that rings (1973, FIRST HANDHELD CELLPHONE)"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.07,
+  "duration": 55.8,
+  "retry": null
  }
 ]
