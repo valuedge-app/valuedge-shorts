@@ -1,0 +1,169 @@
+{
+ "slug": "2026-12-26-2144",
+ "title": "One Bigger Boat",
+ "film": true,
+ "seed": 71,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Hank (the viewer 'you'), the red-team and green-team railroad men, the clerk, the rowers and every set are invented cartoon illustrations. No real executive is depicted, no living person, no real company logo (the railroads appear only as plain painted words).",
+ "hook": "Two giant rival railroads merged to get stronger. They lasted eight hundred seventy-one days.",
+ "tiktok_beats": [
+  0,
+  1,
+  3,
+  5,
+  6,
+  7,
+  8,
+  11,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "Two giant rival railroads merged to get stronger. They lasted eight hundred seventy-one days."
+  },
+  {
+   "text": "February nineteen sixty-eight. The Pennsylvania and New York Central become Penn Central."
+  },
+  {
+   "text": "Imagine you're Hank, a shareholder of America's sixth-largest company."
+  },
+  {
+   "text": "But the two old rivals never stop fighting."
+  },
+  {
+   "text": "The Pennsylvania men are the red team. The Central men, the green team."
+  },
+  {
+   "text": "Their computers can't even talk, so clerks keep losing track of trains."
+  },
+  {
+   "text": "Why does the biggest railroad keep losing money?"
+  },
+  {
+   "text": "You see, tie two leaky rowboats together and you don't get a ship."
+  },
+  {
+   "text": "You get one bigger boat with twice the leaks."
+  },
+  {
+   "text": "Meanwhile the board keeps paying dividends it isn't earning."
+  },
+  {
+   "text": "So the shares look safe."
+  },
+  {
+   "text": "June nineteen seventy. Penn Central files for bankruptcy."
+  },
+  {
+   "text": "America's biggest bankruptcy yet."
+  },
+  {
+   "text": "Your shares are nearly wiped out.",
+   "twist": true
+  },
+  {
+   "text": "Two weak railroads didn't make one strong one. They made one giant wreck.",
+   "finale": true
+  },
+  {
+   "text": "Would you have kept your shares? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Pennsylvania Railroad and the New York Central were traditional rivals competing for the same traffic with duplicate routes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+    "https://www.city-journal.org/article/train-wreck"
+   ]
+  },
+  {
+   "claim": "Penn Central came into existence on February 1, 1968, when the Pennsylvania absorbed the New York Central.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+    "https://www.trains.com/?p=159056",
+    "https://www.goldmansachs.com/our-firm/history/moments/1970-penn-central-bankruptcy",
+    "https://oreilly.com/library/view/deals-from-hell/9780470452592/levi_9780470527740_oeb_c05_r1.html"
+   ]
+  },
+  {
+   "claim": "It filed for bankruptcy on June 21, 1970, after 871 days (Feb 1, 1968 to Jun 21, 1970 = 871 days, computed and stated by City Journal).",
+   "sources": [
+    "https://www.city-journal.org/article/train-wreck",
+    "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+    "https://www.trains.com/?p=159056"
+   ]
+  },
+  {
+   "claim": "Penn Central was the nation's sixth-largest corporation / firm.",
+   "sources": [
+    "https://www.goldmansachs.com/our-firm/history/moments/1970-penn-central-bankruptcy",
+    "https://www.trains.com/?p=159056"
+   ]
+  },
+  {
+   "claim": "The managements kept clashing: NYC people were the 'green team', Pennsy the 'red team' (crews: 'red hats and green hats').",
+   "sources": [
+    "https://www.trains.com/?p=159056",
+    "https://www.american-rails.com/penn-central.html",
+    "https://www.city-journal.org/article/train-wreck"
+   ]
+  },
+  {
+   "claim": "Incompatible computer systems meant clerks lost track of train movements and threw yards into chaos.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Penn_Central_Transportation_Company",
+    "https://www.city-journal.org/article/train-wreck"
+   ]
+  },
+  {
+   "claim": "It lost money after the merger (1968 loss, 1969 about $83 million, 1970 about $326 million; operating losses rose sharply).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+    "https://www.sechistorical.org/collection/papers/1970/1972_0803_CollapsePenn_1.pdf",
+    "https://benzinga.com/general/education/18/06/11914540/this-day-in-market-history-penn-central-bankruptcy"
+   ]
+  },
+  {
+   "claim": "Management kept paying dividends although the company had no cash earnings (until the board omitted the dividend in November 1969).",
+   "sources": [
+    "https://www.sechistorical.org/collection/papers/1970/1972_0803_CollapsePenn_1.pdf",
+    "https://en.wikipedia.org/wiki/Penn_Central_Transportation_Company"
+   ]
+  },
+  {
+   "claim": "It was the largest bankruptcy in American history at the time.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+    "https://www.sechistorical.org/collection/papers/1970/1972_0803_CollapsePenn_1.pdf",
+    "https://sechistorical.org/exhibition/the-bright-image-the-sec-1961-1973/an-economic-theory-of-regulation-emerges/the-penn-central-collapse/",
+    "https://benzinga.com/general/education/18/06/11914540/this-day-in-market-history-penn-central-bankruptcy"
+   ]
+  },
+  {
+   "claim": "Common shareholders were nearly wiped out / left with worthless stock.",
+   "sources": [
+    "https://www.forbes.com/forbes/1997/0707/6001396a.html",
+    "https://sechistorical.org/exhibition/the-bright-image-the-sec-1961-1973/an-economic-theory-of-regulation-emerges/the-penn-central-collapse/"
+   ]
+  }
+ ],
+ "caption": "Two giant rival railroads merged to get stronger. They lasted 871 days.\nIn 1968 the Pennsylvania and the New York Central became Penn Central, America's sixth-largest company. The old rivals kept fighting, their computers couldn't talk to each other, and the board kept paying dividends it wasn't earning. In June 1970 it filed the biggest bankruptcy in US history at the time.\n#investing #stockmarket #markethistory #mergers #valueinvesting #longterminvesting\nWould you have kept your shares? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Two Rival Railroads Merged to Get Stronger. 871 Days Later: Bankrupt",
+ "sources": [
+  "https://www.sechistorical.org/collection/papers/1970/1972_0803_CollapsePenn_1.pdf",
+  "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+  "https://en.wikipedia.org/wiki/Penn_Central_Transportation_Company",
+  "https://www.city-journal.org/article/train-wreck",
+  "https://www.goldmansachs.com/our-firm/history/moments/1970-penn-central-bankruptcy",
+  "https://www.trains.com/?p=159056",
+  "https://www.american-rails.com/penn-central.html",
+  "https://www.forbes.com/forbes/1997/0707/6001396a.html",
+  "https://sechistorical.org/exhibition/the-bright-image-the-sec-1961-1973/an-economic-theory-of-regulation-emerges/the-penn-central-collapse/",
+  "https://benzinga.com/general/education/18/06/11914540/this-day-in-market-history-penn-central-bankruptcy"
+ ]
+}

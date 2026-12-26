@@ -6398,5 +6398,46 @@
   ],
   "avg_shot_s": 1.86,
   "duration": 52.133333
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "2026-12-26-2144",
+  "title": "One Bigger Boat",
+  "yt_title": "Two Rival Railroads Merged to Get Stronger. 871 Days Later: Bankrupt",
+  "story": "Penn Central: the Pennsylvania Railroad and its old rival the New York Central merged on Feb 1, 1968 into America's sixth-largest corporation (Wikipedia, Goldman Sachs, Trains); the managements kept fighting (red team vs green team: Trains, American-Rails), incompatible computers made clerks lose track of trains (Wikipedia, City Journal), losses mounted while the board kept paying dividends with no cash earnings (SEC staff report 1972, Wikipedia); bankrupt June 21, 1970 after 871 days, the largest US bankruptcy at the time, shareholders nearly wiped out (SEC, Wikipedia, Benzinga, Forbes). Stock price figures left out (only the SEC report gives them). Hank ('you'), the red-cap and green-cap men, the clerk, the rowers and all sets are illustrations; no living person depicted.",
+  "theme": "mergers: two weak rivals don't make one strong company (Penn Central)",
+  "theme_kind": "market",
+  "hook": "Two giant rival railroads merged to get stronger. They lasted eight hundred seventy-one days.",
+  "sources": [
+   "https://www.sechistorical.org/collection/papers/1970/1972_0803_CollapsePenn_1.pdf",
+   "https://en.wikipedia.org/wiki/Bankruptcy_of_Penn_Central",
+   "https://en.wikipedia.org/wiki/Penn_Central_Transportation_Company",
+   "https://www.city-journal.org/article/train-wreck",
+   "https://www.goldmansachs.com/our-firm/history/moments/1970-penn-central-bankruptcy",
+   "https://www.trains.com/?p=159056",
+   "https://www.american-rails.com/penn-central.html",
+   "https://www.forbes.com/forbes/1997/0707/6001396a.html",
+   "https://sechistorical.org/exhibition/the-bright-image-the-sec-1961-1973/an-economic-theory-of-regulation-emerges/the-penn-central-collapse/",
+   "https://benzinga.com/general/education/18/06/11914540/this-day-in-market-history-penn-central-bankruptcy"
+  ],
+  "buffer": {
+   "instagram": "6b30224e6a8dfd2bf7609d34",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-27T08:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs out of characters: 9,980 of 10,000 used, resets 2027-01-17)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-26/2026-12-26-2144.mp4",
+  "cta": "Would you have kept your shares? Yes or no.",
+  "sets": [
+   "1968 railyard: two tracks, brick warehouses (FREIGHT), parked boxcars, signal post; frame-0 camera race beside the red PENNSYLVANIA diesel until it couples with the green NEW YORK CENTRAL one (CLANK!, title TWO GIANTS. 871 DAYS.); PENN CENTRAL sign drops on; red-cap vs green-cap men (RED TEAM / GREEN TEAM); same yard in a storm: JUNE 1970, a giant rubber stamp slams BANKRUPT, the locomotives buckle off the rails on 'wreck.' (CRASH!)",
+   "1968 boardroom: long table, champagne glasses, PENN CENTRAL banner, FEB 1968 calendar (871 DAYS), Hank toasting (No. 6 IN USA); by night a PROFIT screen line diving (NOT EARNED)",
+   "1960s computer room: two mismatched mainframes (red trim / green trim) with spinning tape reels, a cut cable sparking (NO MATCH), a TRAIN MAP board whose train dots vanish, clerk ('Where's train nine?')",
+   "pond stage (metaphor): two leaky rowboats, red and green, tied together (TIE THEM / NOT A SHIP), water spouting (2x LEAKS), sinking at sunset",
+   "Hank's 1960s living room: orange armchair, side table with a 100 SHARES certificate that greys out (NEARLY ZERO), dividend bills flying (DIVIDEND), newspaper (BIGGEST YET), wall clock; end shot Hank points up"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.21,
+  "duration": 57.366667
  }
 ]
