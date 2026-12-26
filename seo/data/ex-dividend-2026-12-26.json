@@ -1,0 +1,104 @@
+{
+ "ex_day_moves": [
+  {
+   "ticker": "JNJ",
+   "ex": "2026-11-24",
+   "dividend": 1.34,
+   "prev_close": 270.05,
+   "ex_close": 276.46,
+   "dividend_pct_of_prev_close": 0.496,
+   "close_change": 6.41,
+   "close_change_pct": 2.37
+  },
+  {
+   "ticker": "KO",
+   "ex": "2026-12-01",
+   "dividend": 0.53,
+   "prev_close": 95.94,
+   "ex_close": 93.98,
+   "dividend_pct_of_prev_close": 0.552,
+   "close_change": -1.96,
+   "close_change_pct": -2.04
+  },
+  {
+   "ticker": "XOM",
+   "ex": "2026-11-16",
+   "dividend": 1.07,
+   "prev_close": 170.59,
+   "ex_close": 166.98,
+   "dividend_pct_of_prev_close": 0.627,
+   "close_change": -3.61,
+   "close_change_pct": -2.12
+  },
+  {
+   "ticker": "PG",
+   "ex": "2026-10-23",
+   "dividend": 1.0885,
+   "prev_close": 164.5,
+   "ex_close": 161.02,
+   "dividend_pct_of_prev_close": 0.662,
+   "close_change": -3.48,
+   "close_change_pct": -2.12
+  }
+ ],
+ "ex_to_pay_days": [
+  {
+   "ticker": "MO",
+   "ex": "2026-12-28",
+   "paid": "2027-01-11",
+   "days": 14,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "KO",
+   "ex": "2026-12-01",
+   "paid": "2026-12-15",
+   "days": 14,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "JNJ",
+   "ex": "2026-11-24",
+   "paid": "2026-12-08",
+   "days": 14,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "XOM",
+   "ex": "2026-11-16",
+   "paid": "2026-12-10",
+   "days": 24,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "PG",
+   "ex": "2026-10-23",
+   "paid": "2026-11-16",
+   "days": 24,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "PFE",
+   "ex": "2027-01-22",
+   "paid": "2027-03-05",
+   "days": 42,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "VZ",
+   "ex": "2027-01-08",
+   "paid": "2027-02-01",
+   "days": 24,
+   "ex_equals_record": true
+  },
+  {
+   "ticker": "T",
+   "ex": "2027-01-11",
+   "paid": "2027-02-01",
+   "days": 21,
+   "ex_equals_record": true
+  }
+ ],
+ "mo_100_shares_gross": 111.0,
+ "mo_ex_weekday": "Monday"
+}

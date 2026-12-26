@@ -1,0 +1,84 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 76,
+  "band": "STRONG",
+  "formula": "The Question",
+  "parts": {
+   "SPECIFICITY": 96,
+   "ADDRESS": 96,
+   "STAKES": 62,
+   "CURIOSITY": 76,
+   "BREVITY": 100
+  },
+  "text": "Before you buy a stock for its dividend, check one date: buy Altria on December 28 and you miss its $1.11. Why?"
+ },
+ "package": {
+  "ok": true,
+  "score": 66,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"What Is an Ex-Dividend Date? When to...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no number, date or name - the most reliable single fix"
+   ],
+   [
+    "front-load",
+    "the first three words are all filler - move the subject forward"
+   ]
+  ],
+  "good": [
+   "60 characters, inside the 60-character desktop cut",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "One day late"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "what is an ex-dividend date",
+   "ex-dividend date vs record date",
+   "when do you have to buy a stock to get the dividend"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 61,
+  "names_subject": true,
+  "starts_s": 18.348
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 4,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 9.821,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

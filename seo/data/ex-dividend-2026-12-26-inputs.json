@@ -1,0 +1,20 @@
+{
+ "about": "Inputs for the 2026-12-26 ex-dividend date video. Dividend events: ValuEdge Dividend Tracker get_dividend_calendar (KO, PFE, JNJ, T, VZ, MO, PG, XOM; 2026-11-01..2027-01-31, axis either), retrieved 2026-12-26T02:54:02Z, source FMP dividends. MO detail: get_stock_dividend_data MO, retrieved 2026-12-26T03:10:48Z (yield_ttm 5.54%, payout_ttm 87.7%, metrics_as_of 2026-12-23). Income: calculate_dividend_income 100 x 1.11 USD, 4/yr, retrieved 2026-12-26T03:10:47Z (gross 111, modeled annual 444). Closes: ValuEdge get_historical_stock_prices 3M (split-adjusted, FMP EOD), retrieved 2026-12-26T02:59Z, data_as_of 2026-12-24; the series has no 2026-12-25 row (NYSE closed for Christmas).",
+ "events": [
+  {"ticker": "MO", "declared": "2026-12-16", "ex": "2026-12-28", "record": "2026-12-28", "paid": "2027-01-11", "amount": 1.11},
+  {"ticker": "KO", "declared": "2026-10-15", "ex": "2026-12-01", "record": "2026-12-01", "paid": "2026-12-15", "amount": 0.53},
+  {"ticker": "JNJ", "declared": "2026-10-13", "ex": "2026-11-24", "record": "2026-11-24", "paid": "2026-12-08", "amount": 1.34},
+  {"ticker": "XOM", "declared": "2026-10-29", "ex": "2026-11-16", "record": "2026-11-16", "paid": "2026-12-10", "amount": 1.07},
+  {"ticker": "PG", "declared": "2026-10-13", "ex": "2026-10-23", "record": "2026-10-23", "paid": "2026-11-16", "amount": 1.0885},
+  {"ticker": "PFE", "declared": "2026-12-10", "ex": "2027-01-22", "record": "2027-01-22", "paid": "2027-03-05", "amount": 0.43},
+  {"ticker": "VZ", "declared": "2026-12-03", "ex": "2027-01-08", "record": "2027-01-08", "paid": "2027-02-01", "amount": 0.7075},
+  {"ticker": "T", "declared": "2026-12-14", "ex": "2027-01-11", "record": "2027-01-11", "paid": "2027-02-01", "amount": 0.2775}
+ ],
+ "closes": {
+  "JNJ": {"2026-11-23": 270.05, "2026-11-24": 276.46},
+  "KO": {"2026-11-30": 95.94, "2026-12-01": 93.98},
+  "XOM": {"2026-11-13": 170.59, "2026-11-16": 166.98},
+  "PG": {"2026-10-22": 164.50, "2026-10-23": 161.02}
+ },
+ "last_sessions_before_mo_ex": ["2026-12-23", "2026-12-24"]
+}

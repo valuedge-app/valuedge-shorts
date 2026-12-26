@@ -1,0 +1,692 @@
+{
+ "slug": "2026-12-26-ex-dividend-date",
+ "title": "What Is an Ex-Dividend Date? When to Buy to Get the Dividend",
+ "primary_keyword": "what is an ex-dividend date",
+ "secondary_keywords": [
+  "ex-dividend date vs record date",
+  "when do you have to buy a stock to get the dividend",
+  "ex dividend date explained",
+  "record date vs payment date",
+  "stock price drop on ex-dividend date"
+ ],
+ "queries": [
+  "what is an ex-dividend date",
+  "ex-dividend date vs record date",
+  "when do you have to buy a stock to get the dividend"
+ ],
+ "intent": "informational / definition and timing rule (when to own a stock to receive a dividend), with tool sub-intent (look up ex-dividend dates in a dividend calendar)",
+ "cluster": "Dividends",
+ "destination": "https://valuedge.app/features/dividend-calendar",
+ "destination_label": "ValuEdge 'Dividend Calendar Tool for Stocks & ETFs' page (checked 26 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "One day late",
+  "figure": "$1.11",
+  "figure_note": "Altria dividend, gone if you buy on its ex-date",
+  "tag": "Ex-date: Mon 28 Dec 2026",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "Buy on the ex-date, miss the dividend",
+   "rows": [
+    {
+     "label": "Altria dividend per share",
+     "value": "$1.11",
+     "at": [
+      0,
+      20
+     ]
+    },
+    {
+     "label": "Ex-dividend date",
+     "value": "Mon 28 Dec 2026",
+     "cls": "warn",
+     "at": [
+      0,
+      14
+     ],
+     "mark_at": [
+      0,
+      21
+     ]
+    },
+    {
+     "label": "Last trading day before it",
+     "value": "Thu 24 Dec 2026",
+     "at": [
+      1,
+      0
+     ]
+    }
+   ],
+   "note": "Altria dividend dates from the ValuEdge Dividend Tracker, data from valuedge.app, retrieved 26 Dec 2026."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "Ex-dividend date",
+   "text": "The first day a stock trades without its next dividend.",
+   "items": [
+    {
+     "text": "Buy before the ex-date to get the dividend",
+     "at": [
+      0,
+      21
+     ]
+    },
+    {
+     "text": "Deadline: the close of the trading day before",
+     "at": [
+      0,
+      27
+     ]
+    },
+    {
+     "text": "In the U.S. it is usually the record date",
+     "at": [
+      1,
+      6
+     ]
+    },
+    {
+     "text": "Check the dates on valuedge.app",
+     "at": [
+      1,
+      14
+     ]
+    }
+   ]
+  },
+  "dates": {
+   "type": "prompt",
+   "kicker": "Step 1 of 6",
+   "title": "Find the four dates",
+   "prompt": "Show Altria's next dividend: amount, declaration, ex-dividend, record and payment dates.",
+   "result_label": "Altria (MO), next dividend",
+   "rows": [
+    {
+     "label": "Declared",
+     "value": "16 Dec 2026",
+     "at": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "Ex-dividend date",
+     "value": "28 Dec 2026",
+     "at": [
+      1,
+      10
+     ],
+     "mark_at": [
+      1,
+      17
+     ]
+    },
+    {
+     "label": "Record date",
+     "value": "28 Dec 2026",
+     "at": [
+      1,
+      14
+     ]
+    },
+    {
+     "label": "Payment date",
+     "value": "11 Jan 2027",
+     "at": [
+      1,
+      21
+     ]
+    },
+    {
+     "label": "Amount per share",
+     "value": "$1.11",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge Dividend Tracker connector (get_dividend_calendar, get_stock_dividend_data), FMP dividend data, retrieved 26 Dec 2026. Future dates can change."
+  },
+  "before": {
+   "type": "compare",
+   "kicker": "Step 2 of 6",
+   "title": "Buy before the ex-date",
+   "left": {
+    "title": "Bought Mon 28 Dec or later",
+    "items": [
+     {
+      "text": "The seller gets the dividend",
+      "at": [
+       0,
+       18
+      ]
+     },
+     {
+      "text": "You get none of it",
+      "at": [
+       2,
+       16
+      ]
+     }
+    ]
+   },
+   "right": {
+    "title": "Bought by Thu 24 Dec",
+    "items": [
+     {
+      "text": "Settled by the 28 Dec record date",
+      "at": [
+       2,
+       8
+      ]
+     },
+     {
+      "text": "You get the $1.11",
+      "at": [
+       2,
+       11
+      ]
+     }
+    ]
+   },
+   "source": "Altria dates: ValuEdge Dividend Tracker, retrieved 26 Dec 2026. NYSE 2026 calendar: closed 25 Dec, early close 24 Dec. Rule: investor.gov ex-dividend dates."
+  },
+  "tplus": {
+   "type": "list",
+   "kicker": "Step 3 of 6",
+   "title": "Why the two dates match",
+   "items": [
+    {
+     "text": "Since 28 May 2024, U.S. trades settle one business day later",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "text": "A buy the day before the ex-date settles on the record date",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "text": "So the ex-date is usually the record date",
+     "at": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Dividend of 25% or more: ex-date comes after payment",
+     "at": [
+      2,
+      10
+     ]
+    }
+   ]
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Check any stock's dates",
+   "title": "Look the dates up first",
+   "steps": [
+    {
+     "text": "Open the ValuEdge dividend calendar",
+     "at": [
+      0,
+      8
+     ]
+    },
+    {
+     "text": "Enter your tickers",
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "text": "Check the ex-date and payment date",
+     "small": "Free plan includes the dividend calendar",
+     "at": [
+      0,
+      18
+     ]
+    }
+   ],
+   "url": "valuedge.app",
+   "url_label": "Dividend calendar",
+   "note": "Link in the description: valuedge.app/features/dividend-calendar. Free plan $0, no card required. Checked 26 Dec 2026.",
+   "box_at": [
+    1,
+    11
+   ]
+  },
+  "drop": {
+   "type": "prompt",
+   "kicker": "Step 4 of 6",
+   "title": "Expect a drop, then look closer",
+   "prompt": "For each stock, compare the dividend with its close-to-close move on the ex-dividend date.",
+   "result_label": "Ex-dividend day, close vs the day before",
+   "rows": [
+    {
+     "label": "Johnson & Johnson, 24 Nov",
+     "value": "+2.4%",
+     "note": "dividend $1.34, 0.5% of the price",
+     "at": [
+      1,
+      20
+     ],
+     "mark_at": [
+      1,
+      23
+     ]
+    },
+    {
+     "label": "Coca-Cola, 1 Dec",
+     "value": "-2.0%",
+     "note": "dividend $0.53, 0.6%",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Exxon Mobil, 16 Nov",
+     "value": "-2.1%",
+     "note": "dividend $1.07, 0.6%",
+     "at": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Procter & Gamble, 23 Oct",
+     "value": "-2.1%",
+     "note": "dividend $1.09, 0.7%",
+     "at": [
+      2,
+      3
+     ]
+    }
+   ],
+   "source": "Dividends: ValuEdge Dividend Tracker; closes: ValuEdge price history (split-adjusted), retrieved 26 Dec 2026. Changes: our calculation."
+  },
+  "pay": {
+   "type": "bars",
+   "kicker": "Step 5 of 6",
+   "title": "Days from ex-date to payment",
+   "compact": true,
+   "bars": [
+    {
+     "label": "Altria, 28 Dec",
+     "value": 14,
+     "display": "14 days",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Coca-Cola, 1 Dec",
+     "value": 14,
+     "display": "14 days",
+     "at": [
+      1,
+      7
+     ]
+    },
+    {
+     "label": "J&J, 24 Nov",
+     "value": 14,
+     "display": "14 days",
+     "at": [
+      1,
+      9
+     ]
+    },
+    {
+     "label": "Exxon Mobil, 16 Nov",
+     "value": 24,
+     "display": "24 days",
+     "at": [
+      1,
+      17
+     ]
+    },
+    {
+     "label": "P&G, 23 Oct",
+     "value": 24,
+     "display": "24 days",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "label": "Pfizer, 22 Jan 2027",
+     "value": 42,
+     "display": "42 days",
+     "cls": "warn",
+     "at": [
+      1,
+      24
+     ],
+     "mark_at": [
+      1,
+      28
+     ]
+    }
+   ],
+   "formula": "100 Altria shares x $1.11 = $111 before taxes, paid 11 Jan 2027",
+   "formula_at": [
+    2,
+    0
+   ],
+   "ch": 520,
+   "aside": {
+    "value": "$111",
+    "label": "for 100 Altria shares owned before the ex-date, before taxes",
+    "at": [
+     2,
+     11
+    ]
+   },
+   "source": "ValuEdge Dividend Tracker (get_dividend_calendar, calculate_dividend_income), retrieved 26 Dec 2026. Days: our calculation."
+  },
+  "check": {
+   "type": "prompt",
+   "kicker": "Step 6 of 6",
+   "title": "Check the calendar first",
+   "prompt": "Which of MO, VZ, T, PFE, KO, JNJ, PG and XOM go ex-dividend from 28 Dec 2026 to 31 Jan 2027?",
+   "result_label": "Ex-dividend dates in the window",
+   "rows": [
+    {
+     "label": "Altria (MO)",
+     "value": "28 Dec",
+     "note": "$1.11",
+     "at": [
+      1,
+      13
+     ]
+    },
+    {
+     "label": "Verizon (VZ)",
+     "value": "8 Jan 2027",
+     "note": "$0.7075",
+     "at": [
+      1,
+      14
+     ]
+    },
+    {
+     "label": "AT&T (T)",
+     "value": "11 Jan 2027",
+     "note": "$0.2775",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "Pfizer (PFE)",
+     "value": "22 Jan 2027",
+     "note": "$0.43",
+     "at": [
+      1,
+      17
+     ],
+     "mark_at": [
+      1,
+      6
+     ]
+    }
+   ],
+   "source": "ValuEdge Dividend Tracker connector (get_dividend_calendar), FMP dividend data, retrieved 26 Dec 2026. KO, JNJ, PG, XOM: none in the window."
+  },
+  "end": {
+   "type": "end",
+   "line": "Own it before the ex-date.",
+   "url": "valuedge.app/features/dividend-calendar",
+   "fine": "Research only. Not financial advice. Dividend dates can change, and dividends can be cut."
+  }
+ },
+ "beats": [
+  {
+   "scene": "hook",
+   "text": "Before you buy a stock for its dividend, check one date: buy Altria on December 28 and you miss its $1.11. Why?",
+   "chapter": "Altria's $1.11 and one date",
+   "say": "Before you buy a stock for its dividend, check one date: buy Altria on December twenty-eighth and you miss its one dollar eleven. Why?"
+  },
+  {
+   "scene": "hook",
+   "text": "I pulled the dates with valuedge dot app, the tool we make, and I'd start there. Here's what an ex-dividend date is, and when you have to buy."
+  },
+  {
+   "scene": "answer",
+   "text": "The short answer: the ex-dividend date is the first day a stock trades without its next dividend. To get that dividend, buy before the ex-date, by the close of the last trading day before it.",
+   "chapter": "The short answer"
+  },
+  {
+   "scene": "answer",
+   "text": "In the U.S., the ex-date is usually the same day as the record date. Check the dates for any stock in a dividend calendar like ValuEdge.",
+   "say": "In the U S, the ex-date is usually the same day as the record date. Check the dates for any stock in a dividend calendar like ValuEdge."
+  },
+  {
+   "scene": "dates",
+   "text": "Step one. Find the four dates. A company declares a dividend, sets an ex-dividend date and a record date, and pays it later.",
+   "chapter": "Step 1: Find the four dates",
+   "step": 1
+  },
+  {
+   "scene": "dates",
+   "text": "For Altria, the dividend was declared on December sixteenth. The ex-dividend date and the record date are both December twenty-eighth. The payment date is January eleventh, twenty twenty-seven."
+  },
+  {
+   "scene": "dates",
+   "text": "The amount is one dollar and eleven cents a share."
+  },
+  {
+   "scene": "before",
+   "text": "Step two. Buy before the ex-date, not on it. If you buy on the ex-date or later, the seller gets the dividend.",
+   "chapter": "Step 2: Buy before the ex-date",
+   "step": 2
+  },
+  {
+   "scene": "before",
+   "text": "Altria's ex-date is Monday, December twenty-eighth. The market was closed on Christmas Day, so the last trading day before it was Thursday, December twenty-fourth."
+  },
+  {
+   "scene": "before",
+   "text": "A buy that Thursday puts you on the books by the record date. A buy on Monday leaves the dividend with the seller."
+  },
+  {
+   "scene": "tplus",
+   "text": "Step three. Know why the ex-date and the record date now fall on the same day.",
+   "chapter": "Step 3: Why ex-date and record date match",
+   "step": 3
+  },
+  {
+   "scene": "tplus",
+   "text": "Since May twenty-eighth, twenty twenty-four, U.S. stock trades settle one business day after the trade. So a buy on the day before the ex-date settles on the record date.",
+   "say": "Since May twenty-eighth, twenty twenty-four, U S stock trades settle one business day after the trade. So a buy on the day before the ex-date settles on the record date."
+  },
+  {
+   "scene": "tplus",
+   "text": "That's why the ex-date is usually the record date. One exception: for a dividend of twenty-five percent or more of the stock's value, the ex-date comes after the payment."
+  },
+  {
+   "scene": "cta",
+   "text": "You can look these dates up in seconds. Open the dividend calendar on ValuEdge, enter your tickers, and check the ex-date and the payment date before you trade."
+  },
+  {
+   "scene": "cta",
+   "text": "The free plan includes the dividend calendar, no card required. The link is in the description."
+  },
+  {
+   "scene": "drop",
+   "text": "Step four. Expect the price to drop on the ex-date. The S E C's investor site says that with a significant dividend, the price may fall by that amount.",
+   "chapter": "Step 4: Expect a price drop",
+   "step": 4
+  },
+  {
+   "scene": "drop",
+   "text": "These four dividends were half a percent to two thirds of a percent of the price. Yet on its ex-date, Johnson and Johnson closed up two point four percent."
+  },
+  {
+   "scene": "drop",
+   "text": "Coca-Cola, Exxon and Procter and Gamble each closed down about two percent. Other news moved these prices more than the dividend did."
+  },
+  {
+   "scene": "drop",
+   "text": "So buying just before the ex-date is not a shortcut. The price may fall by the amount paid out, and the dividend can be taxed."
+  },
+  {
+   "scene": "pay",
+   "text": "Step five. Expect the cash later. The payment date can be weeks after the ex-date.",
+   "chapter": "Step 5: The cash comes later",
+   "step": 5
+  },
+  {
+   "scene": "pay",
+   "text": "Altria pays fourteen days after its ex-date. Coca-Cola and Johnson and Johnson also paid after fourteen days, Exxon and Procter and Gamble after twenty-four. Pfizer's next one takes forty-two."
+  },
+  {
+   "scene": "pay",
+   "text": "If a hundred Altria shares are yours before the ex-date, that's one hundred and eleven dollars before taxes, paid on January eleventh."
+  },
+  {
+   "scene": "check",
+   "text": "Step six. Check the calendar before you trade. Each company sets its own dates, and they can change.",
+   "chapter": "Step 6: Check the calendar first",
+   "step": 6
+  },
+  {
+   "scene": "check",
+   "text": "From December twenty-eighth to January thirty-first, four of these eight stocks go ex-dividend: Altria, Verizon, AT&T and Pfizer.",
+   "say": "From December twenty-eighth to January thirty-first, four of these eight stocks go ex-dividend: Altria, Verizon, A T and T, and Pfizer."
+  },
+  {
+   "scene": "check",
+   "text": "The other four have no ex-date in that window in this data, as of December twenty-sixth."
+  },
+  {
+   "scene": "end",
+   "text": "To see the ex-dates and payment dates for your own stocks, open the ValuEdge dividend calendar. The link is in the description.",
+   "chapter": "Check your own stocks"
+  },
+  {
+   "scene": "end",
+   "text": "This is research, not advice. Dividend dates can change, and a company can cut its dividend."
+  }
+ ],
+ "description": "What is an ex-dividend date, and when do you have to buy a stock to get the dividend? Ex-dividend date vs record date vs payment date, with real dates from ValuEdge (valuedge.app).\nSee the ex-dividend and payment dates for your own stocks: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Find the four dates: declaration, ex-dividend, record and payment.\n2. Buy before the ex-date, not on it. If you buy on the ex-dividend date or later, the seller gets the next dividend.\n3. Know why the ex-date and the record date match: since 28 May 2024, U.S. stock trades settle one business day after the trade (T+1), so the ex-date is usually the record date. Exception: for a dividend of 25% or more of the stock's value, the ex-date is one business day after the payment date.\n4. Expect the price to drop: with a significant dividend, the price may fall by that amount on the ex-date. Other news can move it more.\n5. Expect the cash later: the payment date can be weeks after the ex-date.\n6. Check the calendar before you trade. Companies set the dates, and they can change.\n\nPrompts used\n\"Show Altria's next dividend: amount, declaration, ex-dividend, record and payment dates.\"\n\"For each stock, compare the dividend with its close-to-close move on the ex-dividend date.\"\n\"Which of MO, VZ, T, PFE, KO, JNJ, PG and XOM go ex-dividend from 28 Dec 2026 to 31 Jan 2027?\"\n\nData shown (ValuEdge Dividend Tracker connector, FMP dividend data; split-adjusted daily closes from ValuEdge; retrieved 26 Dec 2026)\nAltria (MO): $1.11 a share, declared 16 Dec 2026, ex-dividend and record date Mon 28 Dec 2026, payable 11 Jan 2027. NYSE was closed on Fri 25 Dec 2026 (early close 1:00 p.m. ET on Thu 24 Dec), so Thu 24 Dec was the last trading day before the ex-date. 100 shares x $1.11 = $111 before taxes.\nEx-dividend day, close vs the previous close: Johnson & Johnson 24 Nov 2026 +2.4% ($270.05 to $276.46; dividend $1.34, 0.5% of the price). Coca-Cola 1 Dec 2026 -2.0% ($95.94 to $93.98; dividend $0.53, 0.6%). Exxon Mobil 16 Nov 2026 -2.1% ($170.59 to $166.98; dividend $1.07, 0.6%). Procter & Gamble 23 Oct 2026 -2.1% ($164.50 to $161.02; dividend $1.0885, 0.7%).\nDays from ex-date to payment: Altria 14, Coca-Cola 14 (paid 15 Dec), Johnson & Johnson 14 (paid 8 Dec), Exxon Mobil 24 (paid 10 Dec), Procter & Gamble 24 (paid 16 Nov), Pfizer 42 (ex 22 Jan 2027, payable 5 Mar 2027).\nEx-dividend dates from 28 Dec 2026 to 31 Jan 2027 among MO, VZ, T, PFE, KO, JNJ, PG, XOM: Altria 28 Dec ($1.11), Verizon 8 Jan 2027 ($0.7075), AT&T 11 Jan 2027 ($0.2775), Pfizer 22 Jan 2027 ($0.43). None for KO, JNJ, PG or XOM in that window as of 26 Dec 2026. Future dates can change.\n\nPlans checked 26 Dec 2026: the ValuEdge dividend calendar page says the Free plan includes the dividend calendar, no card required; valuedge.app/pricing lists Free at $0.\n\nSources\nInvestor.gov, Ex-Dividend Dates: When Are You Entitled to Stock and Cash Dividends: https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and\nDTCC, T+1 Dividend Processing FAQ: https://www.dtcc.com/-/media/Files/PDFs/T2/T1-Dividend-Processing-FAQ.pdf\nNYSE holidays and trading hours: https://www.nyse.com/markets/hours-calendars\n\nDisclosure: ValuEdge makes this video and the dividend calendar shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Dividend dates can change, and dividends can be cut.\n\n#Dividends #DividendInvesting #StockMarket",
+ "facts": [
+  {
+   "claim": "Buying on or after the ex-dividend date means you do not receive the next dividend (the seller does); the ex-date is usually set as the record date; with a significant dividend the price may fall by that amount on the ex-date; for dividends of 25% or more of the stock's value the ex-date is deferred until one business day after the dividend is paid.",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and (WebFetch 2026-12-26, stored copy 2026-12-25 03:41 UTC)"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "U.S. moved to T+1 settlement on 28 May 2024; under T+1 the ex-date is the same day as the record date.",
+   "sources": [
+    "https://www.dtcc.com/-/media/Files/PDFs/T2/T1-Dividend-Processing-FAQ.pdf (WebFetch 2026-12-26)"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "NYSE 2026: closed Friday 25 Dec (Christmas); early close 1:00 p.m. ET Thursday 24 Dec. ValuEdge price history has no 25 Dec row and a 24 Dec row.",
+   "sources": [
+    "https://www.nyse.com/markets/hours-calendars (WebFetch 2026-12-26, stored copy 2026-12-25 23:36 UTC)",
+    "ValuEdge get_historical_stock_prices 3M JNJ/KO/XOM/PG (split-adjusted, FMP EOD, data_as_of 2026-12-24), retrieved 2026-12-26T02:59Z"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "Altria (MO): $1.11, declared 2026-12-16, ex and record 2026-12-28 (Monday), payable 2027-01-11; prior payment $1.11 (ex 2026-09-15); yield TTM 5.54%, payout TTM 87.7% (metrics as of 2026-12-23).",
+   "sources": [
+    "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)",
+    "ValuEdge Dividend Tracker get_stock_dividend_data MO, retrieved 2026-12-26T03:10:48Z"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "Ex-day close vs previous close: JNJ 24 Nov 270.05->276.46 (+2.37%, div 1.34 = 0.496%); KO 1 Dec 95.94->93.98 (-2.04%, div 0.53 = 0.552%); XOM 16 Nov 170.59->166.98 (-2.12%, div 1.07 = 0.627%); PG 23 Oct 164.50->161.02 (-2.12%, div 1.0885 = 0.662%).",
+   "sources": [
+    "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)",
+    "ValuEdge get_historical_stock_prices 3M JNJ/KO/XOM/PG (split-adjusted, FMP EOD, data_as_of 2026-12-24), retrieved 2026-12-26T02:59Z",
+    "seo/data/ex-dividend-2026-12-26.json (rebuilt by seo/data/ex-dividend-2026-12-26.py from seo/data/ex-dividend-2026-12-26-inputs.json)"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "Days from ex-date to payment: MO 14, KO 14, JNJ 14, XOM 24, PG 24, PFE 42 (ex 2027-01-22, pay 2027-03-05); 100 MO shares x $1.11 = $111 gross (modeled annual $444).",
+   "sources": [
+    "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)",
+    "ValuEdge Dividend Tracker calculate_dividend_income 100 x 1.11 USD, retrieved 2026-12-26T03:10:47Z",
+    "seo/data/ex-dividend-2026-12-26.json"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "Ex-dates 28 Dec 2026-31 Jan 2027 among the 8 tickers: MO 28 Dec $1.11, VZ 8 Jan $0.7075, T 11 Jan $0.2775, PFE 22 Jan $0.43; none for KO, JNJ, PG, XOM in that window in this data.",
+   "sources": [
+    "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "claim": "ValuEdge dividend calendar page: ex-dividend, payment, declaration and record dates; 'Free plan includes the dividend calendar. No card required.' Pricing: Free $0, shared stock research 3 uses per 7 days.",
+   "sources": [
+    "https://valuedge.app/features/dividend-calendar (WebFetch 2026-12-26)",
+    "https://valuedge.app/pricing (WebFetch 2026-12-26, stored copy 2026-12-25 16:33 UTC)"
+   ],
+   "checked": "2026-12-26"
+  }
+ ],
+ "research": {
+  "date": "2026-12-26",
+  "volumes": "NOT AVAILABLE - Ahrefs not on plan ('Insufficient plan' on keywords-explorer in the 22 and 23 Dec 2026 runs); not retried. No volume or difficulty figures are claimed.",
+  "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+  "demand_evidence_serp_2026-12-26": {
+   "'what is an ex-dividend date explained when do you need to buy a stock to get the dividend'": [
+    "investor.gov (3 glossary pages), sec.gov answers/dividen.htm, Wikipedia 'Ex-dividend date'",
+    "sofi.com 'Ex-Dividend Dates Explained', fool.com, nasdaq.com, investing.com academy, seekingalpha.com, smartasset.com, kiplinger.com 'Dividend Dates: A Beginner's Guide', foxbusiness.com, morningstar.co.uk"
+   ],
+   "'ex dividend date vs record date vs payment date youtube'": [
+    "nasdaq.com 'Ex-Dividend Date vs. Record Date: What's the Difference', schwab.com 'Dividend dates explained', smartasset.com 'ex-dividend date vs record date', upstox.com, wallstreetmojo.com"
+   ],
+   "'investor.gov ex-dividend date T+1 settlement record date'": [
+    "DTCC T+1 Dividend Processing FAQ, nasdaqtrader.com notice (17 May 2024), nyse.com ex-date dividends, interactivebrokers.com FAQ, SoFi support"
+   ]
+  },
+  "why_this_topic": "Evergreen definition query with a very deep SERP led by the SEC (investor.gov, sec.gov) and big brokers/publishers (Schwab, Fool, Nasdaq, Kiplinger, SoFi). ValuEdge has a dividend calendar page (Free plan) and a Dividend Tracker connector that returned live ex/record/payment dates, so the demo and CTA match the query. A live example fell on the publish date: Altria's ex-date Mon 28 Dec after the Christmas holiday, last trading day Thu 24 Dec.",
+  "serp_gap": "Top pages explain the rule with hypothetical dates or pre-T+1 timing; none shows one live dividend with its dated calendar around a market holiday, measures the expected drop against real ex-day moves (J&J closed up 2.4% on its ex-date despite a 0.5% dividend), or times ex-date to payment across real stocks (14 to 42 days).",
+  "cannibalization": "Closest library entry: 2026-12-20 'how to tell if a dividend is safe' (payout ratio, FCF coverage, cuts): different intent (sustainability vs timing/eligibility). No entry targets ex-dividend, record or payment dates. No Short in the last 15 posted.json entries covers dividend dates.",
+  "candidates_scored": [
+   "what is an ex-dividend date (chosen: deep SEC/broker SERP, live connector data, Free-plan destination verified, no overlap)",
+   "what is free cash flow yield (deep SERP; Financial Data connector not tested this run, and the 12-20/12-21 videos already used FCF)",
+   "how to track insider buying (deep SERP; ValuEdge Form 4 snapshot was stale on 12-24)",
+   "dividend capture strategy (demand visible, but borders on trading advice; folded into step 4 as a factual caution)"
+  ],
+  "competitor_urls": [
+   "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+   "https://www.schwab.com/learn/story/dividend-dates-explained",
+   "https://www.nasdaq.com/articles/ex-dividend-date-vs.-record-date:-whats-the-difference",
+   "https://www.fool.com/knowledge-center/what-is-a-stocks-ex-dividend-date.aspx"
+  ]
+ }
+}

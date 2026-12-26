@@ -1,0 +1,53 @@
+Before you buy a stock for its dividend, check one date: buy Altria on December 28 and you miss its $1.11. Why?
+
+I pulled the dates with valuedge dot app, the tool we make, and I'd start there. Here's what an ex-dividend date is, and when you have to buy.
+
+The short answer: the ex-dividend date is the first day a stock trades without its next dividend. To get that dividend, buy before the ex-date, by the close of the last trading day before it.
+
+In the U.S., the ex-date is usually the same day as the record date. Check the dates for any stock in a dividend calendar like ValuEdge.
+
+Step one. Find the four dates. A company declares a dividend, sets an ex-dividend date and a record date, and pays it later.
+
+For Altria, the dividend was declared on December sixteenth. The ex-dividend date and the record date are both December twenty-eighth. The payment date is January eleventh, twenty twenty-seven.
+
+The amount is one dollar and eleven cents a share.
+
+Step two. Buy before the ex-date, not on it. If you buy on the ex-date or later, the seller gets the dividend.
+
+Altria's ex-date is Monday, December twenty-eighth. The market was closed on Christmas Day, so the last trading day before it was Thursday, December twenty-fourth.
+
+A buy that Thursday puts you on the books by the record date. A buy on Monday leaves the dividend with the seller.
+
+Step three. Know why the ex-date and the record date now fall on the same day.
+
+Since May twenty-eighth, twenty twenty-four, U.S. stock trades settle one business day after the trade. So a buy on the day before the ex-date settles on the record date.
+
+That's why the ex-date is usually the record date. One exception: for a dividend of twenty-five percent or more of the stock's value, the ex-date comes after the payment.
+
+You can look these dates up in seconds. Open the dividend calendar on ValuEdge, enter your tickers, and check the ex-date and the payment date before you trade.
+
+The free plan includes the dividend calendar, no card required. The link is in the description.
+
+Step four. Expect the price to drop on the ex-date. The S E C's investor site says that with a significant dividend, the price may fall by that amount.
+
+These four dividends were half a percent to two thirds of a percent of the price. Yet on its ex-date, Johnson and Johnson closed up two point four percent.
+
+Coca-Cola, Exxon and Procter and Gamble each closed down about two percent. Other news moved these prices more than the dividend did.
+
+So buying just before the ex-date is not a shortcut. The price may fall by the amount paid out, and the dividend can be taxed.
+
+Step five. Expect the cash later. The payment date can be weeks after the ex-date.
+
+Altria pays fourteen days after its ex-date. Coca-Cola and Johnson and Johnson also paid after fourteen days, Exxon and Procter and Gamble after twenty-four. Pfizer's next one takes forty-two.
+
+If a hundred Altria shares are yours before the ex-date, that's one hundred and eleven dollars before taxes, paid on January eleventh.
+
+Step six. Check the calendar before you trade. Each company sets its own dates, and they can change.
+
+From December twenty-eighth to January thirty-first, four of these eight stocks go ex-dividend: Altria, Verizon, AT&T and Pfizer.
+
+The other four have no ex-date in that window in this data, as of December twenty-sixth.
+
+To see the ex-dates and payment dates for your own stocks, open the ValuEdge dividend calendar. The link is in the description.
+
+This is research, not advice. Dividend dates can change, and a company can cut its dividend.

@@ -1,0 +1,460 @@
+1
+00:00:01,150 --> 00:00:04,237
+Before you buy a stock for its dividend,
+
+2
+00:00:04,097 --> 00:00:05,387
+check one date:
+
+3
+00:00:05,247 --> 00:00:07,256
+buy Altria on December 28
+
+4
+00:00:07,116 --> 00:00:08,981
+and you miss its $1.11.
+
+5
+00:00:08,841 --> 00:00:11,038
+Why? I pulled the dates
+
+6
+00:00:10,898 --> 00:00:12,342
+with valuedge dot app,
+
+7
+00:00:12,202 --> 00:00:13,362
+the tool we make,
+
+8
+00:00:13,222 --> 00:00:14,553
+and I'd start there.
+
+9
+00:00:14,413 --> 00:00:16,594
+Here's what an ex-dividend date is,
+
+10
+00:00:16,454 --> 00:00:18,108
+and when you have to buy.
+
+11
+00:00:18,348 --> 00:00:19,592
+The short answer:
+
+12
+00:00:19,452 --> 00:00:21,922
+the ex-dividend date is the first day
+
+13
+00:00:21,782 --> 00:00:24,498
+a stock trades without its next dividend.
+
+14
+00:00:24,358 --> 00:00:25,847
+To get that dividend,
+
+15
+00:00:25,707 --> 00:00:27,319
+buy before the ex-date,
+
+16
+00:00:27,179 --> 00:00:28,546
+by the close of the
+
+17
+00:00:28,406 --> 00:00:30,303
+last trading day before it.
+
+18
+00:00:30,543 --> 00:00:31,521
+In the U.S.,
+
+19
+00:00:31,381 --> 00:00:33,584
+the ex-date is usually the same
+
+20
+00:00:33,444 --> 00:00:35,131
+day as the record date.
+
+21
+00:00:34,991 --> 00:00:37,065
+Check the dates for any stock
+
+22
+00:00:36,925 --> 00:00:39,555
+in a dividend calendar like ValuEdge.
+
+23
+00:00:39,795 --> 00:00:41,843
+Step one. Find the four dates.
+
+24
+00:00:41,703 --> 00:00:43,751
+A company declares a dividend,
+
+25
+00:00:43,611 --> 00:00:46,460
+sets an ex-dividend date and a record date,
+
+26
+00:00:46,320 --> 00:00:48,787
+and pays it later. For Altria,
+
+27
+00:00:48,647 --> 00:00:51,798
+the dividend was declared on December sixteenth.
+
+28
+00:00:51,658 --> 00:00:54,011
+The ex-dividend date and the record
+
+29
+00:00:53,871 --> 00:00:56,346
+date are both December twenty-eighth.
+
+30
+00:00:56,206 --> 00:01:00,012
+The payment date is January eleventh, twenty twenty-seven.
+
+31
+00:01:00,252 --> 00:01:01,821
+The amount is one dollar
+
+32
+00:01:01,681 --> 00:01:03,347
+and eleven cents a share.
+
+33
+00:01:03,587 --> 00:01:05,738
+Step two. Buy before the ex-date,
+
+34
+00:01:05,598 --> 00:01:06,389
+not on it.
+
+35
+00:01:06,249 --> 00:01:08,518
+If you buy on the ex-date or later,
+
+36
+00:01:08,378 --> 00:01:10,333
+the seller gets the dividend.
+
+37
+00:01:10,573 --> 00:01:13,817
+Altria's ex-date is Monday, December twenty-eighth.
+
+38
+00:01:13,677 --> 00:01:16,206
+The market was closed on Christmas Day,
+
+39
+00:01:16,066 --> 00:01:17,639
+so the last trading day
+
+40
+00:01:17,499 --> 00:01:19,071
+before it was Thursday,
+
+41
+00:01:18,931 --> 00:01:20,544
+December twenty-fourth.
+
+42
+00:01:20,784 --> 00:01:22,691
+A buy that Thursday puts you on
+
+43
+00:01:22,551 --> 00:01:24,347
+the books by the record date.
+
+44
+00:01:24,207 --> 00:01:25,617
+A buy on Monday leaves
+
+45
+00:01:25,477 --> 00:01:27,313
+the dividend with the seller.
+
+46
+00:01:27,553 --> 00:01:28,372
+Step three.
+
+47
+00:01:28,232 --> 00:01:30,410
+Know why the ex-date and the record
+
+48
+00:01:30,270 --> 00:01:32,205
+date now fall on the same day.
+
+49
+00:01:32,445 --> 00:01:35,501
+Since May twenty-eighth, twenty twenty-four, U.S.
+
+50
+00:01:35,361 --> 00:01:37,425
+stock trades settle one business
+
+51
+00:01:37,285 --> 00:01:38,650
+day after the trade.
+
+52
+00:01:38,510 --> 00:01:40,225
+So a buy on the day before
+
+53
+00:01:40,085 --> 00:01:42,597
+the ex-date settles on the record date.
+
+54
+00:01:42,837 --> 00:01:44,524
+That's why the ex-date is
+
+55
+00:01:44,384 --> 00:01:46,011
+usually the record date.
+
+56
+00:01:45,871 --> 00:01:46,903
+One exception:
+
+57
+00:01:46,763 --> 00:01:49,163
+for a dividend of twenty-five percent
+
+58
+00:01:49,023 --> 00:01:50,948
+or more of the stock's value,
+
+59
+00:01:50,808 --> 00:01:53,189
+the ex-date comes after the payment.
+
+60
+00:01:53,429 --> 00:01:55,919
+You can look these dates up in seconds.
+
+61
+00:01:55,779 --> 00:01:58,270
+Open the dividend calendar on ValuEdge,
+
+62
+00:01:58,130 --> 00:01:59,445
+enter your tickers,
+
+63
+00:01:59,305 --> 00:02:01,208
+and check the ex-date and the
+
+64
+00:02:01,068 --> 00:02:03,070
+payment date before you trade.
+
+65
+00:02:03,310 --> 00:02:06,152
+The free plan includes the dividend calendar,
+
+66
+00:02:06,012 --> 00:02:07,210
+no card required.
+
+67
+00:02:07,070 --> 00:02:10,209
+The link is in the description. Step four.
+
+68
+00:02:10,069 --> 00:02:12,818
+Expect the price to drop on the ex-date.
+
+69
+00:02:12,678 --> 00:02:14,472
+The S E C's investor site
+
+70
+00:02:14,332 --> 00:02:16,953
+says that with a significant dividend,
+
+71
+00:02:16,813 --> 00:02:19,219
+the price may fall by that amount.
+
+72
+00:02:19,459 --> 00:02:22,141
+These four dividends were half a percent to
+
+73
+00:02:22,001 --> 00:02:24,336
+two thirds of a percent of the price.
+
+74
+00:02:24,196 --> 00:02:25,491
+Yet on its ex-date,
+
+75
+00:02:25,351 --> 00:02:27,224
+Johnson and Johnson closed up
+
+76
+00:02:27,084 --> 00:02:28,650
+two point four percent.
+
+77
+00:02:28,890 --> 00:02:29,718
+Coca-Cola,
+
+78
+00:02:29,578 --> 00:02:31,846
+Exxon and Procter and Gamble each
+
+79
+00:02:31,706 --> 00:02:33,785
+closed down about two percent.
+
+80
+00:02:33,645 --> 00:02:35,662
+Other news moved these prices
+
+81
+00:02:35,522 --> 00:02:37,454
+more than the dividend did.
+
+82
+00:02:37,694 --> 00:02:39,369
+So buying just before the
+
+83
+00:02:39,229 --> 00:02:40,963
+ex-date is not a shortcut.
+
+84
+00:02:40,823 --> 00:02:42,262
+The price may fall by
+
+85
+00:02:42,122 --> 00:02:43,501
+the amount paid out,
+
+86
+00:02:43,361 --> 00:02:46,407
+and the dividend can be taxed. Step five.
+
+87
+00:02:46,267 --> 00:02:47,779
+Expect the cash later.
+
+88
+00:02:47,639 --> 00:02:49,210
+The payment date can be
+
+89
+00:02:49,070 --> 00:02:50,741
+weeks after the ex-date.
+
+90
+00:02:50,981 --> 00:02:54,139
+Altria pays fourteen days after its ex-date.
+
+91
+00:02:53,999 --> 00:02:56,418
+Coca-Cola and Johnson and Johnson
+
+92
+00:02:56,278 --> 00:02:58,497
+also paid after fourteen days,
+
+93
+00:02:58,357 --> 00:03:01,715
+Exxon and Procter and Gamble after twenty-four.
+
+94
+00:03:01,575 --> 00:03:04,102
+Pfizer's next one takes forty-two.
+
+95
+00:03:04,342 --> 00:03:06,121
+If a hundred Altria shares
+
+96
+00:03:05,981 --> 00:03:07,943
+are yours before the ex-date,
+
+97
+00:03:07,803 --> 00:03:11,100
+that's one hundred and eleven dollars before taxes,
+
+98
+00:03:10,960 --> 00:03:13,676
+paid on January eleventh. Step six.
+
+99
+00:03:13,536 --> 00:03:15,812
+Check the calendar before you trade.
+
+100
+00:03:15,672 --> 00:03:17,718
+Each company sets its own dates,
+
+101
+00:03:17,578 --> 00:03:18,970
+and they can change.
+
+102
+00:03:19,210 --> 00:03:22,924
+From December twenty-eighth to January thirty-first,
+
+103
+00:03:22,784 --> 00:03:24,745
+four of these eight stocks
+
+104
+00:03:24,605 --> 00:03:26,970
+go ex-dividend: Altria, Verizon,
+
+105
+00:03:26,830 --> 00:03:28,157
+AT&T and Pfizer.
+
+106
+00:03:28,397 --> 00:03:30,228
+The other four have no ex-date
+
+107
+00:03:30,088 --> 00:03:31,810
+in that window in this data,
+
+108
+00:03:31,670 --> 00:03:33,432
+as of December twenty-sixth.
+
+109
+00:03:33,672 --> 00:03:35,743
+To see the ex-dates and payment
+
+110
+00:03:35,603 --> 00:03:37,373
+dates for your own stocks,
+
+111
+00:03:37,233 --> 00:03:39,606
+open the ValuEdge dividend calendar.
+
+112
+00:03:39,466 --> 00:03:41,577
+The link is in the description.
+
+113
+00:03:41,817 --> 00:03:43,870
+This is research, not advice.
+
+114
+00:03:43,730 --> 00:03:45,592
+Dividend dates can change,
+
+115
+00:03:45,452 --> 00:03:47,928
+and a company can cut its dividend.
+

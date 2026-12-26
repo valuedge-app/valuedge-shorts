@@ -1670,7 +1670,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=fWfEriGJOTc",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-26",
+     "note": "checkpoint window (slot 2026-12-20 + 7d = 12-27, +-2 days); Buffer metricsUpdatedAt 2026-12-26T00:51:13Z, about 5.7 days after the slot",
+     "buffer_youtube": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE - not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE - analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-26: latest refresh attempt 2026-12-25T05:21Z GSC FAILED (connector HTTP 429), GA4 FAILED (tunnel-client HTTP 404), Supabase SUCCESS (aggregate only); last-good GSC/GA4 datasets STALE (>72 h); no utm_content row for this slug",
+     "ahrefs_gsc": "DATA_UNAVAILABLE - Ahrefs not on plan (Insufficient plan, 22-23 Dec 2026; not retried)",
+     "ai_citations": "DATA_UNAVAILABLE - not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=fWfEriGJOTc",
+     "lesson": "1 Buffer-reported view after ~5.7 days, at the low end of the definition/how-to videos (0-2). No search or signup data, so no cluster change."
+    },
     "d30": null,
     "d90": null
    }
@@ -1781,7 +1796,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=Fl8nAsAYKOo",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-26",
+     "note": "checkpoint window (slot 2026-12-21 + 7d = 12-28, +-2 days); Buffer metricsUpdatedAt 2026-12-26T00:51:13Z, about 4.6 days after the slot",
+     "buffer_youtube": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE - not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE - analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-26: latest refresh attempt 2026-12-25T05:21Z GSC FAILED (connector HTTP 429), GA4 FAILED (tunnel-client HTTP 404), Supabase SUCCESS (aggregate only); last-good GSC/GA4 datasets STALE (>72 h); no utm_content row for this slug",
+     "ahrefs_gsc": "DATA_UNAVAILABLE - Ahrefs not on plan (Insufficient plan, 22-23 Dec 2026; not retried)",
+     "ai_citations": "DATA_UNAVAILABLE - not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=Fl8nAsAYKOo",
+     "lesson": "1 Buffer-reported view after ~4.6 days, same as the dividend video. No search or signup data."
+    },
     "d30": null,
     "d90": null
    },
@@ -1909,7 +1939,7 @@
     "d30": null,
     "d90": null
    },
-   "notes": "engine.js/film-ledger.css fix this run: chart legend (legend: true) now draws the series-1 label and both legend lines in ledger colours (the series-1 label was near-white on the white sheet). Only affects charts with legend in the ledger look. ValuEdge technical screen (sma50Vs200State crossed_above) returned data_source_unavailable 3 times, so no live golden-cross list was shown. git push reported the repo moved to valuedge-app/valuedge-shorts; the kkfir13 raw URL still serves the file (HTTP 200). 2026-12-23 run: Buffer get_post shows this post as status 'draft' (updatedAt 2026-12-22T07:10:40Z, dueAt 12-22 13:00 passed, never sent, error null). It was moved to draft 4 seconds before the account owner created a separate YouTube post ('Find Stocks by Chart Pattern in Claude', sent 12-22 16:01), so it looks like a deliberate owner hold. Not rescheduled by this automation; the raw MP4 is still served on seo-media (HTTP 200, 12,189,147 bytes, checked 2026-12-23). The owner can re-queue it in Buffer."
+   "notes": "engine.js/film-ledger.css fix this run: chart legend (legend: true) now draws the series-1 label and both legend lines in ledger colours (the series-1 label was near-white on the white sheet). Only affects charts with legend in the ledger look. ValuEdge technical screen (sma50Vs200State crossed_above) returned data_source_unavailable 3 times, so no live golden-cross list was shown. git push reported the repo moved to valuedge-app/valuedge-shorts; the kkfir13 raw URL still serves the file (HTTP 200). 2026-12-23 run: Buffer get_post shows this post as status 'draft' (updatedAt 2026-12-22T07:10:40Z, dueAt 12-22 13:00 passed, never sent, error null). It was moved to draft 4 seconds before the account owner created a separate YouTube post ('Find Stocks by Chart Pattern in Claude', sent 12-22 16:01), so it looks like a deliberate owner hold. Not rescheduled by this automation; the raw MP4 is still served on seo-media (HTTP 200, 12,189,147 bytes, checked 2026-12-23). The owner can re-queue it in Buffer. 2026-12-26 run: still status 'draft' in Buffer; left untouched."
   },
   {
    "date": "2026-12-23",
@@ -2126,8 +2156,8 @@
    "slot": "2026-12-24T18:00:00+02:00",
    "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-24 05:28 Asia/Jerusalem; previous upload 2026-12-23 17:02 (P/E video)",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-24/2026-12-24-how-to-use-bollinger-bands.mp4",
-   "status": "scheduled",
-   "youtube_url": null,
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=ZKASsjq0t2w",
    "metrics": {
     "d7": null,
     "d30": null,
@@ -2154,7 +2184,130 @@
     },
     "manual": "Every on-screen number rebuilt by seo/data/bollinger-2026-12-24.py from the saved ValuEdge closes; the 23 Dec bands of KO and NVDA match the ValuEdge Technical Analysis connector's bollinger20 to 4 decimals, and SMA50 matches it for every checked date whose window starts 25 Sep or later. Squeeze percentiles (KO 33, NVDA 78) and the RSI 30 crossings (15/16 Dec) are from the connector. Contact sheet, thumbnail frame, stills and two frames of the final MP4 reviewed; band label overlap fixed before the full build. Transcript read against the slides. Answer starts at 18.4 s. Human ear-check of voice and music still recommended."
    },
-   "notes": "Data caveat: ValuEdge's 1Y price history and its Technical Analysis series use different adjustment bases before about 25 Sep 2026 (KO SMA50 sums differ by up to 10.6 in Aug-Sep, NVDA by up to 4.2), so the video only uses 20-day windows inside 25 Sep-23 Dec 2026 (bands dated 22 Oct onward). Financial Data, Dividend Tracker, Investing Research and the Hebrew ValuEdge connector returned 'veFeedback is not defined' on every call this run (quotes, history and technicals on other servers worked). engine.js/make_explainer.py: chart scenes accept band_keys [upper, lower] for a shaded band with optional band_label/band_label_low (new this run; film-ledger.css .bb* styles). The ValuEdge Form 4 snapshot (Congress & Insider connector) covers only filings of 30 Nov-1 Dec 2026 and is marked stale."
+   "notes": "Data caveat: ValuEdge's 1Y price history and its Technical Analysis series use different adjustment bases before about 25 Sep 2026 (KO SMA50 sums differ by up to 10.6 in Aug-Sep, NVDA by up to 4.2), so the video only uses 20-day windows inside 25 Sep-23 Dec 2026 (bands dated 22 Oct onward). Financial Data, Dividend Tracker, Investing Research and the Hebrew ValuEdge connector returned 'veFeedback is not defined' on every call this run (quotes, history and technicals on other servers worked). engine.js/make_explainer.py: chart scenes accept band_keys [upper, lower] for a shaded band with optional band_label/band_label_low (new this run; film-ledger.css .bb* styles). The ValuEdge Form 4 snapshot (Congress & Insider connector) covers only filings of 30 Nov-1 Dec 2026 and is marked stale. 2026-12-26 run: Buffer get_post status sent, sentAt 2026-12-24T16:01:42Z, externalLink https://www.youtube.com/watch?v=ZKASsjq0t2w."
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "2026-12-26-ex-dividend-date",
+   "primary_keyword": "what is an ex-dividend date",
+   "secondary_keywords": [
+    "ex-dividend date vs record date",
+    "when do you have to buy a stock to get the dividend",
+    "ex dividend date explained",
+    "record date vs payment date",
+    "stock price drop on ex-dividend date"
+   ],
+   "intent": "informational / definition and timing rule (when to own a stock to receive a dividend), with tool sub-intent (look up ex-dividend dates in a dividend calendar)",
+   "cluster": "Dividends",
+   "title": "What Is an Ex-Dividend Date? When to Buy to Get the Dividend",
+   "example_ticker": "MO, KO, JNJ, XOM, PG, PFE, VZ, T (examples only)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/features/dividend-calendar",
+   "utm_link": "https://valuedge.app/features/dividend-calendar?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-26-ex-dividend-date",
+   "destination_verified": true,
+   "destination_note": "2026-12-26: WebFetch of https://valuedge.app/features/dividend-calendar (URL returned by an extended WebSearch) loaded title 'Dividend Calendar - Ex-Date & Income Tracker | ValuEdge', H1 'Dividend Calendar Tool for Stocks & ETFs'; ex-dividend, payment, declaration and record dates and per-share payouts; 'Free plan includes the dividend calendar. No card required.' (its button leads to sign-in). Pricing (WebFetch, stored copy 2026-12-25 16:33 UTC): Free $0, shared stock research 3 uses per 7 days. Direct WebFetch of /connect, /pricing (first try) and /features/dividend-safety returned PROVENANCE_REQUIRED and the shell is blocked from valuedge.app (proxy 403). Raw MP4: HTTP 200, 12,583,024 bytes (matches file).",
+   "research": {
+    "date": "2026-12-26",
+    "volumes": "NOT AVAILABLE - Ahrefs not on plan ('Insufficient plan' on keywords-explorer in the 22 and 23 Dec 2026 runs); not retried. No volume or difficulty figures are claimed.",
+    "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles.",
+    "demand_evidence_serp_2026-12-26": {
+     "'what is an ex-dividend date explained when do you need to buy a stock to get the dividend'": [
+      "investor.gov (3 glossary pages), sec.gov answers/dividen.htm, Wikipedia 'Ex-dividend date'",
+      "sofi.com 'Ex-Dividend Dates Explained', fool.com, nasdaq.com, investing.com academy, seekingalpha.com, smartasset.com, kiplinger.com 'Dividend Dates: A Beginner's Guide', foxbusiness.com, morningstar.co.uk"
+     ],
+     "'ex dividend date vs record date vs payment date youtube'": [
+      "nasdaq.com 'Ex-Dividend Date vs. Record Date: What's the Difference', schwab.com 'Dividend dates explained', smartasset.com 'ex-dividend date vs record date', upstox.com, wallstreetmojo.com"
+     ],
+     "'investor.gov ex-dividend date T+1 settlement record date'": [
+      "DTCC T+1 Dividend Processing FAQ, nasdaqtrader.com notice (17 May 2024), nyse.com ex-date dividends, interactivebrokers.com FAQ, SoFi support"
+     ]
+    },
+    "why_this_topic": "Evergreen definition query with a very deep SERP led by the SEC (investor.gov, sec.gov) and big brokers/publishers (Schwab, Fool, Nasdaq, Kiplinger, SoFi). ValuEdge has a dividend calendar page (Free plan) and a Dividend Tracker connector that returned live ex/record/payment dates, so the demo and CTA match the query. A live example fell on the publish date: Altria's ex-date Mon 28 Dec after the Christmas holiday, last trading day Thu 24 Dec.",
+    "serp_gap": "Top pages explain the rule with hypothetical dates or pre-T+1 timing; none shows one live dividend with its dated calendar around a market holiday, measures the expected drop against real ex-day moves (J&J closed up 2.4% on its ex-date despite a 0.5% dividend), or times ex-date to payment across real stocks (14 to 42 days).",
+    "cannibalization": "Closest library entry: 2026-12-20 'how to tell if a dividend is safe' (payout ratio, FCF coverage, cuts): different intent (sustainability vs timing/eligibility). No entry targets ex-dividend, record or payment dates. No Short in the last 15 posted.json entries covers dividend dates.",
+    "candidates_scored": [
+     "what is an ex-dividend date (chosen: deep SEC/broker SERP, live connector data, Free-plan destination verified, no overlap)",
+     "what is free cash flow yield (deep SERP; Financial Data connector not tested this run, and the 12-20/12-21 videos already used FCF)",
+     "how to track insider buying (deep SERP; ValuEdge Form 4 snapshot was stale on 12-24)",
+     "dividend capture strategy (demand visible, but borders on trading advice; folded into step 4 as a factual caution)"
+    ],
+    "competitor_urls": [
+     "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+     "https://www.schwab.com/learn/story/dividend-dates-explained",
+     "https://www.nasdaq.com/articles/ex-dividend-date-vs.-record-date:-whats-the-difference",
+     "https://www.fool.com/knowledge-center/what-is-a-stocks-ex-dividend-date.aspx"
+    ]
+   },
+   "facts_sources": [
+    [
+     "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and (WebFetch 2026-12-26, stored copy 2026-12-25 03:41 UTC)"
+    ],
+    [
+     "https://www.dtcc.com/-/media/Files/PDFs/T2/T1-Dividend-Processing-FAQ.pdf (WebFetch 2026-12-26)"
+    ],
+    [
+     "https://www.nyse.com/markets/hours-calendars (WebFetch 2026-12-26, stored copy 2026-12-25 23:36 UTC)",
+     "ValuEdge get_historical_stock_prices 3M JNJ/KO/XOM/PG (split-adjusted, FMP EOD, data_as_of 2026-12-24), retrieved 2026-12-26T02:59Z"
+    ],
+    [
+     "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)",
+     "ValuEdge Dividend Tracker get_stock_dividend_data MO, retrieved 2026-12-26T03:10:48Z"
+    ],
+    [
+     "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)",
+     "ValuEdge get_historical_stock_prices 3M JNJ/KO/XOM/PG (split-adjusted, FMP EOD, data_as_of 2026-12-24), retrieved 2026-12-26T02:59Z",
+     "seo/data/ex-dividend-2026-12-26.json (rebuilt by seo/data/ex-dividend-2026-12-26.py from seo/data/ex-dividend-2026-12-26-inputs.json)"
+    ],
+    [
+     "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)",
+     "ValuEdge Dividend Tracker calculate_dividend_income 100 x 1.11 USD, retrieved 2026-12-26T03:10:47Z",
+     "seo/data/ex-dividend-2026-12-26.json"
+    ],
+    [
+     "ValuEdge Dividend Tracker get_dividend_calendar KO,PFE,JNJ,T,VZ,MO,PG,XOM 2026-11-01..2027-01-31 axis either, retrieved 2026-12-26T02:54:02Z (FMP dividends)"
+    ],
+    [
+     "https://valuedge.app/features/dividend-calendar (WebFetch 2026-12-26)",
+     "https://valuedge.app/pricing (WebFetch 2026-12-26, stored copy 2026-12-25 16:33 UTC)"
+    ]
+   ],
+   "transcript": "seo/published/2026-12-26-ex-dividend-date/transcript.txt",
+   "thumbnail": "seo/published/2026-12-26-ex-dividend-date/thumbnail.jpg (1280x720; upload by hand in YouTube Studio, Buffer cannot set it)",
+   "qa": {
+    "duration_s": 230.3,
+    "size_mb": 12.6,
+    "resolution": "1920x1080",
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.5,
+    "caption_words": 620,
+    "script_words": 620,
+    "chapters_ok": true,
+    "hook_score": 76,
+    "gate": {
+     "hook": true,
+     "package": true,
+     "queries": true,
+     "answer": true,
+     "sources": true,
+     "cta": true,
+     "humanizer": true,
+     "claims": true,
+     "opening": true
+    },
+    "pass": true
+   },
+   "buffer_post_id": "6b2f34641190b2fe84db4414",
+   "slot": "2026-12-26T08:30:00+02:00",
+   "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-26 04:53 and 05:28 Asia/Jerusalem; previous upload 2026-12-24 18:01 (no YouTube upload on 25 Dec)",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-26/2026-12-26-ex-dividend-date.mp4",
+   "status": "scheduled",
+   "youtube_url": null,
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "notes": "No SEO run recorded for 2026-12-25 (no library entry, no YouTube upload that day). Ex-day price moves are close-to-close on split-adjusted closes (not dividend-adjusted), rebuilt by seo/data/ex-dividend-2026-12-26.py. Google autocomplete WebFetch returned PROVENANCE_REQUIRED; queries are SERP phrasings."
   }
  ]
 }

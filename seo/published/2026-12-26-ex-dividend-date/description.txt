@@ -1,0 +1,43 @@
+What is an ex-dividend date, and when do you have to buy a stock to get the dividend? Ex-dividend date vs record date vs payment date, with real dates from ValuEdge (valuedge.app).
+See the ex-dividend and payment dates for your own stocks: https://valuedge.app/features/dividend-calendar?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-26-ex-dividend-date
+
+Chapters
+0:00 Altria's $1.11 and one date
+0:18 The short answer
+0:39 Step 1: Find the four dates
+1:03 Step 2: Buy before the ex-date
+1:27 Step 3: Why ex-date and record date match
+2:09 Step 4: Expect a price drop
+2:45 Step 5: The cash comes later
+3:12 Step 6: Check the calendar first
+3:33 Check your own stocks
+
+The six steps
+1. Find the four dates: declaration, ex-dividend, record and payment.
+2. Buy before the ex-date, not on it. If you buy on the ex-dividend date or later, the seller gets the next dividend.
+3. Know why the ex-date and the record date match: since 28 May 2024, U.S. stock trades settle one business day after the trade (T+1), so the ex-date is usually the record date. Exception: for a dividend of 25% or more of the stock's value, the ex-date is one business day after the payment date.
+4. Expect the price to drop: with a significant dividend, the price may fall by that amount on the ex-date. Other news can move it more.
+5. Expect the cash later: the payment date can be weeks after the ex-date.
+6. Check the calendar before you trade. Companies set the dates, and they can change.
+
+Prompts used
+"Show Altria's next dividend: amount, declaration, ex-dividend, record and payment dates."
+"For each stock, compare the dividend with its close-to-close move on the ex-dividend date."
+"Which of MO, VZ, T, PFE, KO, JNJ, PG and XOM go ex-dividend from 28 Dec 2026 to 31 Jan 2027?"
+
+Data shown (ValuEdge Dividend Tracker connector, FMP dividend data; split-adjusted daily closes from ValuEdge; retrieved 26 Dec 2026)
+Altria (MO): $1.11 a share, declared 16 Dec 2026, ex-dividend and record date Mon 28 Dec 2026, payable 11 Jan 2027. NYSE was closed on Fri 25 Dec 2026 (early close 1:00 p.m. ET on Thu 24 Dec), so Thu 24 Dec was the last trading day before the ex-date. 100 shares x $1.11 = $111 before taxes.
+Ex-dividend day, close vs the previous close: Johnson & Johnson 24 Nov 2026 +2.4% ($270.05 to $276.46; dividend $1.34, 0.5% of the price). Coca-Cola 1 Dec 2026 -2.0% ($95.94 to $93.98; dividend $0.53, 0.6%). Exxon Mobil 16 Nov 2026 -2.1% ($170.59 to $166.98; dividend $1.07, 0.6%). Procter & Gamble 23 Oct 2026 -2.1% ($164.50 to $161.02; dividend $1.0885, 0.7%).
+Days from ex-date to payment: Altria 14, Coca-Cola 14 (paid 15 Dec), Johnson & Johnson 14 (paid 8 Dec), Exxon Mobil 24 (paid 10 Dec), Procter & Gamble 24 (paid 16 Nov), Pfizer 42 (ex 22 Jan 2027, payable 5 Mar 2027).
+Ex-dividend dates from 28 Dec 2026 to 31 Jan 2027 among MO, VZ, T, PFE, KO, JNJ, PG, XOM: Altria 28 Dec ($1.11), Verizon 8 Jan 2027 ($0.7075), AT&T 11 Jan 2027 ($0.2775), Pfizer 22 Jan 2027 ($0.43). None for KO, JNJ, PG or XOM in that window as of 26 Dec 2026. Future dates can change.
+
+Plans checked 26 Dec 2026: the ValuEdge dividend calendar page says the Free plan includes the dividend calendar, no card required; valuedge.app/pricing lists Free at $0.
+
+Sources
+Investor.gov, Ex-Dividend Dates: When Are You Entitled to Stock and Cash Dividends: https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and
+DTCC, T+1 Dividend Processing FAQ: https://www.dtcc.com/-/media/Files/PDFs/T2/T1-Dividend-Processing-FAQ.pdf
+NYSE holidays and trading hours: https://www.nyse.com/markets/hours-calendars
+
+Disclosure: ValuEdge makes this video and the dividend calendar shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Dividend dates can change, and dividends can be cut.
+
+#Dividends #DividendInvesting #StockMarket
