@@ -6330,5 +6330,73 @@
   "avg_shot_s": 2.07,
   "duration": 55.8,
   "retry": null
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "2026-12-26-0544",
+  "title": "The Breakup That Doubled His Fortune",
+  "yt_title": "The Government Broke Up Standard Oil. Rockefeller Told His Golf Partner to Buy",
+  "story": "Standard Oil breakup: on May 15, 1911 the U.S. Supreme Court upheld the dissolution of Standard Oil into more than thirty companies (34/37/39 by source, narration says 'over thirty'). John D. Rockefeller (1839-1937) owned about a quarter and got a quarter of each piece; he was playing golf with a priest (Father J. P. Lennon) when the news came, asked whether he had any money and told him to buy Standard Oil (Chernow, Titan p. 545). Before trading a financial paper called the new companies' value 'the merest guesswork'; once investors could see the separately listed assets, many shares doubled within a year (Chernow: Standard of New York 260 to 580, Indiana 3,500 to 9,500, Jan-Oct 1912; Wikipedia 'mostly doubled'; History.com 'doubled and tripled'). Walt ('you'), barber, dog, newsboy, auction room and all sets are illustrations; Rockefeller (deceased) shown as a plain cartoon golfer with no invented words; no living person depicted.",
+  "theme": "breakup / sum of the parts: hidden value revealed (Standard Oil 1911)",
+  "theme_kind": "market",
+  "hook": "The government smashed his company into pieces, and his fortune doubled.",
+  "sources": [
+   "https://erenow.org/common/lifeofjohnrockefeller/29.php",
+   "https://www.abajournal.com/magazine/article/may-15-1911-supreme-court-orders-standard-oil-breakup",
+   "https://en.wikipedia.org/wiki/Standard_Oil",
+   "https://www.history.com/articles/10-things-you-may-not-know-about-john-d-rockefeller",
+   "https://magellaninvestmentpartners.com/insights/big-techs-success-incites-a-backlash/",
+   "https://www.aol.com/2013/05/15/the-day-big-oil-was-broken",
+   "https://sylvainsaurel.substack.com/p/in-1911-the-us-courts-forced-the",
+   "https://www.supersummary.com/titan/chapters-25-28-summary"
+  ],
+  "buffer": {
+   "instagram": "6b2f426b20526577bba1527e",
+   "tiktok": "6b2f426c3b7750b7ead55c25 (32.9 s cut, _tt.mp4)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-27T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs has 20 characters left this month; resets 2027-01-17)",
+  "cta": "Would you have sold on that headline? Yes or no.",
+  "sets": [
+   "1911 oil field on dry grass: wooden derricks, red-capped storage tanks; frame-0 camera rush at a giant STANDARD OIL tank built of slabs that a giant wooden gavel smashes apart (title BROKEN UP. TWICE AS RICH.)",
+   "marble courtroom: raised dark bench, marble columns, SUPREME COURT plaque, 1911; close-up gavel slam BROKEN UP!",
+   "sunny small-town 1911 main street: village/clapboard storefronts (GROCER, BARBER with striped pole, NEWS, HATS), EXTRA newsstand, newsboy (Extra! Extra!), barber shaking his head, a droopy ball-built dog; also the DOUBLED! reaction and the end-question shot (Walt points up)",
+   "golf course at golden hour: rolling grass, light-green putting green with a red flag, golf bag, oak and pine trees; Rockefeller strolling with a priest (OWNS 1/4, CALM), finale insert of the ball rolling into the hole on 'Oil.' (PLUNK!, coins)",
+   "book-lined auction room by lamplight (analogy): pedestal with a locked iron-bound trunk, auctioneer in a top hat, bored bidders (One dollar?), lid opens on glowing gold (A fortune!)",
+   "navy metaphor stage: one big tank chopped into 32 small tanks (30+ PIECES), fog with question marks and a giant GUESSWORK newspaper, price tags on every tank (OWN SHARES), shells vanish to show glowing oil, pipelines and rising coins, a green bar chart that doubles"
+  ],
+  "shots": [
+   "oilfield:cut",
+   "golf:whip",
+   "court:dissolve",
+   "court:cut",
+   "street:whip",
+   "street:cut",
+   "stage:whip",
+   "stage:smash",
+   "street:whip",
+   "street:cut",
+   "street:whip",
+   "golf:dissolve",
+   "golf:cut",
+   "auction:whip",
+   "auction:cut",
+   "auction:whip",
+   "auction:cut",
+   "stage:zoom",
+   "stage:cut",
+   "stage:dissolve",
+   "stage:cut",
+   "stage:whip",
+   "stage:cut",
+   "street:smash",
+   "golf:dissolve",
+   "golf:cut",
+   "golf:whip",
+   "street:cut"
+  ],
+  "avg_shot_s": 1.86,
+  "duration": 52.133333
  }
 ]
