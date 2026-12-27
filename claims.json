@@ -18,5 +18,12 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2026-12-27T09:44:00+02:00",
+  "slug": "2026-12-27-0944",
+  "story": "Myth tested: fast-growing economies give better stock returns. Ritter 2005: 16 countries 1900-2002, correlation of real stock returns and per-capita GDP growth -0.37 (later -0.39 for 19 countries 1900-2011); growth goes to new firms/new shares, workers and customers, and is overpaid for",
+  "theme": "market myth vs data: economic growth vs stock returns",
+  "theme_kind": "market"
  }
 ]
