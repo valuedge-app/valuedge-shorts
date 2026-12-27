@@ -1,0 +1,119 @@
+{
+ "slug": "2026-12-27-0544",
+ "title": "The Price Lifted the Split",
+ "film": true,
+ "seed": 57,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Hasty Hal, the viewer 'you', Sal the pizza man, the punch-card operator and every set are invented cartoon illustrations. The four economists are only mentioned, never shown; no living person is depicted; no real company or logo appears.",
+ "hook": "Wall Street cheers when a company slices its stock into smaller pieces.",
+ "tiktok_beats": [
+  0,
+  4,
+  5,
+  6,
+  8,
+  9,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "Wall Street cheers when a company slices its stock into smaller pieces."
+  },
+  {
+   "text": "Imagine you own one share at two hundred dollars. It splits two for one."
+  },
+  {
+   "text": "Now you hold two shares at a hundred. Same total."
+  },
+  {
+   "text": "Yet the news cheers, and small buyers rush in."
+  },
+  {
+   "text": "Your neighbor, Hasty Hal, buys because it finally looks cheap."
+  },
+  {
+   "text": "So do splits make stocks go up?"
+  },
+  {
+   "text": "Economists in Chicago checked nine hundred forty splits, from nineteen twenty-seven to fifty-nine."
+  },
+  {
+   "text": "You see, nobody pays more for a pizza cut into eight slices instead of six."
+  },
+  {
+   "text": "The rise came first, two and a half years of it."
+  },
+  {
+   "text": "Companies split because their price had already climbed."
+  },
+  {
+   "text": "After the split, the extra gains mostly stopped."
+  },
+  {
+   "text": "Hal showed up for the slices after the climb was over.",
+   "twist": true
+  },
+  {
+   "text": "The split never lifted the price. The price lifted the split.",
+   "finale": true
+  },
+  {
+   "text": "Would you buy just because it split?",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A stock split gives holders more shares at a proportionally lower price; total value and claim on earnings are unchanged (pizza cut into eight slices instead of six). The $200 / two-for-one example is illustrative.",
+   "sources": [
+    "https://news.nd.edu/news/the-pros-and-cons-of-doing-the-splits/",
+    "https://www.schwab.com/learn/story/what-are-stock-splits-and-why-do-stocks-split",
+    "https://mpra.ub.uni-muenchen.de/53888/1/MPRA_paper_53888.pdf"
+   ]
+  },
+  {
+   "claim": "Splits often set off buying by small investors (Schultz 2000: small buy orders rise sharply at split announcements).",
+   "sources": [
+    "https://news.nd.edu/news/the-pros-and-cons-of-doing-the-splits/",
+    "https://mpra.ub.uni-muenchen.de/53888/1/MPRA_paper_53888.pdf"
+   ]
+  },
+  {
+   "claim": "Fama, Fisher, Jensen and Roll (International Economic Review, 1969) studied all 940 stock splits on the NYSE from 1927 to 1959, using the University of Chicago's CRSP price data.",
+   "sources": [
+    "https://datagolf.com/static/blogs/fl_bias/fama_1970.pdf",
+    "https://iangow.github.io/far_book/ffjr.html",
+    "https://mpra.ub.uni-muenchen.de/53888/1/MPRA_paper_53888.pdf",
+    "https://wilsonh.substack.com/p/event-studies-and-the-proof-for-emh",
+    "https://personal.lse.ac.uk/ROBERT49/teaching/ph232/pdf/MacKenzie-Ch3.pdf"
+   ]
+  },
+  {
+   "claim": "In that study the abnormal gains came in the roughly 29-30 months before the split (34% over 29 months per the survey); after the split month the residuals showed almost no further net movement.",
+   "sources": [
+    "https://datagolf.com/static/blogs/fl_bias/fama_1970.pdf",
+    "https://mpra.ub.uni-muenchen.de/53888/1/MPRA_paper_53888.pdf",
+    "https://iangow.github.io/far_book/ffjr.html"
+   ]
+  },
+  {
+   "claim": "Note: later studies (e.g. Ikenberry & Ramnath, 1988-1997) found some post-announcement outperformance, so the narration attributes 'gains mostly stopped' to this study's data only.",
+   "sources": [
+    "https://news.nd.edu/news/the-pros-and-cons-of-doing-the-splits/"
+   ]
+  }
+ ],
+ "caption": "Wall Street cheers when a company slices its stock into smaller pieces.\nTwo shares at $100 are still $200. When economists in Chicago checked 940 splits on the New York Stock Exchange (1927 to 1959), the big rise came in the two and a half years BEFORE the split. Afterwards, the extra gains mostly stopped.\nThe split never lifted the price. The price lifted the split.\n#stocksplit #stockmarket #investing #longterminvesting #valueinvesting #stockmarkethistory\nWould you buy just because it split?\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Do Stock Splits Make Stocks Go Up? 940 Splits Say the Rise Came First",
+ "sources": [
+  "https://datagolf.com/static/blogs/fl_bias/fama_1970.pdf",
+  "https://mpra.ub.uni-muenchen.de/53888/1/MPRA_paper_53888.pdf",
+  "https://iangow.github.io/far_book/ffjr.html",
+  "https://news.nd.edu/news/the-pros-and-cons-of-doing-the-splits/",
+  "https://wilsonh.substack.com/p/event-studies-and-the-proof-for-emh",
+  "https://personal.lse.ac.uk/ROBERT49/teaching/ph232/pdf/MacKenzie-Ch3.pdf"
+ ]
+}

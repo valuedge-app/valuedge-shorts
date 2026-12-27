@@ -6478,5 +6478,43 @@
   "shots": 27,
   "avg_shot_s": 2.02,
   "duration": 54.5
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "2026-12-27-0544",
+  "title": "The Price Lifted the Split",
+  "yt_title": "Do Stock Splits Make Stocks Go Up? 940 Splits Say the Rise Came First",
+  "story": "Stock splits myth: Fama, Fisher, Jensen and Roll (International Economic Review 1969; Fama 1970) studied all 940 NYSE splits 1927-1959 with Chicago's CRSP data: the abnormal rise came in the ~29-30 months before the split (34% over 29 months per the MPRA survey), after the split month almost no further net movement. A split = more slices, same pizza (Notre Dame/Clements 2000, Schwab). Small investors buy at splits (Schultz 2000). $200 two-for-one example illustrative; 'gains mostly stopped' attributed to this study only (later studies found some drift). You, Hasty Hal, broker, buyers, Dot and all sets are illustrations; economists not shown; no living person depicted.",
+  "theme": "stock splits myth: more slices, same pizza (split follows the rise)",
+  "theme_kind": "market",
+  "hook": "Wall Street cheers when a company slices its stock into smaller pieces.",
+  "sources": [
+   "https://datagolf.com/static/blogs/fl_bias/fama_1970.pdf",
+   "https://mpra.ub.uni-muenchen.de/53888/1/MPRA_paper_53888.pdf",
+   "https://iangow.github.io/far_book/ffjr.html",
+   "https://news.nd.edu/news/the-pros-and-cons-of-doing-the-splits/",
+   "https://wilsonh.substack.com/p/event-studies-and-the-proof-for-emh",
+   "https://personal.lse.ac.uk/ROBERT49/teaching/ph232/pdf/MacKenzie-Ch3.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b30922bc0bef71c690d18d6",
+   "tiktok": "6b30922b08ffecf39ec3e14a (30-s cut, 32.2 s)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-28T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs out of characters: 9,980 of 10,000 used, resets 2027-01-17)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-0544.mp4",
+  "media_tt": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-0544_tt.mp4",
+  "cta": "Would you buy just because it split?",
+  "sets": [
+   "1950s brokerage branch: green walls, chalk quote board (STEEL/RAILS/MOTORS, SPLIT 2-FOR-1 !), counter with bowler-hat broker, benches; frame 0 confetti over cheering small investors (title DO SPLITS MAKE YOU RICHER?)",
+   "sunny 1950s suburb: your white porch house, Hal's yellow house, picket fences, oak (end shot here)",
+   "1960s computer room: COMPUTER CENTER sign, tape drives with spinning reels, punch-card stack, console screen, operator Dot",
+   "red pizzeria stage (metaphor): checkered table, giant share certificate cut by a giant pizza-cutter wheel into halves/quarters, 6-slice vs 8-slice pizza, Hal finds one slice left",
+   "dark-blue chart stage: giant PRICE screen climbing then flat, red SPLIT marker dropping at the top, green PRICE bar that shoots up and lifts the pizza (payoff LIFTED! on 'split.')"
+  ],
+  "shots": 24,
+  "avg_shot_s": 2.1,
+  "duration": 50.4
  }
 ]
