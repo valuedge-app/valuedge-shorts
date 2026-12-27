@@ -6551,5 +6551,46 @@
   "shots": 27,
   "avg_shot_s": 2.04,
   "duration": 55.2
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "2026-12-27-1744",
+  "title": "Too Many Boats",
+  "yt_title": "Why Stock Market Tricks Stop Working Once They're Published: 97 Strategies Checked",
+  "story": "Published stock-market tricks decay: Banz 1981 (and Reinganum 1981) found small NYSE firms out-earned big ones over 1936-75; after publication practitioners traded on it and the small-firm effect shrank (Schwert 2003 NBER; Asness et al. 'Size Matters if You Control Your Junk'; CBS/Swedroe: shrank, debated whether gone). McLean & Pontiff (Journal of Finance 2016): 97 published predictors of cross-sectional returns earned 26% less out-of-sample and 58% less after publication, volume and short interest rose, and predictors with higher in-sample returns declined more (paper; CFA Institute digest; SUFE newsletter; Counterpoint summary; Fortune 2012 on the working paper). Copycat Carl, 'you', the photocopied lunch, the fishing-spot analogy and all sets are illustrations; authors only mentioned; no living person depicted.",
+  "theme": "published market anomalies decay / crowded edge (too many boats)",
+  "theme_kind": "market",
+  "hook": "The moment Wall Street learns a winning trick, it starts to fail.",
+  "sources": [
+   "https://Www.Gwern.net/doc/economics/2016-mclean.pdf",
+   "https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary",
+   "https://academicnewsletter.sufe.edu.cn/info/359722",
+   "https://counterpointfunds.com/wp-content/uploads/2017/07/PredictabilityMcleanPontiff.pdf",
+   "https://fortune.com/2012/11/02/academics-academia-destroys-stock-picking-strategies/",
+   "https://www.nber.org/papers/w9277.pdf",
+   "https://jacobslevycenter.wharton.upenn.edu/wp-content/uploads/2015/05/Size-Matters-if-You-Control-Your-Junk.pdf",
+   "https://cbsnews.com/news/has-the-small-cap-premium-disappeared"
+  ],
+  "buffer": {
+   "instagram": "6b313c96becfa9820187985f",
+   "tiktok": "6b313c970bfafb393b942e8b",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-28T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs out of characters: 9,980 of 10,000 used; resets 2027-01-17)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-1744.mp4",
+  "media_tiktok": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-1744_tt.mp4",
+  "tiktok_cut_s": 33.6,
+  "cta": "Would you trust a famous strategy? Yes or no.",
+  "sets": [
+   "night print hall: spinning press rollers, flying pages, FINANCE JOURNAL 1981 sign, journal page with SMALL vs BIG bar chart on a table; frame-0 camera flies over the press onto the page (title WHY WINNING TRICKS DIE)",
+   "1981 brokerage office: wood-panel walls, carpet, green-screen terminals (BUY BUY BUY), Copycat Carl at a flashing photocopier spitting out copies of his lunch (LUNCH x 8), dusk version 'Is it broken?'",
+   "1981 broker street: glass towers, yellow cab, green SMALL STOCKS shop with an EDGE banner that shrinks, price tag $2 -> $5 -> $9, BARGAINS crate emptying",
+   "metaphor: dark-blue hall of 97 glowing firefly jars on seven shelves; a PUBLISHED stamp slams down and the jars dim (-58%), the brightest top row dims most (LOST MOST)",
+   "analogy/payoff: mountain lake with a dock; one rowboat at dawn with jumping fish (SECRET SPOT), BEST FISH HERE! sign with hearts, SATURDAY lake packed with boats that crash together on 'boats.' (BONK!); end shot on the dock"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.05,
+  "duration": 53.2
  }
 ]

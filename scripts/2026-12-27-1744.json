@@ -1,0 +1,140 @@
+{
+ "slug": "2026-12-27-1744",
+ "title": "Too Many Boats",
+ "film": true,
+ "seed": 97,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Copycat Carl, the viewer 'you' (a young broker), the money managers, the fishermen and every set (press hall, 1981 brokerage office, broker street, firefly-jar hall, mountain lake) are invented cartoon illustrations. The study authors (Banz; McLean and Pontiff) are only mentioned as 'a finance study' and 'two professors', never shown or named on screen; no living person is depicted; no real company or logo appears.",
+ "hook": "The moment Wall Street learns a winning trick, it starts to fail.",
+ "tiktok_beats": [
+  0,
+  1,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "The moment Wall Street learns a winning trick, it starts to fail."
+  },
+  {
+   "text": "Nineteen eighty-one. A finance study shows small companies' stocks beating big ones for decades."
+  },
+  {
+   "text": "Imagine your boss, Copycat Carl, buying every small stock in sight."
+  },
+  {
+   "text": "Carl copies so much, he once photocopied his own lunch."
+  },
+  {
+   "text": "Soon money managers everywhere do the same."
+  },
+  {
+   "text": "And the small-stock edge shrinks."
+  },
+  {
+   "text": "So did the trick just break?"
+  },
+  {
+   "text": "Two professors later checked ninety-seven published stock tricks."
+  },
+  {
+   "text": "After each study came out, the extra returns fell, on average, fifty-eight percent."
+  },
+  {
+   "text": "You see, it's like a secret fishing spot."
+  },
+  {
+   "text": "Post it online, and by Saturday the lake is full of boats."
+  },
+  {
+   "text": "Every new buyer pushes prices up, so fewer bargains are left."
+  },
+  {
+   "text": "And the tricks that looked best on paper lost the most.",
+   "twist": true
+  },
+  {
+   "text": "The fish never stopped biting. There were just too many boats.",
+   "finale": true
+  },
+  {
+   "text": "Would you trust a famous strategy? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A 1981 study (Banz; also Reinganum 1981) found small companies' stocks earned higher average returns than big ones over decades (NYSE 1936-1975).",
+   "sources": [
+    "https://www.nber.org/papers/w9277.pdf",
+    "https://jacobslevycenter.wharton.upenn.edu/wp-content/uploads/2015/05/Size-Matters-if-You-Control-Your-Junk.pdf",
+    "https://cbsnews.com/news/has-the-small-cap-premium-disappeared"
+   ]
+  },
+  {
+   "claim": "After publication practitioners traded on it and the small-firm effect weakened/shrank (some say disappeared) after the early 1980s.",
+   "sources": [
+    "https://www.nber.org/papers/w9277.pdf",
+    "https://jacobslevycenter.wharton.upenn.edu/wp-content/uploads/2015/05/Size-Matters-if-You-Control-Your-Junk.pdf",
+    "https://cbsnews.com/news/has-the-small-cap-premium-disappeared"
+   ]
+  },
+  {
+   "claim": "Two professors (R. David McLean and Jeffrey Pontiff, Journal of Finance Feb 2016) studied 97 published predictors of cross-sectional stock returns.",
+   "sources": [
+    "https://Www.Gwern.net/doc/economics/2016-mclean.pdf",
+    "https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary",
+    "https://academicnewsletter.sufe.edu.cn/info/359722",
+    "https://counterpointfunds.com/wp-content/uploads/2017/07/PredictabilityMcleanPontiff.pdf"
+   ]
+  },
+  {
+   "claim": "Predictor portfolio returns were on average 26% lower out-of-sample and 58% lower after publication (about 32% attributed to publication-informed trading).",
+   "sources": [
+    "https://Www.Gwern.net/doc/economics/2016-mclean.pdf",
+    "https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary",
+    "https://academicnewsletter.sufe.edu.cn/info/359722",
+    "https://counterpointfunds.com/wp-content/uploads/2017/07/PredictabilityMcleanPontiff.pdf"
+   ]
+  },
+  {
+   "claim": "Trading volume and short interest in predictor portfolios rose after publication (investors traded on the published research).",
+   "sources": [
+    "https://Www.Gwern.net/doc/economics/2016-mclean.pdf",
+    "https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary",
+    "https://fortune.com/2012/11/02/academics-academia-destroys-stock-picking-strategies/"
+   ]
+  },
+  {
+   "claim": "Post-publication declines were greater for predictors with higher in-sample returns.",
+   "sources": [
+    "https://Www.Gwern.net/doc/economics/2016-mclean.pdf",
+    "https://academicnewsletter.sufe.edu.cn/info/359722",
+    "https://counterpointfunds.com/wp-content/uploads/2017/07/PredictabilityMcleanPontiff.pdf"
+   ]
+  },
+  {
+   "claim": "Copycat Carl, the photocopied lunch, the fishing-spot analogy and 'by Saturday' are illustrations, not facts.",
+   "sources": []
+  }
+ ],
+ "caption": "The moment Wall Street learns a winning trick, it starts to fail.\nIn 1981 a study showed small companies' stocks had beaten big ones for decades. Money managers piled in, and the edge shrank. Two professors later checked 97 published stock-return patterns: after each study came out, the extra returns fell by 58% on average, and the best-looking ones lost the most.\nThe fish never stopped biting. There were just too many boats.\n#investing #stockmarket #longterminvesting #valueinvesting #factorinvesting #stockmarkethistory\nWould you trust a famous strategy? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Why Stock Market Tricks Stop Working Once They're Published: 97 Strategies Checked",
+ "sources": [
+  "https://Www.Gwern.net/doc/economics/2016-mclean.pdf",
+  "https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary",
+  "https://academicnewsletter.sufe.edu.cn/info/359722",
+  "https://counterpointfunds.com/wp-content/uploads/2017/07/PredictabilityMcleanPontiff.pdf",
+  "https://fortune.com/2012/11/02/academics-academia-destroys-stock-picking-strategies/",
+  "https://www.nber.org/papers/w9277.pdf",
+  "https://jacobslevycenter.wharton.upenn.edu/wp-content/uploads/2015/05/Size-Matters-if-You-Control-Your-Junk.pdf",
+  "https://cbsnews.com/news/has-the-small-cap-premium-disappeared"
+ ]
+}
