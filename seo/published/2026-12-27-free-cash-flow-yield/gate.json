@@ -1,0 +1,77 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 84,
+  "band": "STRONG",
+  "formula": "The Statistic",
+  "parts": {
+   "SPECIFICITY": 96,
+   "ADDRESS": 96,
+   "STAKES": 88,
+   "CURIOSITY": 76,
+   "BREVITY": 93
+  },
+  "text": "Before you call a stock cheap, check this: Verizon's free cash flow yield is 10.5%, Alphabet's is 0.6%. What could misreading that gap cost you?"
+ },
+ "package": {
+  "ok": true,
+  "score": 98,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"What Is Free Cash Flow Yield? 6 Checks...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "53 characters, inside the 60-character desktop cut",
+   "carries a concrete figure (6)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Cheap or trap?"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "what is free cash flow yield",
+   "free cash flow yield formula",
+   "what is a good free cash flow yield"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 70,
+  "names_subject": true,
+  "starts_s": 17.927
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 6,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 13.081,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

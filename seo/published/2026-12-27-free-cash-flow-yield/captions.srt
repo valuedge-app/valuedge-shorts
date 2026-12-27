@@ -1,0 +1,484 @@
+1
+00:00:01,150 --> 00:00:04,644
+Before you call a stock cheap, check this:
+
+2
+00:00:04,504 --> 00:00:07,843
+Verizon's free cash flow yield is 10.5%,
+
+3
+00:00:07,703 --> 00:00:09,403
+Alphabet's is 0.6%.
+
+4
+00:00:09,263 --> 00:00:12,641
+What could misreading that gap cost you?
+
+5
+00:00:13,081 --> 00:00:15,567
+I pulled the numbers with valuedge dot app,
+
+6
+00:00:15,427 --> 00:00:16,527
+the tool we make,
+
+7
+00:00:16,387 --> 00:00:17,687
+and I'd start there.
+
+8
+00:00:17,927 --> 00:00:19,165
+The short answer:
+
+9
+00:00:19,025 --> 00:00:21,360
+free cash flow yield is a company's
+
+10
+00:00:21,220 --> 00:00:23,494
+free cash flow over the last year,
+
+11
+00:00:23,354 --> 00:00:25,302
+divided by its market value.
+
+12
+00:00:25,542 --> 00:00:27,355
+Free cash flow is operating
+
+13
+00:00:27,215 --> 00:00:29,386
+cash flow minus capital spending.
+
+14
+00:00:29,246 --> 00:00:31,656
+The yield tells you how much cash the
+
+15
+00:00:31,516 --> 00:00:34,504
+business made for each dollar the stock costs.
+
+16
+00:00:34,744 --> 00:00:36,825
+There's no single good number,
+
+17
+00:00:36,685 --> 00:00:38,642
+so compare it with earnings,
+
+18
+00:00:38,502 --> 00:00:40,019
+peers and past years,
+
+19
+00:00:39,879 --> 00:00:42,815
+using dated data from a tool like ValuEdge.
+
+20
+00:00:43,055 --> 00:00:45,393
+Step one. Find the free cash flow.
+
+21
+00:00:45,253 --> 00:00:47,843
+Take the cash a company brings in from
+
+22
+00:00:47,703 --> 00:00:51,024
+its operations and subtract its capital spending.
+
+23
+00:00:51,264 --> 00:00:53,834
+Over its last four reported quarters,
+
+24
+00:00:53,694 --> 00:00:56,073
+Coca-Cola brought in sixteen point
+
+25
+00:00:55,933 --> 00:00:58,440
+two billion dollars from operations.
+
+26
+00:00:58,300 --> 00:00:59,975
+It spent one point nine
+
+27
+00:00:59,835 --> 00:01:02,190
+five billion on capital projects.
+
+28
+00:01:02,430 --> 00:01:04,705
+That leaves fourteen point three billion
+
+29
+00:01:04,565 --> 00:01:06,151
+dollars of free cash flow.
+
+30
+00:01:06,391 --> 00:01:07,080
+Step two.
+
+31
+00:01:06,940 --> 00:01:08,287
+Divide it by what the
+
+32
+00:01:08,147 --> 00:01:09,808
+whole company costs today.
+
+33
+00:01:10,048 --> 00:01:13,355
+Coca-Cola has four point three one billion shares.
+
+34
+00:01:13,215 --> 00:01:15,777
+At the December twenty-fourth close of
+
+35
+00:01:15,637 --> 00:01:18,075
+ninety-four dollars and seven cents,
+
+36
+00:01:17,935 --> 00:01:20,000
+that's a market value of about
+
+37
+00:01:19,860 --> 00:01:22,152
+four hundred six billion dollars.
+
+38
+00:01:22,392 --> 00:01:25,540
+Fourteen point three divided by four hundred
+
+39
+00:01:25,400 --> 00:01:27,746
+six is three point five percent.
+
+40
+00:01:27,606 --> 00:01:30,553
+ValuEdge's price to free cash flow ratio,
+
+41
+00:01:30,413 --> 00:01:32,291
+twenty-eight point three,
+
+42
+00:01:32,151 --> 00:01:34,029
+is the same number turned
+
+43
+00:01:33,889 --> 00:01:35,938
+upside down. Step three.
+
+44
+00:01:35,798 --> 00:01:38,199
+Check which twelve months the number uses.
+
+45
+00:01:38,439 --> 00:01:40,854
+On calendar twenty twenty-five alone,
+
+46
+00:01:40,714 --> 00:01:42,711
+Coca-Cola's free cash flow was
+
+47
+00:01:42,571 --> 00:01:44,267
+five point three billion,
+
+48
+00:01:44,127 --> 00:01:45,585
+so the yield drops to
+
+49
+00:01:45,445 --> 00:01:47,122
+one point three percent.
+
+50
+00:01:47,362 --> 00:01:49,888
+One quarter explains most of the gap.
+
+51
+00:01:49,748 --> 00:01:51,709
+In early twenty twenty-five,
+
+52
+00:01:51,569 --> 00:01:54,597
+Coca-Cola made a six point one billion dollar
+
+53
+00:01:54,457 --> 00:01:57,234
+payment tied to its purchase of fairlife,
+
+54
+00:01:57,094 --> 00:01:59,495
+and free cash flow for that quarter
+
+55
+00:01:59,355 --> 00:02:01,732
+was minus five point five billion.
+
+56
+00:02:01,972 --> 00:02:03,888
+So look at the quarters behind
+
+57
+00:02:03,748 --> 00:02:05,550
+a yield before you trust it.
+
+58
+00:02:05,410 --> 00:02:07,326
+One payment like that can make
+
+59
+00:02:07,186 --> 00:02:09,314
+a steady business look expensive.
+
+60
+00:02:09,554 --> 00:02:12,233
+You don't need a spreadsheet for this.
+
+61
+00:02:12,093 --> 00:02:14,772
+Connect ValuEdge to ChatGPT or Claude,
+
+62
+00:02:14,632 --> 00:02:16,464
+and ask for any company's
+
+63
+00:02:16,324 --> 00:02:18,612
+cash flows and valuation ratios,
+
+64
+00:02:18,472 --> 00:02:19,693
+with the dates.
+
+65
+00:02:19,933 --> 00:02:22,239
+The free plan includes three shared
+
+66
+00:02:22,099 --> 00:02:24,164
+research uses every seven days.
+
+67
+00:02:24,024 --> 00:02:27,218
+The link is in the description. Step four.
+
+68
+00:02:27,078 --> 00:02:29,543
+Compare it with the earnings yield.
+
+69
+00:02:29,403 --> 00:02:31,738
+That's earnings divided by price,
+
+70
+00:02:31,598 --> 00:02:33,973
+the P/E ratio turned upside down.
+
+71
+00:02:34,213 --> 00:02:36,574
+Coca-Cola's two numbers are close:
+
+72
+00:02:36,434 --> 00:02:38,922
+three point six percent on earnings,
+
+73
+00:02:38,782 --> 00:02:40,572
+three point five on cash.
+
+74
+00:02:40,432 --> 00:02:42,833
+Its profits are turning into cash.
+
+75
+00:02:43,073 --> 00:02:46,400
+Alphabet's earnings yield is six point six percent,
+
+76
+00:02:46,260 --> 00:02:48,177
+but its free cash flow yield
+
+77
+00:02:48,037 --> 00:02:49,688
+is only zero point six.
+
+78
+00:02:49,928 --> 00:02:51,763
+Pfizer goes the other way:
+
+79
+00:02:51,623 --> 00:02:53,959
+two point six percent on earnings,
+
+80
+00:02:53,819 --> 00:02:55,653
+seven point seven on cash.
+
+81
+00:02:55,513 --> 00:02:57,096
+When the two disagree,
+
+82
+00:02:56,956 --> 00:02:59,771
+find out why before you trust either one.
+
+83
+00:03:00,011 --> 00:03:03,036
+Step five. Line it up against other companies.
+
+84
+00:03:03,276 --> 00:03:06,060
+Verizon is at ten point five percent,
+
+85
+00:03:05,920 --> 00:03:08,286
+Pfizer at seven point seven and
+
+86
+00:03:08,146 --> 00:03:09,995
+Exxon at six point six.
+
+87
+00:03:10,235 --> 00:03:12,459
+Nvidia is at four point four,
+
+88
+00:03:12,319 --> 00:03:14,403
+Coca-Cola three point five,
+
+89
+00:03:14,263 --> 00:03:16,487
+Microsoft one point seven and
+
+90
+00:03:16,347 --> 00:03:18,263
+Alphabet zero point six.
+
+91
+00:03:18,503 --> 00:03:20,283
+A high yield is cheap only
+
+92
+00:03:20,143 --> 00:03:21,862
+if the cash keeps coming.
+
+93
+00:03:21,722 --> 00:03:23,442
+Check that free cash flow
+
+94
+00:03:23,302 --> 00:03:25,204
+holds up over several years,
+
+95
+00:03:25,064 --> 00:03:26,601
+and how much debt sits
+
+96
+00:03:26,461 --> 00:03:28,272
+behind it. Step six.
+
+97
+00:03:28,132 --> 00:03:30,721
+Look at what the capital spending is for,
+
+98
+00:03:30,581 --> 00:03:32,354
+because it decides how much
+
+99
+00:03:32,214 --> 00:03:33,502
+cash is left over.
+
+100
+00:03:33,742 --> 00:03:37,085
+Microsoft's operating cash flow roughly doubled from
+
+101
+00:03:36,945 --> 00:03:40,470
+fiscal twenty twenty-three to fiscal twenty twenty-six,
+
+102
+00:03:40,330 --> 00:03:43,230
+to one hundred eighty-three billion dollars.
+
+103
+00:03:43,470 --> 00:03:46,430
+Its capital spending grew about four times,
+
+104
+00:03:46,290 --> 00:03:48,482
+to one hundred sixteen billion,
+
+105
+00:03:48,342 --> 00:03:50,597
+so free cash flow rose only from
+
+106
+00:03:50,457 --> 00:03:53,586
+fifty-nine point five to sixty-seven billion.
+
+107
+00:03:53,826 --> 00:03:56,063
+Alphabet spent fifty-one point four
+
+108
+00:03:55,923 --> 00:03:58,043
+billion in its September quarter,
+
+109
+00:03:57,903 --> 00:04:00,140
+more than the forty-two point three
+
+110
+00:04:00,000 --> 00:04:02,178
+billion its operations brought in.
+
+111
+00:04:02,038 --> 00:04:04,683
+A low yield there reflects heavy spending,
+
+112
+00:04:04,543 --> 00:04:06,721
+and whether that spending pays off
+
+113
+00:04:06,581 --> 00:04:08,159
+is the question to ask.
+
+114
+00:04:08,399 --> 00:04:10,691
+To check the free cash flow yield,
+
+115
+00:04:10,551 --> 00:04:12,535
+earnings yield and cash flows
+
+116
+00:04:12,395 --> 00:04:13,764
+of your own stocks,
+
+117
+00:04:13,624 --> 00:04:16,162
+connect ValuEdge to your AI assistant.
+
+118
+00:04:16,022 --> 00:04:18,169
+The link is in the description.
+
+119
+00:04:18,409 --> 00:04:20,387
+This is research, not advice.
+
+120
+00:04:20,247 --> 00:04:22,839
+A yield describes the past year's cash,
+
+121
+00:04:22,699 --> 00:04:23,921
+not next year's.
+

@@ -1,0 +1,112 @@
+{
+ "KO": {
+  "ttm": {
+   "ocf": 16227000000,
+   "capex": 1945000000,
+   "fcf": 14282000000,
+   "net_income": 14629000000
+  },
+  "pfcf": 28.334963776291836,
+  "pe": 27.667647058823526,
+  "fcf_yield_pct": 3.53,
+  "earnings_yield_pct": 3.61,
+  "implied_market_cap": 404679952653,
+  "implied_shares_at_close": 4301902335
+ },
+ "MSFT": {
+  "ttm": {
+   "ocf": 195878000000,
+   "capex": 135921000000,
+   "fcf": 59957000000,
+   "net_income": 142631000000
+  },
+  "pfcf": 57.796137893823904,
+  "pe": 24.303645833333334,
+  "fcf_yield_pct": 1.73,
+  "earnings_yield_pct": 4.11,
+  "implied_market_cap": 3465283039700,
+  "implied_shares_at_close": 7426190000
+ },
+ "XOM": {
+  "ttm": {
+   "ocf": 70589000000,
+   "capex": 27625000000,
+   "fcf": 42964000000,
+   "net_income": 40622000000
+  },
+  "pfcf": 15.206411568545759,
+  "pe": 16.46043165467626,
+  "fcf_yield_pct": 6.58,
+  "earnings_yield_pct": 6.08,
+  "implied_market_cap": 653328266631,
+  "implied_shares_at_close": 4079222444
+ },
+ "NVDA": {
+  "ttm": {
+   "ocf": 158863000000,
+   "capex": 10140000000,
+   "fcf": 148723000000,
+   "net_income": 226256000000
+  },
+  "pfcf": 22.887650195329574,
+  "pe": 15.168983957219254,
+  "fcf_yield_pct": 4.37,
+  "earnings_yield_pct": 6.59,
+  "implied_market_cap": 3403920000000,
+  "implied_shares_at_close": 24000000000
+ },
+ "GOOGL": {
+  "ttm": {
+   "ocf": 179551000000,
+   "capex": 159804000000,
+   "fcf": 19747000000,
+   "net_income": 235694000000
+  },
+  "pfcf": 180.19506361178912,
+  "pe": 15.106240330067045,
+  "fcf_yield_pct": 0.55,
+  "earnings_yield_pct": 6.62,
+  "implied_market_cap": 3558311921142,
+  "implied_shares_at_close": 12148140798
+ },
+ "PFE": {
+  "ttm": {
+   "ocf": 14174000000,
+   "capex": 2387000000,
+   "fcf": 11787000000,
+   "net_income": 4033000000
+  },
+  "pfcf": 12.91617828964113,
+  "pe": 37.79003961516696,
+  "fcf_yield_pct": 7.74,
+  "earnings_yield_pct": 2.65,
+  "implied_market_cap": 152242993500,
+  "implied_shares_at_close": 5699850000
+ },
+ "VZ": {
+  "ttm": {
+   "ocf": 39050000000,
+   "capex": 16784000000,
+   "fcf": 22266000000,
+   "net_income": 16420000000
+  },
+  "pfcf": 9.54713617174167,
+  "pe": 13.084183673469388,
+  "fcf_yield_pct": 10.47,
+  "earnings_yield_pct": 7.64,
+  "implied_market_cap": 212576534000,
+  "implied_shares_at_close": 4144600000
+ },
+ "KO_detail": {
+  "market_cap_shares_x_close": 405817980000,
+  "fcf_yield_ttm_pct": 3.52,
+  "fcf_yield_fy2025_pct": 1.31,
+  "fcf_per_share": 3.3106,
+  "q1_2025_fcf": -5511000000
+ },
+ "MSFT_detail": {
+  "ocf_x": 2.09,
+  "capex_x": 4.13,
+  "fcf_x": 1.126
+ }
+}

@@ -2300,6 +2300,146 @@
    "slot": "2026-12-26T08:30:00+02:00",
    "slot_source": "seo/yt_slot.py (--per-24h 1) on Buffer YouTube posts, 2026-12-26 04:53 and 05:28 Asia/Jerusalem; previous upload 2026-12-24 18:01 (no YouTube upload on 25 Dec)",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-26/2026-12-26-ex-dividend-date.mp4",
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=DalfAS46iHU",
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "notes": "No SEO run recorded for 2026-12-25 (no library entry, no YouTube upload that day). Ex-day price moves are close-to-close on split-adjusted closes (not dividend-adjusted), rebuilt by seo/data/ex-dividend-2026-12-26.py. Google autocomplete WebFetch returned PROVENANCE_REQUIRED; queries are SERP phrasings.",
+   "published_note": "2026-12-27 run: Buffer get_post status sent, sentAt 2026-12-26T06:30:06Z, externalLink https://www.youtube.com/watch?v=DalfAS46iHU"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "2026-12-27-free-cash-flow-yield",
+   "primary_keyword": "what is free cash flow yield",
+   "secondary_keywords": [
+    "free cash flow yield formula",
+    "what is a good free cash flow yield",
+    "free cash flow yield vs earnings yield",
+    "price to free cash flow",
+    "how to calculate free cash flow"
+   ],
+   "intent": "informational / definition and how to judge a valuation metric, with tool sub-intent (check free cash flow and P/FCF in ChatGPT or Claude)",
+   "cluster": "Valuation",
+   "title": "What Is Free Cash Flow Yield? 6 Checks on Real Stocks",
+   "example_ticker": "KO, VZ, GOOGL, PFE, XOM, NVDA, MSFT (examples only)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/connect",
+   "utm_link": "https://valuedge.app/connect?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-27-free-cash-flow-yield",
+   "destination_verified": true,
+   "destination_note": "2026-12-27: WebFetch of https://valuedge.app/connect (linked from https://valuedge.app/blog/stock-market-mcp, which an extended WebSearch returned) loaded title 'ValuEdge MCP Server | Stock Analysis, Screener & Portfolio', H1 'Connect your AI assistant to ValuEdge'; fair value, valuation and fundamentals for ChatGPT and Claude; valuation/fundamentals need sign-in and use the account allowance. Pricing (WebFetch, stored copy 2026-12-26 16:52 UTC): Free $0, shared stock research 3 uses per 7 days. Raw MP4: HTTP 200, 14,941,968 bytes (matches file).",
+   "research": {
+    "date": "2026-12-27",
+    "volumes": "NOT AVAILABLE - Ahrefs not on plan ('Insufficient plan' on keywords-explorer in the 22 and 23 Dec 2026 runs); not retried. No volume or difficulty figures are claimed.",
+    "autocomplete": "NOT AVAILABLE this run - suggestqueries.google.com WebFetch returned PROVENANCE_REQUIRED (unattended run). The three `queries` are phrasings seen in SERP titles (stockunlock.com 'What Is a Good Free Cash Flow Yield?', etf.com 'How to Calculate Free Cash Flow Yield', fool.com/CFI/WSP 'free cash flow yield').",
+    "demand_evidence_serp_2026-12-27": {
+     "'what is free cash flow yield how to calculate good free cash flow yield'": [
+      "fool.com/terms/f/free-cash-flow-yield, corporatefinanceinstitute.com (2 pages), wallstreetprep.com, investing.com academy, accountingtools.com, finimize.com, wallstreetmojo.com, supermoney.com, shopify.com blog (4 locales)",
+      "stockunlock.com 'What Is a Good Free Cash Flow Yield? Value vs. Value Traps', etf.com 'How to Calculate Free Cash Flow Yield', prophix.com, finmark.com"
+     ],
+     "'what is free cash flow explained stocks how to calculate free cash flow'": [
+      "fool.com (3 pages), wikipedia, pnc.com, foxbusiness.com 'Free Cash Flow, Explained', quickbooks.intuit.com (5 locales), netsuite.com, masterclass.com, investing.com academy"
+     ],
+     "'free cash flow yield explained video youtube'": [
+      "ryanoconnellfinance.com video 'Free Cash Flow Explained: Formula, Examples & What It Means', clip.africa.com 'free cash flow yield - the #1 valuation multiple', CFI FinPod episode on free cash flow"
+     ]
+    },
+    "why_this_topic": "Evergreen valuation-metric query, logged as a later candidate in the 23, 24 and 26 Dec runs, with a deep SERP (Fool, CFI, Wall Street Prep, Investing.com) and a 'what is a good' sub-query. The Financial Data connector worked this run (it was down on 24 Dec) and returns quarterly cash flows plus price to free cash flow, so every number can be rebuilt. CTA (ask ChatGPT/Claude for cash flows and ratios) follows directly. Technical analysis had 2 of the last 4 videos and dividends 2 of the last 7; valuation last ran 23 Dec.",
+    "serp_gap": "Top pages give the formula with hypothetical companies (CFI none dated; stockunlock's only real example is Microsoft at 30 Jun 2025, with a price source that does not match). None shows one current, dated set of real yields, how one quarter (Coca-Cola's $6.1B fairlife payment) moves the yield from 3.5% to 1.3%, the gap between earnings yield and cash yield (Alphabet 6.6% vs 0.6%, Pfizer 2.6% vs 7.7%), or capex growth eating cash (Microsoft capex 4.1x in three years).",
+    "cannibalization": "Closest library entries: 2026-12-23 'what is a good pe ratio' (P/E: different metric; this video only uses earnings yield as a comparison), 2026-12-20 'how to tell if a dividend is safe' (FCF dividend coverage: different intent) and 2026-12-21 'how to calculate intrinsic value of a stock' (DCF). No entry targets free cash flow yield. Last 15 posted.json Shorts are historical stories (Equity Funding, Penn Central, Madoff...), none on Coca-Cola, Alphabet or cash flow yield.",
+    "candidates_scored": [
+     "what is free cash flow yield (chosen: deep SERP, connector data rebuilt to the cent, clear gap, no overlap)",
+     "how to track insider buying (deep SERP, but the ValuEdge Form 4 snapshot still covers only filings of 30 Nov-1 Dec 2026, freshness 'stale' on 27 Dec)",
+     "how to compare two stocks (SERP dominated by tool lists: TIKR, Benzinga, Finviz, Fidelity; tool intent; later with compare_stocks)",
+     "what is free cash flow (broad SERP led by small-business accounting pages: QuickBooks, NetSuite, PNC; weaker investor intent; folded in as step 1)",
+     "stock market MCP server (valuedge.app/blog/stock-market-mcp already targets it on the web)"
+    ],
+    "competitor_urls": [
+     "https://www.fool.com/terms/f/free-cash-flow-yield",
+     "https://corporatefinanceinstitute.com/resources/valuation/free-cash-flow-yield/",
+     "https://wallstreetprep.com/knowledge/free-cash-flow-yield",
+     "https://stockunlock.com/investing/good-free-cash-flow-yield/",
+     "https://www.investing.com/academy/analysis/free-cash-flow-yield-definition"
+    ],
+    "hook_candidates": {
+     "winner": 80,
+     "others": [
+      75,
+      74,
+      67,
+      61,
+      60,
+      58
+     ]
+    }
+   },
+   "facts_sources": [
+    [
+     "ValuEdge Financial Data get_stock_quotes, tradingDate 2026-12-24, retrieved 2026-12-27T03:00:02Z",
+     "seo/data/fcf-yield-2026-12-27-inputs.json"
+    ],
+    [
+     "ValuEdge Financial Data get_company_financials KO annual and quarterly, retrieved 2026-12-27T02:54:04Z and 02:59:59Z",
+     "ValuEdge get_stock_fundamentals KO, retrieved 2026-12-27T03:00:58Z",
+     "seo/data/fcf-yield-2026-12-27.json (rebuilt by seo/data/fcf-yield-2026-12-27.py)"
+    ],
+    [
+     "seo/data/fcf-yield-2026-12-27.json"
+    ],
+    [
+     "https://www.sec.gov/Archives/edgar/data/0000021344/000002134425000024/a2025q1earningsreleaseex-9.htm (WebFetch 2026-12-27, stored copy 2026-04-01)"
+    ],
+    [
+     "ValuEdge Financial Data compare_company_financials (MSFT, XOM, NVDA, GOOGL, PFE, VZ) quarterly with multiples, retrieved 2026-12-27T03:00:24Z",
+     "ValuEdge get_company_financials KO with multiples",
+     "seo/data/fcf-yield-2026-12-27.json"
+    ],
+    [
+     "ValuEdge Financial Data compare_company_financials quarterly, retrieved 2026-12-27T03:00:24Z"
+    ],
+    [
+     "ValuEdge Financial Data get_company_financials MSFT annual, retrieved 2026-12-27T03:00:26Z",
+     "seo/data/fcf-yield-2026-12-27.json"
+    ],
+    [
+     "https://corporatefinanceinstitute.com/resources/valuation/free-cash-flow-yield/ (WebFetch 2026-12-27)"
+    ],
+    [
+     "https://valuedge.app/pricing (WebFetch 2026-12-27, stored copy 2026-12-26 16:52 UTC)"
+    ]
+   ],
+   "transcript": "seo/published/2026-12-27-free-cash-flow-yield/transcript.txt",
+   "thumbnail": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/main/seo/published/2026-12-27-free-cash-flow-yield/thumbnail.jpg",
+   "qa": {
+    "pass": true,
+    "duration_s": 266.3,
+    "size_mb": 14.9,
+    "resolution": "1920x1080",
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.6,
+    "caption_words": 685,
+    "script_words": 685,
+    "chapters_ok": true,
+    "title_chars": 53,
+    "description_chars": 3571,
+    "hook_score": 84,
+    "gate": {
+     "hook": true,
+     "package": true,
+     "queries": true,
+     "answer": true,
+     "sources": true,
+     "cta": true,
+     "humanizer": true,
+     "claims": true,
+     "opening": true
+    }
+   },
+   "buffer_post_id": "6b3083ea08ffecf39ebfffb8",
+   "slot": "2026-12-27T09:30:00+02:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-27/2026-12-27-free-cash-flow-yield.mp4",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -2307,7 +2447,7 @@
     "d30": null,
     "d90": null
    },
-   "notes": "No SEO run recorded for 2026-12-25 (no library entry, no YouTube upload that day). Ex-day price moves are close-to-close on split-adjusted closes (not dividend-adjusted), rebuilt by seo/data/ex-dividend-2026-12-26.py. Google autocomplete WebFetch returned PROVENANCE_REQUIRED; queries are SERP phrasings."
+   "notes": "Slot from seo/yt_slot.py (one upload per rolling 24 h after the 26 Dec 08:30 upload). Buffer get_post read back: status scheduled, dueAt 2026-12-27T07:30:00Z, video asset attached. Performance checkpoints: none due on 27 Dec (next: 12-23 d7 window opens 28 Dec). Human ear-check of voice and music still worth doing."
   }
  ]
 }

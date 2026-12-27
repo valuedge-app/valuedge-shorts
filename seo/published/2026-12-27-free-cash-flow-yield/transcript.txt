@@ -1,0 +1,61 @@
+Before you call a stock cheap, check this: Verizon's free cash flow yield is 10.5%, Alphabet's is 0.6%. What could misreading that gap cost you?
+
+I pulled the numbers with valuedge dot app, the tool we make, and I'd start there.
+
+The short answer: free cash flow yield is a company's free cash flow over the last year, divided by its market value.
+
+Free cash flow is operating cash flow minus capital spending. The yield tells you how much cash the business made for each dollar the stock costs.
+
+There's no single good number, so compare it with earnings, peers and past years, using dated data from a tool like ValuEdge.
+
+Step one. Find the free cash flow. Take the cash a company brings in from its operations and subtract its capital spending.
+
+Over its last four reported quarters, Coca-Cola brought in sixteen point two billion dollars from operations. It spent one point nine five billion on capital projects.
+
+That leaves fourteen point three billion dollars of free cash flow.
+
+Step two. Divide it by what the whole company costs today.
+
+Coca-Cola has four point three one billion shares. At the December twenty-fourth close of ninety-four dollars and seven cents, that's a market value of about four hundred six billion dollars.
+
+Fourteen point three divided by four hundred six is three point five percent. ValuEdge's price to free cash flow ratio, twenty-eight point three, is the same number turned upside down.
+
+Step three. Check which twelve months the number uses.
+
+On calendar twenty twenty-five alone, Coca-Cola's free cash flow was five point three billion, so the yield drops to one point three percent.
+
+One quarter explains most of the gap. In early twenty twenty-five, Coca-Cola made a six point one billion dollar payment tied to its purchase of fairlife, and free cash flow for that quarter was minus five point five billion.
+
+So look at the quarters behind a yield before you trust it. One payment like that can make a steady business look expensive.
+
+You don't need a spreadsheet for this. Connect ValuEdge to ChatGPT or Claude, and ask for any company's cash flows and valuation ratios, with the dates.
+
+The free plan includes three shared research uses every seven days. The link is in the description.
+
+Step four. Compare it with the earnings yield. That's earnings divided by price, the P/E ratio turned upside down.
+
+Coca-Cola's two numbers are close: three point six percent on earnings, three point five on cash. Its profits are turning into cash.
+
+Alphabet's earnings yield is six point six percent, but its free cash flow yield is only zero point six.
+
+Pfizer goes the other way: two point six percent on earnings, seven point seven on cash. When the two disagree, find out why before you trust either one.
+
+Step five. Line it up against other companies.
+
+Verizon is at ten point five percent, Pfizer at seven point seven and Exxon at six point six.
+
+Nvidia is at four point four, Coca-Cola three point five, Microsoft one point seven and Alphabet zero point six.
+
+A high yield is cheap only if the cash keeps coming. Check that free cash flow holds up over several years, and how much debt sits behind it.
+
+Step six. Look at what the capital spending is for, because it decides how much cash is left over.
+
+Microsoft's operating cash flow roughly doubled from fiscal twenty twenty-three to fiscal twenty twenty-six, to one hundred eighty-three billion dollars.
+
+Its capital spending grew about four times, to one hundred sixteen billion, so free cash flow rose only from fifty-nine point five to sixty-seven billion.
+
+Alphabet spent fifty-one point four billion in its September quarter, more than the forty-two point three billion its operations brought in. A low yield there reflects heavy spending, and whether that spending pays off is the question to ask.
+
+To check the free cash flow yield, earnings yield and cash flows of your own stocks, connect ValuEdge to your AI assistant. The link is in the description.
+
+This is research, not advice. A yield describes the past year's cash, not next year's.
