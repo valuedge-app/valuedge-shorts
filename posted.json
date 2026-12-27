@@ -6439,5 +6439,44 @@
   "shots": 26,
   "avg_shot_s": 2.21,
   "duration": 57.366667
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "2026-12-27-0144",
+  "title": "Customers Who Were Never Born",
+  "yt_title": "This Insurer's Customers Were Never Born. Wall Street Found Out Too Late",
+  "story": "Equity Funding Corporation of America (Los Angeles, founded 1960): sold life insurance policies on to reinsurers for cash; tens of thousands of policyholders invented (names, ages, medical histories) and kept in a computer; new fakes created to pay premiums on old ones; fake deaths claimed for death benefits (Wikipedia, MoneyWeek, Fortune 1973, Sage); about $2 billion of insurance fictitious (Fortune, BRG); March 1973 a former employee told an analyst, trading halted, bankrupt April 5, 1973, investors lost ~$300 million (Wikipedia, MoneyWeek, Fortune). No one named; Walt ('you'), clerks, paper people, teller and all sets are illustrations.",
+  "theme": "fraud / growth that must feed itself: fake customers (Equity Funding)",
+  "theme_kind": "market",
+  "hook": "The customers who made this stock soar had never been born.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+   "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum",
+   "https://fortune.com/article/those-daring-young-con-men-of-equity-funding",
+   "https://fortune.com/2025/11/30/fortune-archives-those-daring-young-con-men-of-equity-funding/",
+   "https://www.thinkbrg.com/insights/publications/computer-crime-of-the-century/",
+   "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/equity-funding-scandal"
+  ],
+  "buffer": {
+   "instagram": "6b305b9608ffecf39eb2ac06",
+   "tiktok": "6b305b96e8ca6160c7077cf9 (30-s cut, 34.1 s)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-27T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs out of characters: 9,980 of 10,000 used)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-0144.mp4",
+  "media_tt": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-0144_tt.mp4",
+  "cta": "Would you have checked the customers first? Yes or no.",
+  "sets": [
+   "sunny 1970s Los Angeles boulevard with palm trees, glass towers and an EQUITY FUNDING sign (by night: a red phone booth, the ex-employee on the phone 'It's all fake.')",
+   "mustard-and-orange 1970s insurance office: typewriter desks, filing cabinets, a growing tower of manila policy folders; frame-0 camera drops onto the tower through a blizzard of policies (title CUSTOMERS NEVER BORN); by lamplight the tower climbs; a BANKRUPT sign drops over the company name",
+   "marble REINSURANCE hall: long counter, bowler-hatted teller trading a money bag for folders (CASH, PAID OUT)",
+   "metaphor: white paper-people ward — pale paper customers on beds, heart monitors wired to one big COMPUTER (NEVER BORN, INVENTED, ALIVE, a flatline + halo, NEW BILL)",
+   "analogy/payoff: purple stage where giant credit cards stack (THIS MONTH, NEW CARD...) into a tower that crashes on 'can't.'",
+   "Walt's 1970s kitchen: orange table, tiled walls, TV with the share-price line that dives, 100 SHARES certificate greying ($300 MILLION LOST), end shot"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.02,
+  "duration": 54.5
  }
 ]

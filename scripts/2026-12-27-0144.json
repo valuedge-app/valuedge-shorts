@@ -1,0 +1,173 @@
+{
+ "slug": "2026-12-27-0144",
+ "title": "Customers Who Were Never Born",
+ "film": true,
+ "seed": 83,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Walt (the viewer 'you'), the clerks, the paper people, the reinsurer and every set are invented cartoon illustrations. No real executive, employee or analyst is depicted or named; no living person; no real company logo (the company name appears only as plain painted words).",
+ "hook": "The customers who made this stock soar had never been born.",
+ "tiktok_beats": [
+  0,
+  2,
+  3,
+  5,
+  6,
+  7,
+  9,
+  11,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "The customers who made this stock soar had never been born."
+  },
+  {
+   "text": "The early seventies. You own Equity Funding, a fast-growing life insurer."
+  },
+  {
+   "text": "Its secret: new policies, sold on to bigger insurers for cash."
+  },
+  {
+   "text": "The people on them were invented: names, ages, medical files."
+  },
+  {
+   "text": "A computer kept them alive."
+  },
+  {
+   "text": "Fake customers pay no premiums. So who paid?"
+  },
+  {
+   "text": "You see, it's paying this month's card with a new card."
+  },
+  {
+   "text": "So every year, it invented more people to cover the last batch."
+  },
+  {
+   "text": "Some fake people even died, for the death benefits."
+  },
+  {
+   "text": "By the end, two billion dollars of it was fiction."
+  },
+  {
+   "text": "In March nineteen seventy-three, a former employee called an analyst."
+  },
+  {
+   "text": "Within weeks it went bankrupt, and shareholders lost about three hundred million dollars."
+  },
+  {
+   "text": "Because every new customer was really a new bill.",
+   "twist": true
+  },
+  {
+   "text": "A lie that pays its own bills must keep growing. Until it can't.",
+   "finale": true
+  },
+  {
+   "text": "Would you have checked the customers first? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Equity Funding Corporation of America was founded in 1960 in Los Angeles and went public in 1964; it sold mutual funds and life insurance.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum"
+   ]
+  },
+  {
+   "claim": "It was presented as a fast-growing insurer (Wikipedia: one of the ten largest and fastest growing; Sage: stock rose on average 166 percent a year).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/equity-funding-scandal"
+   ]
+  },
+  {
+   "claim": "It sold (reinsured) policies to other insurers (reinsurers) for cash, and many of those policies were bogus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum",
+    "https://fortune.com/article/those-daring-young-con-men-of-equity-funding"
+   ]
+  },
+  {
+   "claim": "Fake applications had invented names, ages and medical histories.",
+   "sources": [
+    "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/equity-funding-scandal",
+    "https://fortune.com/article/those-daring-young-con-men-of-equity-funding"
+   ]
+  },
+  {
+   "claim": "A computer system was used to create and maintain the fictitious policies.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://www.thinkbrg.com/insights/publications/computer-crime-of-the-century/",
+    "https://fortune.com/article/those-daring-young-con-men-of-equity-funding"
+   ]
+  },
+  {
+   "claim": "It created more fake policies to pay the premiums owed on the earlier fake ones.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum"
+   ]
+  },
+  {
+   "claim": "It sometimes claimed fake policyholders had died and collected the death benefits.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum"
+   ]
+  },
+  {
+   "claim": "About two billion dollars of insurance was fictitious (Fortune: $2 billion of $3 billion in force phony; BRG: about $2 billion fraud).",
+   "sources": [
+    "https://fortune.com/article/those-daring-young-con-men-of-equity-funding",
+    "https://www.thinkbrg.com/insights/publications/computer-crime-of-the-century/"
+   ]
+  },
+  {
+   "claim": "In March 1973 former employee Ronald Secrist blew the whistle to securities analyst Ray Dirks (not named in the video).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum"
+   ]
+  },
+  {
+   "claim": "Trading was halted and the company filed for bankruptcy on April 5, 1973, weeks later; then the second-largest US bankruptcy.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum",
+    "https://fortune.com/2025/11/30/fortune-archives-those-daring-young-con-men-of-equity-funding/",
+    "https://www.thinkbrg.com/insights/publications/computer-crime-of-the-century/"
+   ]
+  },
+  {
+   "claim": "Investors lost about $300 million.",
+   "sources": [
+    "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum",
+    "https://fortune.com/2025/11/30/fortune-archives-those-daring-young-con-men-of-equity-funding/"
+   ]
+  },
+  {
+   "claim": "Twenty-two people were convicted or pled guilty (not in narration).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+    "https://www.thinkbrg.com/insights/publications/computer-crime-of-the-century/"
+   ]
+  }
+ ],
+ "caption": "The customers who made this stock soar had never been born.\nEquity Funding sold life insurance policies on to bigger insurers for cash. Tens of thousands of the people on them were invented, kept alive by a computer. To pay for the old fakes it invented new ones, and some fake people even \"died\" for the death benefits. In April 1973 it went bankrupt and shareholders lost about $300 million.\n#investing #stockmarket #markethistory #fraud #valueinvesting #longterminvesting\nWould you have checked the customers first? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "This Insurer's Customers Were Never Born. Wall Street Found Out Too Late",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Equity_Funding_Corporation_of_America",
+  "https://moneyweek.com/507465/great-frauds-in-history-stanley-goldblum",
+  "https://fortune.com/article/those-daring-young-con-men-of-equity-funding",
+  "https://fortune.com/2025/11/30/fortune-archives-those-daring-young-con-men-of-equity-funding/",
+  "https://www.thinkbrg.com/insights/publications/computer-crime-of-the-century/",
+  "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/equity-funding-scandal"
+ ]
+}
