@@ -6516,5 +6516,40 @@
   "shots": 24,
   "avg_shot_s": 2.1,
   "duration": 50.4
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "2026-12-27-0944",
+  "title": "Not Into His Pocket",
+  "yt_title": "Do Fast-Growing Economies Give Better Stock Returns? 100 Years of Data Say No",
+  "story": "Myth vs data: faster economic growth does not mean better stock returns. Ritter (Pacific-Basin Finance Journal 2005): 16 countries 1900-2002, correlation of real stock returns and real per-capita GDP growth -0.37 (weak, p=0.16; Marginal Revolution). Later: -0.39 for 19 developed countries 1900-2011 (Alpha Architect / Ritter 2012), -0.31 for 1900-2019 (Hsu, Ritter, Wool, Zhao 2022). Why: new capital goes to new firms and new shares; competition passes gains to workers and shoppers; investors overpay for expected growth. Rocket Ron, 'you', mall/corner-shop analogy and all sets are illustrations; professor only mentioned; no country named; no living person depicted.",
+  "theme": "market myth vs data: economic growth vs stock returns",
+  "theme_kind": "market",
+  "hook": "Booming economies didn't pay their stock investors more. If anything, less.",
+  "sources": [
+   "https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf",
+   "https://marginalrevolution.com/marginalrevolution/2005/11/economic_growth-2.html",
+   "https://alphaarchitect.com/2014/01/finance-mythbuster-economic-growth-doesnt-help-investors/",
+   "https://site.warrington.ufl.edu/ritter/files/Emerging-Markets-Returns.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b30ca1f6a8dfd2bf799600d",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-28T08:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs out of characters: 9,980 of 10,000 used)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-27/2026-12-27-0944.mp4",
+  "cta": "Would you bet on the fastest grower?",
+  "sets": [
+   "smoky 1900 boomtown: cobbled street of brick mills (RAILWAY, STEEL WORKS, NEW FACTORY), tall smoking chimneys, a SHARES FOR SALE stall with a top-hat broker; frame-0 camera rush up the street (title DOES GROWTH MAKE YOU RICHER?); sunset and golden versions, end shot here",
+   "1900 map room: book walls, THE WORLD, 1900 wall map, giant spinning globe, desk lamp, red rug",
+   "lecture hall: chalkboard GROWTH vs STOCK RETURNS with 16 chalk dots, a rising 'expected' line that flips to slope down (BACKWARDS!, SAME!), rows of desks",
+   "modern town (analogy): blue-glass MEGA MALL with GRAND OPENING banner and shoppers streaming in, tiny CORNER SHOP where you wait behind the counter ('Hello?')",
+   "amber copper-pipe stage (metaphor): GROWTH riser feeding four spouts into NEW SHARES / WORKERS / SHOPPERS buckets that fill, and Ron's tiny bucket that only drips; payoff: last coin pings off its rim and the empty bucket tips on 'pocket.'"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.04,
+  "duration": 55.2
  }
 ]

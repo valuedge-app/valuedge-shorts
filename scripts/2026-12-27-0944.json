@@ -1,0 +1,50 @@
+{
+ "slug": "2026-12-27-0944",
+ "title": "Not Into His Pocket",
+ "film": true,
+ "seed": 61,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Rocket Ron, the viewer 'you', the shoppers, the broker and every set (boomtown, map room, lecture hall, mall town, pipe stage) are invented cartoon illustrations. The finance professor (Jay Ritter) is only mentioned, never shown or named on screen; no living person is depicted; no real company, country flag or logo appears.",
+ "hook": "Booming economies didn't pay their stock investors more. If anything, less.",
+ "tiktok_beats": [0, 1, 2, 5, 6, 7, 8, 12, 13, 14],
+ "beats": [
+  {"text": "Booming economies didn't pay their stock investors more. If anything, less."},
+  {"text": "Imagine it's nineteen hundred, and you pick one country's stocks for a century."},
+  {"text": "Your cousin, Rocket Ron, picks the economy that will grow fastest."},
+  {"text": "Factories boom. Surely his shares boom too."},
+  {"text": "A finance professor later checked sixteen countries, nineteen hundred to two thousand two."},
+  {"text": "Faster growth, better stock returns? If anything, the link ran backwards."},
+  {"text": "So how does a booming country short-change its shareholders?"},
+  {"text": "You see, when a mall opens, your town grows. Your corner shop doesn't."},
+  {"text": "Growth needs fresh money, so new companies and new shares collect much of it."},
+  {"text": "Competition hands more to workers and shoppers."},
+  {"text": "And investors tend to prepay for growth everyone expects."},
+  {"text": "Later studies with more years found the same backwards link."},
+  {"text": "Ron was right about the economy.", "twist": true},
+  {"text": "It grew. Just not into his pocket.", "finale": true},
+  {"text": "Would you bet on the fastest grower?", "cta": true}
+ ],
+ "facts": [
+  {"claim": "Jay Ritter (University of Florida), 'Economic growth and equity returns', Pacific-Basin Finance Journal 2005: across 16 countries over 1900-2002 the correlation between compounded real stock returns and real per capita GDP growth was negative, -0.37 (p = 0.16, i.e. weak). Narration: 'sixteen countries, nineteen hundred to two thousand two', 'if anything, the link ran backwards'.",
+   "sources": ["https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf", "https://marginalrevolution.com/marginalrevolution/2005/11/economic_growth-2.html"]},
+  {"claim": "Later studies with more years found the same weak negative link: -0.39 for 19 developed countries 1900-2011 (Ritter 2012, via Alpha Architect) and -0.31 (p = 0.17) for developed markets 1900-2019 (Hsu, Ritter, Wool, Zhao 2022). Ritter 2005 also cites Dimson, Marsh and Staunton finding a negative correlation for 1900-2000.",
+   "sources": ["https://alphaarchitect.com/2014/01/finance-mythbuster-economic-growth-doesnt-help-investors/", "https://site.warrington.ufl.edu/ritter/files/Emerging-Markets-Returns.pdf", "https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf"]},
+  {"claim": "Why: growth from new capital (savings invested in new firms and new equity issues) does not accrue to existing shareholders; new listings grow market value without raising earnings per share.",
+   "sources": ["https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf", "https://site.warrington.ufl.edu/ritter/files/Emerging-Markets-Returns.pdf", "https://alphaarchitect.com/2014/01/finance-mythbuster-economic-growth-doesnt-help-investors/"]},
+  {"claim": "Why: competition passes technology gains to workers (higher wages) and consumers (lower prices) rather than to returns on capital.",
+   "sources": ["https://site.warrington.ufl.edu/ritter/files/Emerging-Markets-Returns.pdf", "https://alphaarchitect.com/2014/01/finance-mythbuster-economic-growth-doesnt-help-investors/", "https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf"]},
+  {"claim": "Why: investors may overpay for expected growth; high valuations in high-growth countries lower later returns.",
+   "sources": ["https://alphaarchitect.com/2014/01/finance-mythbuster-economic-growth-doesnt-help-investors/", "https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf"]},
+  {"claim": "Illustrative only: Rocket Ron, 'you' picking a country in 1900, the mall and corner-shop analogy; no country is named.",
+   "sources": []}
+ ],
+ "caption": "Booming economies didn't pay their stock investors more. If anything, less.\nA finance professor compared 16 countries from 1900 to 2002: faster economic growth did not mean better stock returns. If anything, the link ran backwards, and later studies with more years found the same.\nMuch of the growth went to new companies and new shares, to workers and shoppers, and investors often paid up front for it.\n#investing #stockmarket #longterminvesting #valueinvesting #economy #stockmarkethistory\nWould you bet on the fastest grower?\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Do Fast-Growing Economies Give Better Stock Returns? 100 Years of Data Say No",
+ "sources": [
+  "https://site.warrington.ufl.edu/ritter/files/2015/04/Economic-growth-and-equity-returns-2005.pdf",
+  "https://marginalrevolution.com/marginalrevolution/2005/11/economic_growth-2.html",
+  "https://alphaarchitect.com/2014/01/finance-mythbuster-economic-growth-doesnt-help-investors/",
+  "https://site.warrington.ufl.edu/ritter/files/Emerging-Markets-Returns.pdf"
+ ]
+}
