@@ -1,0 +1,137 @@
+{
+ "slug": "2027-01-01-1744",
+ "title": "Paid for the Boredom",
+ "film": true,
+ "seed": 68,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Rollercoaster Rick, the viewer 'you', the neighbour houses, the envelopes, carnival, lottery kiosk, party and every set are invented cartoon illustrations. The researchers (Baker, Bradley, Wurgler) and Haugen & Heins are only mentioned in the caption/facts, never shown; no living person depicted; no real company or logo.",
+ "hook": "The wildest stocks on Wall Street paid less than the sleepiest ones.",
+ "tiktok_beats": [
+  0,
+  1,
+  2,
+  6,
+  7,
+  8,
+  9,
+  10,
+  14,
+  15
+ ],
+ "beats": [
+  {
+   "text": "The wildest stocks on Wall Street paid less than the sleepiest ones."
+  },
+  {
+   "text": "Imagine it's nineteen sixty-eight. You put a dollar in America's calmest stocks."
+  },
+  {
+   "text": "Your neighbour, Rollercoaster Rick, puts his dollar into the wildest."
+  },
+  {
+   "text": "Rick checks prices so often, his phone cord's in knots."
+  },
+  {
+   "text": "Every textbook says more risk, more reward."
+  },
+  {
+   "text": "Four decades later, three researchers run the numbers."
+  },
+  {
+   "text": "Your calm dollar has grown to more than fifty dollars."
+  },
+  {
+   "text": "Rick's wild dollar? About sixty cents."
+  },
+  {
+   "text": "So how can more risk pay less?"
+  },
+  {
+   "text": "You see, it's like a lottery ticket."
+  },
+  {
+   "text": "People happily overpay for a tiny chance of getting rich."
+  },
+  {
+   "text": "Wild stocks feel like tickets, so buyers bid them up."
+  },
+  {
+   "text": "And a stock you overpay for earns you less later."
+  },
+  {
+   "text": "Meanwhile, boring stocks stay cheap. Nobody brags about them at parties.",
+   "twist": true
+  },
+  {
+   "text": "Rick paid for the thrill. You got paid for the boredom.",
+   "finale": true
+  },
+  {
+   "text": "Would you own the boring stocks? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Baker, Bradley and Wurgler ('Benchmarks as Limits to Arbitrage: Understanding the Low-Volatility Anomaly', Financial Analysts Journal 2011) sorted US stocks (CRSP) each month into five groups by trailing volatility, January 1968 to December 2008; the lowest-volatility group beat the highest.",
+   "sources": [
+    "https://anderson.ucla.edu/document/77984",
+    "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf",
+    "https://www.stern.nyu.edu/experience-stern/faculty-research/uat_024454"
+   ]
+  },
+  {
+   "claim": "$1 in the lowest-volatility portfolio in Jan 1968 grew to more than $50 by Dec 2008 (published FAJ version $59.55; working paper $56.38; nominal, before costs).",
+   "sources": [
+    "https://anderson.ucla.edu/document/77984",
+    "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf"
+   ]
+  },
+  {
+   "claim": "$1 in the highest-volatility portfolio was worth about 60 cents (FAJ: 58 cents; working paper $0.61); less than 10 cents in real terms.",
+   "sources": [
+    "https://anderson.ucla.edu/document/77984",
+    "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf"
+   ]
+  },
+  {
+   "claim": "Three researchers: Malcolm Baker (Harvard), Brendan Bradley (Acadian Asset Management), Jeffrey Wurgler (NYU Stern).",
+   "sources": [
+    "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf",
+    "https://www.stern.nyu.edu/experience-stern/faculty-research/uat_024454",
+    "https://ideas.repec.org/a/taf/ufajxx/v67y2011i1p40-54.html"
+   ]
+  },
+  {
+   "claim": "Explanation: investors treat volatile stocks like lottery tickets and overpay (plus overconfidence, representativeness), and fixed-benchmark mandates keep managers from correcting it; overpriced stocks earn lower future returns.",
+   "sources": [
+    "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf",
+    "https://alphaarchitect.com/2015/03/why-the-low-volatility-anomaly-exists",
+    "https://www.stern.nyu.edu/experience-stern/faculty-research/uat_024454",
+    "https://www.robeco.com/en-us/insights/2021/11/low-volatility-defies-the-basic-finance-principles-of-risk-and-reward"
+   ]
+  },
+  {
+   "claim": "Haugen and Heins first reported that less volatile US stock portfolios earned more (1972 paper on 1926-1969, published JFQA Dec 1975).",
+   "sources": [
+    "https://www.bnpparibas-am.com/en-se/portfolio-perspectives/the-low-volatility-anomaly-still-going-strong-after-50-years/",
+    "https://www.robeco.com/en-us/insights/2021/11/low-volatility-defies-the-basic-finance-principles-of-risk-and-reward"
+   ]
+  },
+  {
+   "claim": "Rick, the phone cord joke, the lottery analogy staging, the party and 'nobody brags' are illustrations.",
+   "sources": []
+  }
+ ],
+ "caption": "The wildest stocks on Wall Street paid less than the sleepiest ones.\nA study of US stocks from 1968 to 2008 put $1 in the calmest fifth and $1 in the wildest fifth. The calm dollar grew to more than $50. The wild dollar ended near 60 cents. The likely reason: investors overpay for lottery-ticket stocks.\nRick paid for the thrill. You got paid for the boredom.\n#investing #stockmarket #longterminvesting #valueinvesting #lowvolatility #behavioralfinance\nWould you own the boring stocks? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Do Riskier Stocks Pay More? $1 in the Wildest Stocks Became 60 Cents (1968-2008)",
+ "sources": [
+  "https://anderson.ucla.edu/document/77984",
+  "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf",
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/uat_024454",
+  "https://alphaarchitect.com/2015/03/why-the-low-volatility-anomaly-exists",
+  "https://www.bnpparibas-am.com/en-se/portfolio-perspectives/the-low-volatility-anomaly-still-going-strong-after-50-years/",
+  "https://www.robeco.com/en-us/insights/2021/11/low-volatility-defies-the-basic-finance-principles-of-risk-and-reward"
+ ]
+}

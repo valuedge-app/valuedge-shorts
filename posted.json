@@ -6592,5 +6592,47 @@
   "shots": 26,
   "avg_shot_s": 2.05,
   "duration": 53.2
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "2027-01-01-1744",
+  "title": "Paid for the Boredom",
+  "yt_title": "Do Riskier Stocks Pay More? $1 in the Wildest Stocks Became 60 Cents (1968-2008)",
+  "story": "Low-volatility anomaly: Baker, Bradley & Wurgler (Financial Analysts Journal 2011; NYU working paper 2009) sorted CRSP US stocks monthly into volatility fifths, Jan 1968-Dec 2008: $1 in the calmest fifth grew to more than $50 (FAJ $59.55; WP $56.38), $1 in the wildest ended near 60 cents (FAJ $0.58; WP $0.61), nominal, before costs. Explanations: lottery-ticket preference, overconfidence, benchmark mandates (paper, NYU Stern summary, Alpha Architect). First reported by Haugen & Heins (1972 paper, JFQA 1975; BNP Paribas AM, Robeco). Rollercoaster Rick, 'you', the jars, the lottery kiosk, the party and all sets are illustrations; researchers only mentioned; no living person depicted.",
+  "theme": "risk vs return myth: low-volatility anomaly (lottery-ticket stocks)",
+  "theme_kind": "market",
+  "hook": "The wildest stocks on Wall Street paid less than the sleepiest ones.",
+  "sources": [
+   "https://anderson.ucla.edu/document/77984",
+   "https://archive.nyu.edu/bitstream/2451/29537/2/wp0929.pdf",
+   "https://www.stern.nyu.edu/experience-stern/faculty-research/uat_024454",
+   "https://alphaarchitect.com/2015/03/why-the-low-volatility-anomaly-exists",
+   "https://www.bnpparibas-am.com/en-se/portfolio-perspectives/the-low-volatility-anomaly-still-going-strong-after-50-years/",
+   "https://www.robeco.com/en-us/insights/2021/11/low-volatility-defies-the-basic-finance-principles-of-risk-and-reward"
+  ],
+  "buffer": {
+   "instagram": "6b37d36457624d7ef7d451dd",
+   "tiktok": "6b37d365392b2fb2d3c7abfe (30-s cut, 32.3 s)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2027-01-02T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs out of characters: 9,980 of 10,000 used; resets 2027-01-17)",
+  "cta": "Would you own the boring stocks? Yes or no.",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2027-01-01/2027-01-01-1744.mp4",
+  "media_tt": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2027-01-01/2027-01-01-1744_tt.mp4",
+  "duration_s": 52.766667,
+  "tt_seconds": 32.3,
+  "lufs": "-14.5",
+  "opening": "frame 0: camera rides behind a yellow roller-coaster car plunging down the drop at a night carnival, Rick screaming (title DO RISKY STOCKS PAY MORE?)",
+  "sets": [
+   "night carnival: red roller coaster (THE WILD ONE bulb sign) vs striped merry-go-round with wooden horses, strings of bulbs; hook, finale and end shot here",
+   "1968 mustard kitchen: green-check floor, CALM and WILD glass jars on the table, rising coin stack, yellow wall phone whose cord ties Rick in knots, textbook MORE RISK = MORE REWARD slamming down",
+   "2008 night office: glowing screen drawing the curve, printer spitting pages, three empty chairs (researchers never shown)",
+   "corner-store lottery counter (analogy): LOTTERY bulb sign, JACKPOT! poster, a line of customers paying for tickets, TINY CHANCE insert",
+   "purple auction stage (metaphor): bidders raise hands and a golden WILD STOCK ticket's tag climbs $1->$4, then sinks into its pedestal (LESS LATER); a grey CALM STOCK box sits alone at $1 (CHEAP)",
+   "1970s house party: purple wallpaper, disco ball, Rick brags 'Mine tripled!'; payoff: money bag thumps onto you on the merry-go-round on 'boredom.' (KA-CHING!)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.03
  }
 ]
