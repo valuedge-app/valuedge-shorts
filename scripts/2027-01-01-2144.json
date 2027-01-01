@@ -1,0 +1,145 @@
+{
+ "slug": "2027-01-01-2144",
+ "title": "The Switch Nobody Deleted",
+ "film": true,
+ "seed": 71,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Sleepy Sam, the viewer 'you', the server-robot, Power Peg shown as a dusty robot, the house with the light switch and every set are invented cartoon illustrations. The real technician is unnamed in the SEC order and is not depicted as a real person; no living person depicted; no real company logo (Knight's name appears only as plain text).",
+ "hook": "One forgotten switch burned nearly half a billion dollars in forty-five minutes.",
+ "tiktok_beats": [
+  0,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "One forgotten switch burned nearly half a billion dollars in forty-five minutes."
+  },
+  {
+   "text": "Twenty-twelve. You own shares of Knight Capital, a giant stock trader."
+  },
+  {
+   "text": "Sleepy Sam loads new code onto eight servers. He misses one."
+  },
+  {
+   "text": "The market opens, and server eight wakes up hungry."
+  },
+  {
+   "text": "It fires four million orders, like a toddler with a credit card."
+  },
+  {
+   "text": "How does one machine go that crazy?"
+  },
+  {
+   "text": "You see, it's like relabeling an old light switch."
+  },
+  {
+   "text": "But one room still has the old wiring."
+  },
+  {
+   "text": "Knight reused a switch that once started a program called Power Peg."
+  },
+  {
+   "text": "Nobody had used it in nine years. Nobody deleted it."
+  },
+  {
+   "text": "On server eight, it woke up and never knew when to stop."
+  },
+  {
+   "text": "In two days, your shares lose three quarters of their value."
+  },
+  {
+   "text": "Rescuers take over seventy percent of the company.",
+   "twist": true
+  },
+  {
+   "text": "The new code was perfect. The old code sank you.",
+   "finale": true
+  },
+  {
+   "text": "Would you own just one stock? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On August 1, 2012, in roughly the first 45 minutes after the open, Knight's router sent more than 4 million orders (4 million executions in 154 stocks, 397 million+ shares) while trying to fill 212 customer orders",
+   "sources": [
+    "https://www.sec.gov/news/press-release/2013-222",
+    "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902",
+    "https://en.wikipedia.org/wiki/Knight_Capital_Group"
+   ]
+  },
+  {
+   "claim": "Loss: $460 million per the SEC order (company said $440 million on Aug 2, 2012) -> narrated as 'nearly half a billion dollars'",
+   "sources": [
+    "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902",
+    "https://www.npr.org/sections/thetwo-way/2012/08/02/157824026/knight-capital-says-it-lost-440-million-because-of-computer-glitch",
+    "https://engineering.purdue.edu/ee695b/public-web/handouts/References/DependabilityInTheNews/knight_capital_trading_glitch_nytimes_2012.pdf"
+   ]
+  },
+  {
+   "claim": "A technician did not copy the new RLP code to one of the eight SMARS servers",
+   "sources": [
+    "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902",
+    "https://smartbear.com/blog/bug-day-460m-loss/"
+   ]
+  },
+  {
+   "claim": "The new code repurposed a flag formerly used to activate Power Peg; Power Peg had not been used since 2003 (nine years) but was still in the code; the code no longer tracked filled shares so it kept sending orders",
+   "sources": [
+    "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902",
+    "https://smartbear.com/blog/bug-day-460m-loss/"
+   ]
+  },
+  {
+   "claim": "Knight acquired several billion dollars of unwanted positions (~$3.5bn net long in 80 stocks, ~$3.15bn net short in 74 stocks)",
+   "sources": [
+    "https://www.sec.gov/news/press-release/2013-222",
+    "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902"
+   ]
+  },
+  {
+   "claim": "Knight was the largest trader of US equities (~17% of NYSE and Nasdaq volume; SEC: ~10% of all listed US equity trading)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Knight_Capital_Group",
+    "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902"
+   ]
+  },
+  {
+   "claim": "Shares fell 32% on Wednesday Aug 1 and 63% more on Thursday to $2.58: about 75% of the equity value gone in two days",
+   "sources": [
+    "https://engineering.purdue.edu/ee695b/public-web/handouts/References/DependabilityInTheNews/knight_capital_trading_glitch_nytimes_2012.pdf",
+    "https://en.wikipedia.org/wiki/Knight_Capital_Group"
+   ]
+  },
+  {
+   "claim": "Rescue: $400 million of convertible preferred from investors incl. Jefferies, Blackstone, Getco, TD Ameritrade, Stifel, Stephens, for a stake of a little more than 70% (73%)",
+   "sources": [
+    "https://www.nbcnews.com/business/markets/knight-capital-gets-400-million-lifeline-flna926363",
+    "https://www.huffingtonpost.com/entry/knight-capital-group-rescue_n_1746375.html",
+    "https://en.wikipedia.org/wiki/Knight_Capital_Group"
+   ]
+  }
+ ],
+ "caption": "One forgotten switch burned nearly half a billion dollars in forty-five minutes.\nAugust 2012: new trading code went onto seven of Knight Capital's eight servers. On the eighth, a reused switch woke Power Peg, a program nobody had used since 2003. Four million orders later, shareholders lost three quarters of their value in two days, and rescuers took more than 70% of the company.\nThe risk wasn't in the balance sheet. It was in a forgotten line of code.\n#investing #stockmarket #longterminvesting #diversification #wallstreet #riskmanagement\nWould you own just one stock? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "One Forgotten Switch Cost Nearly Half a Billion Dollars in 45 Minutes (Knight Capital, 2012)",
+ "sources": [
+  "https://www.sec.gov/news/press-release/2013-222",
+  "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902",
+  "https://en.wikipedia.org/wiki/Knight_Capital_Group",
+  "https://www.npr.org/sections/thetwo-way/2012/08/02/157824026/knight-capital-says-it-lost-440-million-because-of-computer-glitch",
+  "https://engineering.purdue.edu/ee695b/public-web/handouts/References/DependabilityInTheNews/knight_capital_trading_glitch_nytimes_2012.pdf",
+  "https://smartbear.com/blog/bug-day-460m-loss/",
+  "https://www.nbcnews.com/business/markets/knight-capital-gets-400-million-lifeline-flna926363",
+  "https://www.huffingtonpost.com/entry/knight-capital-group-rescue_n_1746375.html"
+ ]
+}
