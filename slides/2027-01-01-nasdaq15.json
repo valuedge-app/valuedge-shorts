@@ -1,0 +1,100 @@
+{
+ "slug": "2027-01-01-nasdaq15",
+ "title": "Nasdaq top buyers of March 2000 waited 15 years to break even (5,048.62 -> 1,114.11 -> 5,056.06)",
+ "film": "films/slides/2027-01-01-nasdaq15.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "step story",
+ "slides": [
+  {
+   "text": "nasdaq top buyers\nwaited 15 years\nto break even",
+   "position": "top",
+   "size": 90
+  },
+  {
+   "text": "march 10, 2000:\nthe nasdaq closes\nat a record 5,048",
+   "position": "top"
+  },
+  {
+   "text": "oct 9, 2002: 1,114.\n$10,000 → $2,207.\ndown 78%",
+   "position": "top"
+  },
+  {
+   "text": "march 9, 2009:\n1,268. nine years in,\nstill down 75%",
+   "position": "top"
+  },
+  {
+   "text": "april 23, 2015:\n5,056. new record.\nback to even",
+   "position": "top"
+  },
+  {
+   "text": "be honest: could you\nhold 15 years\njust to break even?",
+   "position": "top"
+  }
+ ],
+ "caption": "Nasdaq dot-com crash recovery: from the record close of 5,048.62 on March 10, 2000 to 1,114.11 on Oct 9, 2002 (-78%), still 1,268.64 on March 9, 2009, and back to a record close of 5,056.06 only on April 23, 2015, 15 years later.\nNasdaq Composite closing prices; price index, before dividends and inflation; $10,000 follows the index, not a real fund. History, not a prediction.\nBe honest: could you hold 15 years just to break even?\n\n#nasdaq #dotcombubble #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "Nasdaq after the dot-com crash: 15 years to break even (2000-2015)",
+ "hashtags": [
+  "#nasdaq",
+  "#dotcombubble",
+  "#stockmarkethistory"
+ ],
+ "hook_alternatives": [
+  "the nasdaq's top took 15 years to return",
+  "bought the nasdaq top? see you in 2015",
+  "$10,000 at the nasdaq top became $2,207",
+  "the 15-year wait after the dot-com top",
+  "nine years later, still down 75%",
+  "the nasdaq record nobody beat for 15 years",
+  "what holding the dot-com top really felt like"
+ ],
+ "facts": [
+  {
+   "claim": "Nasdaq Composite record close 5,048.62 on March 10, 2000",
+   "sources": [
+    "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/: previous record '5,048.62', hit on March 10, 2000",
+    "https://en.wikipedia.org/wiki/Closing_milestones_of_the_Nasdaq_Composite: 'This was the Nasdaq's close at the peak on March 10, 2000' (5,048.62)",
+    "https://www.foxbusiness.com/markets/milestones-for-the-nasdaq-composite-index: 'March 10, 2000: Closes at a record high of 5,048'"
+   ]
+  },
+  {
+   "claim": "2002 low close 1,114.11 on Oct 9, 2002; -78% from the 2000 peak",
+   "sources": [
+    "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/: 'a 2002 low of 1,114.11', 'lost 78.4% of its value from the 2000 peak to its 2002 low 31 months later'",
+    "https://www.foxbusiness.com/markets/milestones-for-the-nasdaq-composite-index: 'Oct. 9, 2002: Closes at 1,114'",
+    "https://en.wikipedia.org/wiki/Nasdaq_Composite: 'fell 78% from its peak by October 2002'"
+   ]
+  },
+  {
+   "claim": "$10,000 -> $2,207 at the 2002 low (index ratio)",
+   "sources": [
+    "computed: 10,000 x 1,114.11 / 5,048.62 = 2,206.8, from the two closes above"
+   ]
+  },
+  {
+   "claim": "March 9, 2009 close 1,268.64; still down 75% nine years after the peak",
+   "sources": [
+    "https://moneydaily.blogspot.com/2009/03/no-news-stocks-lose.html: Monday March 9, 2009 'NASDAQ 1,268.64, -25.21 (1.95%)'",
+    "https://www.davemanuel.com/2010/03/10/one-year-ago-today/: 'One year ago today, the NASDAQ closed at 1,268.64'",
+    "computed: 1,268.64 / 5,048.62 - 1 = -74.9%"
+   ]
+  },
+  {
+   "claim": "First close above the 2000 record: 5,056.06 on April 23, 2015, 15 years later",
+   "sources": [
+    "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/: 'a record close of 5,056.06'",
+    "https://en.wikipedia.org/wiki/Closing_milestones_of_the_Nasdaq_Composite: milestone table '5,048.62 | 5,056.06 | April 23, 2015'",
+    "https://en.wikipedia.org/wiki/Nasdaq_Composite: 'set a new record closing high for the first time in 15 years' on April 23, 2015"
+   ]
+  },
+  {
+   "claim": "Price only: with dividends the recovery came earlier (total return new high June 2014) - hence 'price index, before dividends' in the caption",
+   "sources": [
+    "https://dqydj.com/nasdaq-drawdown-history/: total-return recovery June 2014; price-only recovery February 2015 (monthly data)"
+   ]
+  }
+ ],
+ "set": "small home study under the eaves (blue wallpaper, beige 2000-era computer whose screen draws the Nasdaq path to that slide's date and close, desk lamp, hanging lamp, shelf, rug, potted fig growing over the years); character Dana in a mustard cardigan, hair greying by 2015"
+}

@@ -1217,9 +1217,9 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "reach": 215,
-   "avg_watch_s": 2.87,
-   "updated": "2026-12-25T20:51:27.132Z"
+   "reach": 226,
+   "avg_watch_s": 2.51,
+   "updated": "2027-01-01T14:06:21.815Z"
   },
   "stats_instagram": {
    "views": 9,
@@ -1237,7 +1237,7 @@
    "shares": 0,
    "saves": 0,
    "reach": 2,
-   "updated": "2026-12-26T13:05:45.933Z"
+   "updated": "2027-01-01T14:55:26.286Z"
   }
  },
  {
@@ -1326,7 +1326,16 @@
   "instagram_post_id": null,
   "instagram_status": "not posted (run stopped after the TikTok error)",
   "set": "tinkerer's garage workshop at night: concrete walls/floor, workbench with monitor showing the price path, pegboard, cardboard boxes, hanging work lamp, hourglass; Dee in red flannel and teal beanie",
-  "stats_note_2026-12-20": "TikTok views (Buffer, updated 2026-12-20 18:24Z): top 3 santa 312, brkdips 312, dow1000 259 - famous market names on slide 1; bottom 3 groner 113, zerostocks 114, spiva 115 - lesser-known names/a study/a year-first hook. Instagram carousels: dow1000 2 views, winners 9. No slideshow comments."
+  "stats_note_2026-12-20": "TikTok views (Buffer, updated 2026-12-20 18:24Z): top 3 santa 312, brkdips 312, dow1000 259 - famous market names on slide 1; bottom 3 groner 113, zerostocks 114, spiva 115 - lesser-known names/a study/a year-first hook. Instagram carousels: dow1000 2 views, winners 9. No slideshow comments.",
+  "stats": {
+   "views": 199,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "reach": 199,
+   "avg_watch_s": 6.01,
+   "updated": "2027-01-01T14:06:21.814Z"
+  }
  },
  {
   "date": "2026-12-21",
@@ -1417,13 +1426,22 @@
   "instagram_status": "published 2026-12-25T19:12Z (shareNow, 7 images 1080x1350)",
   "published_at": "2026-12-25T19:13:13Z",
   "stats": {
-   "views": 48,
+   "views": 437,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "reach": 0,
-   "avg_watch_s": 4.56,
-   "updated": "2026-12-25T20:51:27.131Z"
+   "reach": 416,
+   "avg_watch_s": 6.85,
+   "updated": "2027-01-01T14:06:21.814Z"
+  },
+  "instagram_stats": {
+   "views": 2,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 1,
+   "updated": "2027-01-01T14:55:26.285Z"
   }
  },
  {
@@ -1522,13 +1540,13 @@
   "instagram_post_id": "6b2ac1d5d6281654a1456a9e",
   "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:32Z",
   "stats": {
-   "views": 421,
+   "views": 423,
    "reactions": 2,
    "comments": 0,
    "shares": 0,
-   "reach": 411,
-   "avg_watch_s": 3.87,
-   "updated": "2026-12-25T20:51:27.131Z"
+   "reach": 414,
+   "avg_watch_s": 3.43,
+   "updated": "2027-01-01T14:06:21.814Z"
   },
   "instagram_stats": {
    "views": 0,
@@ -1537,7 +1555,7 @@
    "shares": 0,
    "saves": 0,
    "reach": 0,
-   "updated": "2026-12-26T13:05:45.962Z"
+   "updated": "2027-01-01T14:55:26.285Z"
   }
  },
  {
@@ -1615,7 +1633,25 @@
    "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-25/2026-12-25-applesplits/ig/slide-06.jpg"
   ],
   "instagram_post_id": "6b2eb5e79150bd720a59c8b9",
-  "instagram_status": "shareNow; Buffer status 'sending', 6 images (1080x1350), no error at 18:28Z"
+  "instagram_status": "shareNow; Buffer status 'sending', 6 images (1080x1350), no error at 18:28Z",
+  "stats": {
+   "views": 420,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "reach": 419,
+   "avg_watch_s": 5.96,
+   "updated": "2027-01-01T14:06:21.814Z"
+  },
+  "instagram_stats": {
+   "views": 2,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 1,
+   "updated": "2027-01-01T14:55:26.285Z"
+  }
  },
  {
   "date": "2026-12-26",
@@ -1708,6 +1744,109 @@
   ],
   "instagram_post_id": "6b3007b56a8dfd2bf7564312",
   "instagram_status": "shareNow; Buffer status 'sending', 7 images (1080x1350), no error at 18:30Z",
-  "stats_note": "stats read 2026-12-26 (Buffer metrics updated 2026-12-25T20:51Z): top 3 bestyears 421, dow1000 323, brkdips 312 (famous index/name + concrete drop or milestone numbers); bottom 3 spiva 115, investorgap 138, dipyears 148 (study/abstract data). Instagram carousels 0-9 views."
+  "stats_note": "stats read 2026-12-26 (Buffer metrics updated 2026-12-25T20:51Z): top 3 bestyears 421, dow1000 323, brkdips 312 (famous index/name + concrete drop or milestone numbers); bottom 3 spiva 115, investorgap 138, dipyears 148 (study/abstract data). Instagram carousels 0-9 views.",
+  "stats": {
+   "views": 428,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "reach": 424,
+   "avg_watch_s": 5.37,
+   "updated": "2027-01-01T14:06:21.814Z"
+  },
+  "instagram_stats": {
+   "views": 2,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 1,
+   "updated": "2027-01-01T14:55:26.284Z"
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "2027-01-01-nasdaq15",
+  "title": "Nasdaq top buyers of March 2000 waited 15 years to break even (5,048.62 -> 1,114.11 -> 5,056.06)",
+  "format": "step story",
+  "hook": "nasdaq top buyers\nwaited 15 years\nto break even",
+  "slide_texts": [
+   "nasdaq top buyers\nwaited 15 years\nto break even",
+   "march 10, 2000:\nthe nasdaq closes\nat a record 5,048",
+   "oct 9, 2002: 1,114.\n$10,000 → $2,207.\ndown 78%",
+   "march 9, 2009:\n1,268. nine years in,\nstill down 75%",
+   "april 23, 2015:\n5,056. new record.\nback to even",
+   "be honest: could you\nhold 15 years\njust to break even?"
+  ],
+  "caption": "Nasdaq dot-com crash recovery: from the record close of 5,048.62 on March 10, 2000 to 1,114.11 on Oct 9, 2002 (-78%), still 1,268.64 on March 9, 2009, and back to a record close of 5,056.06 only on April 23, 2015, 15 years later.\nNasdaq Composite closing prices; price index, before dividends and inflation; $10,000 follows the index, not a real fund. History, not a prediction.\nBe honest: could you hold 15 years just to break even?\n\n#nasdaq #dotcombubble #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "Nasdaq after the dot-com crash: 15 years to break even (2000-2015)",
+  "facts": [
+   {
+    "claim": "Nasdaq Composite record close 5,048.62 on March 10, 2000",
+    "sources": [
+     "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/: previous record '5,048.62', hit on March 10, 2000",
+     "https://en.wikipedia.org/wiki/Closing_milestones_of_the_Nasdaq_Composite: 'This was the Nasdaq's close at the peak on March 10, 2000' (5,048.62)",
+     "https://www.foxbusiness.com/markets/milestones-for-the-nasdaq-composite-index: 'March 10, 2000: Closes at a record high of 5,048'"
+    ]
+   },
+   {
+    "claim": "2002 low close 1,114.11 on Oct 9, 2002; -78% from the 2000 peak",
+    "sources": [
+     "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/: 'a 2002 low of 1,114.11', 'lost 78.4% of its value from the 2000 peak to its 2002 low 31 months later'",
+     "https://www.foxbusiness.com/markets/milestones-for-the-nasdaq-composite-index: 'Oct. 9, 2002: Closes at 1,114'",
+     "https://en.wikipedia.org/wiki/Nasdaq_Composite: 'fell 78% from its peak by October 2002'"
+    ]
+   },
+   {
+    "claim": "$10,000 -> $2,207 at the 2002 low (index ratio)",
+    "sources": [
+     "computed: 10,000 x 1,114.11 / 5,048.62 = 2,206.8, from the two closes above"
+    ]
+   },
+   {
+    "claim": "March 9, 2009 close 1,268.64; still down 75% nine years after the peak",
+    "sources": [
+     "https://moneydaily.blogspot.com/2009/03/no-news-stocks-lose.html: Monday March 9, 2009 'NASDAQ 1,268.64, -25.21 (1.95%)'",
+     "https://www.davemanuel.com/2010/03/10/one-year-ago-today/: 'One year ago today, the NASDAQ closed at 1,268.64'",
+     "computed: 1,268.64 / 5,048.62 - 1 = -74.9%"
+    ]
+   },
+   {
+    "claim": "First close above the 2000 record: 5,056.06 on April 23, 2015, 15 years later",
+    "sources": [
+     "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/: 'a record close of 5,056.06'",
+     "https://en.wikipedia.org/wiki/Closing_milestones_of_the_Nasdaq_Composite: milestone table '5,048.62 | 5,056.06 | April 23, 2015'",
+     "https://en.wikipedia.org/wiki/Nasdaq_Composite: 'set a new record closing high for the first time in 15 years' on April 23, 2015"
+    ]
+   },
+   {
+    "claim": "Price only: with dividends the recovery came earlier (total return new high June 2014) - hence 'price index, before dividends' in the caption",
+    "sources": [
+     "https://dqydj.com/nasdaq-drawdown-history/: total-return recovery June 2014; price-only recovery February 2015 (monthly data)"
+    ]
+   }
+  ],
+  "set": "small home study under the eaves (blue wallpaper, beige 2000-era computer whose screen draws the Nasdaq path to that slide's date and close, desk lamp, hanging lamp, shelf, rug, potted fig growing over the years); character Dana in a mustard cardigan, hair greying by 2015",
+  "buffer_post_id": "6b37f0b77dc5efb2735fd8ee",
+  "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:30Z",
+  "media": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/slide-06.jpg"
+  ],
+  "media_instagram": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/ig/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/ig/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/ig/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/ig/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/ig/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2027-01-01/2027-01-01-nasdaq15/ig/slide-06.jpg"
+  ],
+  "instagram_post_id": "6b37f0cf5871fb99d58f78e3",
+  "instagram_status": "shareNow; Buffer status 'sending', 6 images (1080x1350), no error at 18:30Z",
+  "stats_note": "stats of 2026-12-18..2026-12-26 slideshows refreshed 2027-01-01 (Buffer metrics updated 2027-01-01 14:06Z TikTok / 14:55Z Instagram)"
  }
 ]
