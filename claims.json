@@ -18,5 +18,12 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2027-01-01T17:44:00+02:00",
+  "slug": "2027-01-01-1744",
+  "story": "Low-volatility anomaly: Baker, Bradley & Wurgler (FAJ 2011), $1 in the calmest US stocks 1968-2008 grew to ~$56-60, $1 in the wildest shrank to ~60 cents (lottery-ticket overpaying); first noticed by Haugen & Heins",
+  "theme": "risk vs return myth: low-volatility anomaly (lottery-ticket stocks)",
+  "theme_kind": "market"
  }
 ]
