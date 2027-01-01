@@ -18,5 +18,12 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2027-01-01T21:44:00+02:00",
+  "slug": "2027-01-01-2144",
+  "story": "Knight Capital 1 Aug 2012: one of eight servers missed new code; a repurposed flag woke Power Peg (unused since 2003); 4M+ orders in 45 min, ~$460M loss, shares -75% in two days, $400M rescue for 70%+ stake",
+  "theme": "hidden operational risk / one company can lose most of its value in a morning (single-stock risk)",
+  "theme_kind": "market"
  }
 ]
