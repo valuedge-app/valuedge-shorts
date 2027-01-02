@@ -1,0 +1,148 @@
+{
+ "slug": "2027-01-02-1744",
+ "title": "Less Time to Be Right",
+ "film": true,
+ "seed": 17,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "'You' (Clever Clive), the waiter tray, the office, Moscow street, banquet hall, block tower and yacht are invented cartoon illustrations. No real person is depicted; the Nobel laureates and the founder are not shown or named on screen. Numbers on screen are the verified figures only.",
+ "hook": "The smartest fund on Wall Street lost almost everything in one summer.",
+ "tiktok_beats": [
+  0,
+  4,
+  5,
+  6,
+  10,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "The smartest fund on Wall Street lost almost everything in one summer."
+  },
+  {
+   "text": "Greenwich, Connecticut, nineteen ninety-four. Two future Nobel prize winners help run it."
+  },
+  {
+   "text": "Imagine you're Clever Clive, a trader there. Your models never miss."
+  },
+  {
+   "text": "You make forty-three percent one year, forty-one the next."
+  },
+  {
+   "text": "In August nineteen ninety-eight, Russia stops paying its debts."
+  },
+  {
+   "text": "By the end of August, half your money is gone."
+  },
+  {
+   "text": "How do geniuses lose it all that fast?"
+  },
+  {
+   "text": "You see, carrying one glass of water across a room is easy."
+  },
+  {
+   "text": "Now carry thirty glasses on one tray."
+  },
+  {
+   "text": "One bump, and everything spills at once."
+  },
+  {
+   "text": "Your fund borrowed about thirty dollars for every dollar investors put in."
+  },
+  {
+   "text": "Fourteen banks put in three point six billion dollars and took it over.",
+   "twist": true
+  },
+  {
+   "text": "Borrowing never made them more right. It just gave them less time.",
+   "finale": true
+  },
+  {
+   "text": "Would you borrow to double your bets? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Long-Term Capital Management started trading in (February) 1994, founded by former Salomon vice chairman John Meriwether",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+   ]
+  },
+  {
+   "claim": "Based in Greenwich, Connecticut",
+   "sources": [
+    "https://www.pbs.org/wgbh/pages/frontline/warning/themes/ltcm.html",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+   ]
+  },
+  {
+   "claim": "Two Nobel laureates (Myron Scholes and Robert Merton, 1997 prize, i.e. future winners in 1994) were among its partners",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://www.pbs.org/wgbh/pages/frontline/warning/themes/ltcm.html",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+   ]
+  },
+  {
+   "claim": "Returns of 43% in 1995 and 41% in 1996 (over 40% in both years per the NY Fed)",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+    "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001"
+   ]
+  },
+  {
+   "claim": "Russia devalued and stopped debt payments in August 1998 (17 August)",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+   ]
+  },
+  {
+   "claim": "By the end of August 1998 about half the money was gone: 44% lost in August alone (Fed History); 52% loss on the year through 31 August (NY Fed testimony)",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001"
+   ]
+  },
+  {
+   "claim": "Almost everything lost by the rescue: capital about $3.5bn in spring 1998 reduced to a few hundred million by the rescue (CRS); $4.6bn lost in less than four months from $4.7bn equity (Wikipedia)",
+   "sources": [
+    "https://www.congress.gov/crs_external_products/RL/PDF/RL30232/RL30232.3.pdf",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+   ]
+  },
+  {
+   "claim": "About $30 of debt for every $1 of capital (end of 1997 / about 30:1)",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://www.congress.gov/crs_external_products/RL/PDF/RL30232/RL30232.3.pdf",
+    "https://www.pbs.org/wgbh/pages/frontline/warning/themes/ltcm.html"
+   ]
+  },
+  {
+   "claim": "14 banks and securities firms put in $3.6 billion (3.625bn) on 23 September 1998 and got 90% of the fund",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+    "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001",
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+    "https://www.pbs.org/wgbh/pages/frontline/warning/themes/ltcm.html"
+   ]
+  }
+ ],
+ "caption": "The smartest fund on Wall Street lost almost everything in one summer.\nLong-Term Capital Management started in 1994 in Greenwich, Connecticut, with two future Nobel prize winners among its partners. It made 43% in 1995 and 41% in 1996, with about $30 borrowed for every $1 of capital. After Russia stopped paying its debts in August 1998, about half the money was gone by the end of the month, and in September 14 banks put in $3.6 billion for 90% of the fund.\nBorrowing doesn't make you more right. It gives you less time to be right.\n#investing #stockmarket #leverage #hedgefund #longterminvesting #valueinvesting\nWould you borrow to double your bets? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Nobel Prize Winners Helped Run This Fund. It Lost Almost Everything in One Summer (LTCM)",
+ "sources": [
+  "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+  "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001",
+  "https://www.congress.gov/crs_external_products/RL/PDF/RL30232/RL30232.3.pdf",
+  "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+  "https://www.pbs.org/wgbh/pages/frontline/warning/themes/ltcm.html"
+ ]
+}

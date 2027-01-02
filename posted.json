@@ -6823,5 +6823,40 @@
   "shots": 26,
   "avg_shot_s": 1.91,
   "duration": 49.633333
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "2027-01-02-1744",
+  "title": "Less Time to Be Right",
+  "yt_title": "Nobel Prize Winners Helped Run This Fund. It Lost Almost Everything in One Summer (LTCM)",
+  "story": "Long-Term Capital Management: started 1994 (Fed History, NY Fed, Wikipedia) in Greenwich, CT (PBS, Wikipedia); two Nobel laureates among partners (Fed History, PBS, Wikipedia); 43% in 1995, 41% in 1996 (Fed History, Wikipedia; NY Fed >40%); about $30 debt per $1 of capital (Fed History, CRS, PBS 30-40:1); Russia stopped payments Aug 1998; 44% lost in August (Fed History) / 52% YTD through 31 Aug (NY Fed); capital a few hundred million by the rescue (CRS) / $4.6bn lost in <4 months (Wikipedia); 14 banks put in $3.6bn for 90% on 23 Sep 1998 (Fed History, NY Fed, Wikipedia, PBS). 'You' (Clever Clive), waiter tray, bankers, yacht and all sets are illustrations; no real person depicted; the Nobel laureates shown only as two empty chairs with medals.",
+  "theme": "leverage: borrowing shrinks the time you have to be right (LTCM)",
+  "theme_kind": "market",
+  "hook": "The smartest fund on Wall Street lost almost everything in one summer.",
+  "sources": [
+   "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+   "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001",
+   "https://www.congress.gov/crs_external_products/RL/PDF/RL30232/RL30232.3.pdf",
+   "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+   "https://www.pbs.org/wgbh/pages/frontline/warning/themes/ltcm.html"
+  ],
+  "buffer": {
+   "instagram": "6b3925bb6f411e80c727a642",
+   "tiktok": "6b3925bc4ded4d9c919e6c2e (30-s cut, 29.8 s)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2027-01-03T16:30:00+02:00",
+  "voice": "kokoro:am_fenrir (ElevenLabs plan out of characters: 20 of 10,000 left, resets ~2027-01-17)",
+  "cta": "Would you borrow to double your bets? Yes or no.",
+  "sets": [
+   "1990s Greenwich trading office: pale concrete, LONG-TERM CAPITAL sign, big wall screen (green climb, red cliff), two red chairs with gold medals (2 FUTURE NOBEL WINNERS), shrinking money bag; hook and end shot here",
+   "Greenwich harbour: village shore with oak trees, wooden dock, white yacht THE FUND; later in a storm listing, five bankers with money bags ($3.6 BILLION, 'Ours now.')",
+   "stormy Moscow street: brick/victorian facades, onion-domed church at the end (MOSCOW · AUGUST 1998), RUBLE BONDS door slamming (PAYMENTS STOPPED)",
+   "red-and-marble GRAND BALLROOM (analogy): Clive the waiter with one glass (EASY), then a tray of 30 glasses, a guest bumps him, glasses fly (SPLASH!); hourglass on the tray drains and the tray crashes on 'time.'",
+   "neon stage (metaphor, push-through): one gold block YOUR $1 carrying a wobbling tower of thirty red blocks ($30 BORROWED, 30 : 1)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 1.94,
+  "duration_s": 50.6
  }
 ]
