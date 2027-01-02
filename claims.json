@@ -18,5 +18,12 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2027-01-02T05:44:00+02:00",
+  "slug": "2027-01-02-0544",
+  "story": "Pets.com 2000: IPO at $11 (peak $14), 1999 cost of sales $13.4M vs sales $5.8M, sales ~5x in 2000 yet losses bigger; wound down Nov 2000, shares under 25 cents",
+  "theme": "unit economics / growth that loses money on every sale (negative gross margin)",
+  "theme_kind": "market"
  }
 ]
