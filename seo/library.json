@@ -2060,7 +2060,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=uMGIld5fnIU",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2027-01-02",
+     "note": "LATE: window (slot 2026-12-23 + 7d = 12-30, +-2 days) closed 2027-01-01; no SEO run recorded 28 Dec-1 Jan, so read on 2027-01-02; Buffer metricsUpdatedAt 2027-01-01T05:15:30Z, about 8.6 days after the slot",
+     "buffer_youtube": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE - not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE - analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2027-01-02: latest refresh 2027-01-01T05:23:48Z (GSC SUCCESS 2026-12-01..12-28, GA4 SUCCESS 2026-12-04..12-31, Organic Search only); no utm_campaign=seo_aeo, utm_content or organic_video rows, so nothing per video",
+     "ahrefs_gsc": "DATA_UNAVAILABLE - Ahrefs not on plan (Insufficient plan, 22-23 Dec 2026; not retried)",
+     "ai_citations": "DATA_UNAVAILABLE - not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=uMGIld5fnIU",
+     "lesson": "0 Buffer-reported views after ~8.6 days. No search or signup data per video."
+    },
     "d30": null,
     "d90": null
    },
@@ -2159,7 +2174,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=ZKASsjq0t2w",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2027-01-02",
+     "note": "checkpoint window (slot 2026-12-24 + 7d = 12-31, +-2 days; today is the last day); Buffer metricsUpdatedAt 2027-01-01T05:15:30Z, about 7.5 days after the slot",
+     "buffer_youtube": {
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE - not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE - analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2027-01-02: latest refresh 2027-01-01T05:23:48Z (GSC SUCCESS 2026-12-01..12-28, GA4 SUCCESS 2026-12-04..12-31, Organic Search only); no utm_campaign=seo_aeo, utm_content or organic_video rows, so nothing per video",
+     "ahrefs_gsc": "DATA_UNAVAILABLE - Ahrefs not on plan (Insufficient plan, 22-23 Dec 2026; not retried)",
+     "ai_citations": "DATA_UNAVAILABLE - not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=ZKASsjq0t2w",
+     "lesson": "2 Buffer-reported views after ~7.5 days. No search or signup data per video."
+    },
     "d30": null,
     "d90": null
    },
@@ -2303,7 +2333,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=DalfAS46iHU",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2027-01-02",
+     "note": "checkpoint window (slot 2026-12-26 + 7d = 01-02, +-2 days); Buffer metricsUpdatedAt 2027-01-01T05:15:30Z, about 5.9 days after the slot",
+     "buffer_youtube": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE - not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE - analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2027-01-02: latest refresh 2027-01-01T05:23:48Z (GSC SUCCESS 2026-12-01..12-28, GA4 SUCCESS 2026-12-04..12-31, Organic Search only); no utm_campaign=seo_aeo, utm_content or organic_video rows, so nothing per video",
+     "ahrefs_gsc": "DATA_UNAVAILABLE - Ahrefs not on plan (Insufficient plan, 22-23 Dec 2026; not retried)",
+     "ai_citations": "DATA_UNAVAILABLE - not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=DalfAS46iHU",
+     "lesson": "1 Buffer-reported view after ~5.9 days. No search or signup data per video."
+    },
     "d30": null,
     "d90": null
    },
@@ -2440,14 +2485,16 @@
    "buffer_post_id": "6b3083ea08ffecf39ebfffb8",
    "slot": "2026-12-27T09:30:00+02:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-27/2026-12-27-free-cash-flow-yield.mp4",
-   "status": "scheduled",
+   "status": "ready",
    "youtube_url": null,
    "metrics": {
     "d7": null,
     "d30": null,
     "d90": null
    },
-   "notes": "Slot from seo/yt_slot.py (one upload per rolling 24 h after the 26 Dec 08:30 upload). Buffer get_post read back: status scheduled, dueAt 2026-12-27T07:30:00Z, video asset attached. Performance checkpoints: none due on 27 Dec (next: 12-23 d7 window opens 28 Dec). Human ear-check of voice and music still worth doing."
+   "notes": "Slot from seo/yt_slot.py (one upload per rolling 24 h after the 26 Dec 08:30 upload). Buffer get_post read back: status scheduled, dueAt 2026-12-27T07:30:00Z, video asset attached. Performance checkpoints: none due on 27 Dec (next: 12-23 d7 window opens 28 Dec). Human ear-check of voice and music still worth doing.",
+   "blocked_reason": "Buffer post 6b3083ea08ffecf39ebfffb8 never published: status error since 2026-12-27 09:30 ('Buffer has temporarily reached its limit for publishing to YouTube'). 2027-01-02 run: edit_post to the yt_slot.py slot 2027-01-02T08:30:00+02:00 refused twice (HTTP 400): 'Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.' Not switched to notification scheduling (owner chose automatic publishing). Post left unchanged (error, dueAt 2026-12-27T07:30Z).",
+   "recheck_2027_01_02": "Raw MP4 curl -sI: HTTP 200, 14,941,968 bytes (matches). Destination https://valuedge.app/connect: WebFetch (after WebSearch returned https://valuedge.app/, which links /connect) title 'ValuEdge MCP Server | Connect ChatGPT, Claude & AI Assistants' (stored copy 2026-10-09, metadata only); https://valuedge.app/blog/stock-market-mcp links /connect as the setup page (MCP server for fundamentals, intrinsic-value estimates, comparisons, screens). Pricing WebFetch (stored copy 2026-12-26 16:52 UTC): Free $0, shared stock research 3 uses per 7 days, matching the CTA. Transcript data is all dated (24 Dec 2026 close, reported quarters), still accurate as dated."
   }
  ]
 }
