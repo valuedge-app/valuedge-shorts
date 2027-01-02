@@ -18,12 +18,5 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
- },
- {
-  "started": "2027-01-02T01:44:00+02:00",
-  "slug": "2027-01-02-0144",
-  "story": "Wirecard 2020: DAX payments company's EUR 1.9 billion in Philippine trust accounts did not exist; a year earlier the regulator had banned short selling of the stock",
-  "theme": "fraud / cash that was only on paper (auditor took documents, not bank confirmations)",
-  "theme_kind": "market"
  }
 ]

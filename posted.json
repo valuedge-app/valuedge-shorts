@@ -6704,5 +6704,47 @@
   ],
   "avg_shot_s": 1.97,
   "general_interest": false
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "2027-01-02-0144",
+  "title": "Nobody Checked the Coat",
+  "yt_title": "Germany Banned Betting Against This Stock. Its 1.9 Billion Euros Didn't Exist (Wirecard)",
+  "story": "Wirecard: joined the DAX on 24 Sep 2018 replacing Commerzbank (Deutsche Boerse), worth about $28bn (Al Jazeera, Reuters, RTE). After FT reports, BaFin banned new net short positions on 18 Feb 2019 for two months, its first such ban for one company (BaFin, SFT, Economist), and in April 2019 filed a criminal complaint against the two FT reporters (PYMNTS, CPJ). 18 June 2020: EY refused to sign over EUR 1.9bn supposedly held in two Philippine banks (BDO, BPI); both said Wirecard was never a client and the papers were forged (Inquirer, PYMNTS). 25 June 2020: insolvency, first DAX member to go bust; shares -97/98% in a week (Al Jazeera, Reuters). 'You', Fibbing Fritz and his coat, the watchdog as a gate guard, the company as a purple 'star', the old bank as a grey gentleman, tellers, auditor, bettors and all sets are illustrations; no real person depicted (newsroom kept empty).",
+  "theme": "fraud / cash that was only on paper; regulator banned the short sellers instead (Wirecard)",
+  "theme_kind": "market",
+  "hook": "Germany once banned betting against a stock. Its billions didn't exist.",
+  "sources": [
+   "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Wirecard-AG-to-be-included-in-DAX-new-composition-for-TecDAX-MDAX-and-SDAX-1406616",
+   "https://bafin.de/SharedDocs/Veroeffentlichungen/EN/Meldung/2019/meldung_190218_Allg_Vfg_Wirecard_Verbot_Leerverkaufspositionen_en.html",
+   "https://www.pymnts.com/cybersecurity/2020/philippines-central-bank-says-wirecard-deposits-never-made/",
+   "https://business.inquirer.net/300345/bpi-bdo-decry-fabricated-docs-on-wirecard-claims",
+   "https://www.aljazeera.com/economy/2020/6/25/in-swift-spectacular-implosion-wirecard-officially-goes-bust",
+   "https://www.malaymail.com/news/money/2020/06/25/wirecard-files-for-insolvency-becoming-first-dax-member-to-fail/1878810",
+   "https://www.rte.ie/news/business/2020/0625/1149645-wirecard-factbox",
+   "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=222839",
+   "https://econ.st/2SPbbzK",
+   "https://www.pymnts.com/legal/2020/germany-ends-probe-into-wirecard-accusations-journalists/",
+   "https://cpj.org/2020/10/qa-financial-times-reporters-dan-mccrum-and-stefania-palma-on-wirecard-and-pressures-on-business-journalists/"
+  ],
+  "buffer": {
+   "instagram": "6b3845f35871fb99d5b5f0de",
+   "tiktok": "6b3845f47dc5efb2738647cc (30-s cut, 34.4 s)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2027-01-02T16:30:00+02:00",
+  "voice": "kokoro:am_fenrir (ElevenLabs plan out of characters: 20 of 10,000 left)",
+  "cta": "Would you have sold on those reports? Yes or no.",
+  "sets": [
+   "Frankfurt exchange gate: columned BÖRSE facade, red-white WATCHDOG guard booth, striped barrier arm that slams on two bettors (frame-0 hook)",
+   "gala hall of Germany's top index: purple wallpaper, row of golden chairs (OLD BANK seat taken by the purple WIRECARD star), chart screen, giant pink '$28 BILLION' cake with your slice",
+   "rainy London newsroom at night: empty desk, laptop, NUMBERS LOOK WRONG? paper, COMPLAINT folder slapped down by the guard",
+   "bank lobby in the Philippines: BANK 1 / BANK 2 counters, ceiling fan, palms, round vault door opening on nothing, DEPOSIT OK certificate, NOT SIGNED stamp, tellers 'Never our customer!'",
+   "Fibbing Fritz's orange hallway (analogy): coat rack with two coats, 'In my other coat!'; payoff: the cobwebbed coat drops off the hook on 'coat.' (THUD!); end shot here",
+   "metaphor: inside the coat pocket, a dark tweed cavern with giant stitches and one paper slip '€1.9 BILLION (ON PAPER)' in a flashlight beam (push-through)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.16,
+  "duration_s": 56.2
  }
 ]

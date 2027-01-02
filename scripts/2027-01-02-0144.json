@@ -1,0 +1,148 @@
+{
+ "slug": "2027-01-02-0144",
+ "title": "Nobody Checked the Coat",
+ "film": true,
+ "seed": 29,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "Hopeful Hans (the viewer's stand-in shareholder), 'you', the friend with the coat, the watchdog drawn as a guard dog, the reporters as faceless silhouettes at typewriters and every set are invented cartoon illustrations. No executive, regulator official, auditor or journalist is depicted; no living person depicted; no logos (Wirecard and the banks appear only as plain text or not at all).",
+ "hook": "Germany once banned betting against a stock. Its billions didn't exist.",
+ "tiktok_beats": [
+  0,
+  4,
+  5,
+  6,
+  7,
+  11,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "Germany once banned betting against a stock. Its billions didn't exist."
+  },
+  {
+   "text": "Wirecard, a Munich payments star, kicked an old bank out of Germany's top index."
+  },
+  {
+   "text": "You own a slice of a twenty-eight billion dollar company."
+  },
+  {
+   "text": "Then London reporters say the numbers look wrong. Your stock slides."
+  },
+  {
+   "text": "So the watchdog bans new bets against it, a first for one company."
+  },
+  {
+   "text": "Then it reports the reporters to prosecutors."
+  },
+  {
+   "text": "So who's right?"
+  },
+  {
+   "text": "The answer: one point nine billion euros, supposedly in two Philippine banks."
+  },
+  {
+   "text": "You see, cash on paper is like a friend whose wallet's in his other coat."
+  },
+  {
+   "text": "Somebody has to check the coat."
+  },
+  {
+   "text": "The auditors refuse to sign. The banks check their books."
+  },
+  {
+   "text": "Both say this company was never their customer."
+  },
+  {
+   "text": "In a week your shares lose almost everything, the first bust ever in Germany's top index.",
+   "twist": true
+  },
+  {
+   "text": "The watchdog stopped the bets. For years, nobody checked the coat.",
+   "finale": true
+  },
+  {
+   "text": "Would you have sold on those reports? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deutsche Boerse announced on 5 Sep 2018 that Wirecard would join the DAX (Germany's top index of 30 companies) from 24 Sep 2018, replacing Commerzbank",
+   "sources": [
+    "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Wirecard-AG-to-be-included-in-DAX-new-composition-for-TecDAX-MDAX-and-SDAX-1406616",
+    "https://www.rte.ie/news/business/2020/0625/1149645-wirecard-factbox"
+   ]
+  },
+  {
+   "claim": "Wirecard, a Munich payments company founded 1999, was worth about $28 billion at its peak / when it joined the DAX",
+   "sources": [
+    "https://www.aljazeera.com/economy/2020/6/25/in-swift-spectacular-implosion-wirecard-officially-goes-bust",
+    "https://www.malaymail.com/news/money/2020/06/25/wirecard-files-for-insolvency-becoming-first-dax-member-to-fail/1878810",
+    "https://www.rte.ie/news/business/2020/0625/1149645-wirecard-factbox"
+   ]
+  },
+  {
+   "claim": "Early 2019 Financial Times (London) reports of irregularities; the share price fell sharply (over 40% in under three weeks)",
+   "sources": [
+    "https://www.rte.ie/news/business/2020/0625/1149645-wirecard-factbox",
+    "https://econ.st/2SPbbzK"
+   ]
+  },
+  {
+   "claim": "On 18 Feb 2019 BaFin banned new or increased net short positions in Wirecard for two months (to 18 Apr 2019); the first time BaFin used the measure for a single company",
+   "sources": [
+    "https://bafin.de/SharedDocs/Veroeffentlichungen/EN/Meldung/2019/meldung_190218_Allg_Vfg_Wirecard_Verbot_Leerverkaufspositionen_en.html",
+    "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=222839",
+    "https://econ.st/2SPbbzK",
+    "https://www.bloomberg.com/news/articles/2019-02-18/bafin-bans-new-wirecard-net-short-positions-and-increases"
+   ]
+  },
+  {
+   "claim": "In April 2019 BaFin filed a criminal complaint against the two FT journalists alleging market manipulation; prosecutors later dropped it",
+   "sources": [
+    "https://www.pymnts.com/legal/2020/germany-ends-probe-into-wirecard-accusations-journalists/",
+    "https://cpj.org/2020/10/qa-financial-times-reporters-dan-mccrum-and-stefania-palma-on-wirecard-and-pressures-on-business-journalists/"
+   ]
+  },
+  {
+   "claim": "On 18 June 2020 auditor EY refused to sign the 2019 accounts over 1.9 billion euros said to be held in two Philippine banks (BDO and BPI)",
+   "sources": [
+    "https://business.inquirer.net/300345/bpi-bdo-decry-fabricated-docs-on-wirecard-claims",
+    "https://www.pymnts.com/cybersecurity/2020/philippines-central-bank-says-wirecard-deposits-never-made/",
+    "https://www.rte.ie/news/business/2020/0625/1149645-wirecard-factbox"
+   ]
+  },
+  {
+   "claim": "Both banks said Wirecard was never a client and the documents were fake/forged; the Philippine central bank said the money never entered the country",
+   "sources": [
+    "https://business.inquirer.net/300345/bpi-bdo-decry-fabricated-docs-on-wirecard-claims",
+    "https://www.pymnts.com/cybersecurity/2020/philippines-central-bank-says-wirecard-deposits-never-made/"
+   ]
+  },
+  {
+   "claim": "Wirecard filed for insolvency on 25 June 2020, the first DAX member to go bust; shares had lost 97-98% since EY refused to sign (about a week)",
+   "sources": [
+    "https://www.aljazeera.com/economy/2020/6/25/in-swift-spectacular-implosion-wirecard-officially-goes-bust",
+    "https://www.malaymail.com/news/money/2020/06/25/wirecard-files-for-insolvency-becoming-first-dax-member-to-fail/1878810"
+   ]
+  }
+ ],
+ "caption": "Germany once banned betting against a stock. Its billions didn't exist.\nWirecard joined Germany's top index in 2018, worth about $28 billion. When London reporters questioned its numbers, the regulator banned new short bets in February 2019 and filed a criminal complaint against the reporters. In June 2020 the auditors refused to sign: 1.9 billion euros were supposedly held in two Philippine banks, and both banks said Wirecard was never a client. A week later it was the first DAX member to go bust.\nCash on paper is only as real as the last person who checked it.\n#investing #stockmarket #longterminvesting #fraud #wirecard #duediligence\nWould you have sold on those reports? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Germany Banned Betting Against This Stock. Its 1.9 Billion Euros Didn't Exist (Wirecard)",
+ "sources": [
+  "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Wirecard-AG-to-be-included-in-DAX-new-composition-for-TecDAX-MDAX-and-SDAX-1406616",
+  "https://bafin.de/SharedDocs/Veroeffentlichungen/EN/Meldung/2019/meldung_190218_Allg_Vfg_Wirecard_Verbot_Leerverkaufspositionen_en.html",
+  "https://www.pymnts.com/cybersecurity/2020/philippines-central-bank-says-wirecard-deposits-never-made/",
+  "https://business.inquirer.net/300345/bpi-bdo-decry-fabricated-docs-on-wirecard-claims",
+  "https://www.aljazeera.com/economy/2020/6/25/in-swift-spectacular-implosion-wirecard-officially-goes-bust",
+  "https://www.malaymail.com/news/money/2020/06/25/wirecard-files-for-insolvency-becoming-first-dax-member-to-fail/1878810",
+  "https://www.rte.ie/news/business/2020/0625/1149645-wirecard-factbox",
+  "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=222839",
+  "https://econ.st/2SPbbzK",
+  "https://www.pymnts.com/legal/2020/germany-ends-probe-into-wirecard-accusations-journalists/",
+  "https://cpj.org/2020/10/qa-financial-times-reporters-dan-mccrum-and-stefania-palma-on-wirecard-and-pressures-on-business-journalists/"
+ ]
+}
