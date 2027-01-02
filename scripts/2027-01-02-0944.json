@@ -1,0 +1,153 @@
+{
+ "slug": "2027-01-02-0944",
+ "title": "They Knew the Value",
+ "film": true,
+ "seed": 44,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "'You' (Rookie Ray), the other traders, the campus, the lab, the concert street, the coin tower and the relay track are invented cartoon illustrations. The economists are named only in the caption and are not depicted; no experimenter is shown. Screens show value and price as shapes, not exact figures.",
+ "hook": "Everyone in this market knew what a share was worth.",
+ "tiktok_beats": [
+  0,
+  1,
+  3,
+  5,
+  6,
+  8,
+  9,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "Everyone in this market knew what a share was worth."
+  },
+  {
+   "text": "They still overpaid."
+  },
+  {
+   "text": "In the eighties, economists built a tiny stock market in a lab, with real money."
+  },
+  {
+   "text": "Imagine you hold shares that pay a small dividend for fifteen rounds, then nothing."
+  },
+  {
+   "text": "Each share is worth less every round. Everybody knows it."
+  },
+  {
+   "text": "And yet the price climbs far above what the dividends could pay."
+  },
+  {
+   "text": "How can people who know the value pay more?"
+  },
+  {
+   "text": "You see, it's like a concert ticket you buy because someone outside will pay more."
+  },
+  {
+   "text": "You're not buying the dividends. You're buying the next buyer."
+  },
+  {
+   "text": "Near the end, the next buyer vanishes, and the price crashes back to value."
+  },
+  {
+   "text": "So they brought the same traders back. Second time, a smaller bubble."
+  },
+  {
+   "text": "Third time, the bubble was gone.",
+   "twist": true
+  },
+  {
+   "text": "Knowing the value didn't stop the bubble. Living through the crash did.",
+   "finale": true
+  },
+  {
+   "text": "Would you have bought that bubble? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Smith, Suchanek and Williams published 'Bubbles, Crashes, and Endogenous Expectations in Experimental Spot Asset Markets' in Econometrica 56(5), September 1988: laboratory asset markets run by economists (experiments in the 1980s)",
+   "sources": [
+    "https://econometricsociety.org/publications/econometrica/1988/09/01/bubbles-crashes-and-endogenous-expectations-experimental-spot",
+    "https://ideas.repec.org/a/ecm/emetrp/v56y1988i5p1119-51.html",
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf"
+   ]
+  },
+  {
+   "claim": "Traders were paid in real money (US currency) at the end; double-auction trading on a computerized market",
+   "sources": [
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+    "https://www.econlib.org/library/Columns/CourseyVSmith.html"
+   ]
+  },
+  {
+   "claim": "The asset paid a dividend each period for a finite, known number of periods, typically fifteen; after the last period it is worth nothing",
+   "sources": [
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+    "https://www.upf.edu/documents/158678433/226673337/AssetPricingExperiments19.pdf/c0150639-7a5d-236d-2102-cb81e608ae07",
+    "https://www.atlantafed.org/-/media/documents/research/publications/wp/2006/wp0606.pdf"
+   ]
+  },
+  {
+   "claim": "Fundamental value = expected value of remaining dividends, so it declines every period; the dividend process was common knowledge",
+   "sources": [
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+    "https://core.ac.uk/download/215744558.pdf",
+    "https://pure.uva.nl/ws/files/22060753/Bubble.pdf",
+    "https://www.atlantafed.org/-/media/documents/research/publications/wp/2006/wp0606.pdf"
+   ]
+  },
+  {
+   "claim": "With inexperienced traders prices rose well above fundamental value (a bubble)",
+   "sources": [
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+    "https://pure.uva.nl/ws/files/22060753/Bubble.pdf",
+    "https://core.ac.uk/download/215744558.pdf",
+    "https://ifn.se/media/cyhjwm21/wp588.pdf"
+   ]
+  },
+  {
+   "claim": "Near the end of the horizon prices crashed back toward/to fundamental value",
+   "sources": [
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+    "https://pure.uva.nl/ws/files/22060753/Bubble.pdf",
+    "https://fraser.stlouisfed.org/files/docs/historical/frbatl/wp/frbatl_wp_2002-24.pdf"
+   ]
+  },
+  {
+   "claim": "Buying above value can be rational if a trader expects others to bid higher; SSW attribute bubbles to uncertainty about the behaviour of others (greater-fool logic, the analogy in beat 7-8)",
+   "sources": [
+    "https://ifn.se/media/cyhjwm21/wp588.pdf",
+    "https://www.atlantafed.org/-/media/documents/research/publications/wp/2006/wp0606.pdf"
+   ]
+  },
+  {
+   "claim": "When the same traders returned, bubbles got smaller (once-experienced amplitude 0.75 vs 1.21) and by the third session prices fluctuated around fundamental value",
+   "sources": [
+    "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+    "https://core.ac.uk/download/215744558.pdf",
+    "https://www.upf.edu/documents/158678433/226673337/AssetPricingExperiments19.pdf/c0150639-7a5d-236d-2102-cb81e608ae07",
+    "https://ifn.se/media/cyhjwm21/wp588.pdf"
+   ]
+  },
+  {
+   "claim": "Concert ticket is an illustrative everyday analogy",
+   "sources": []
+  }
+ ],
+ "caption": "Everyone in this market knew what a share was worth. They still overpaid.\nIn 1988 economists Vernon Smith, Gerry Suchanek and Arlington Williams reported lab stock markets traded for real cash: each share paid a dividend for 15 rounds, then nothing, so its value could only fall. Prices still rose far above that value, then crashed near the end. When the same traders came back, the bubble shrank, and by the third time prices stayed near value.\n#stockmarket #bubbles #behavioralfinance #investing #longterminvesting #valueinvesting\nWould you have bought that bubble? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Everyone Knew What the Share Was Worth. They Still Built a Bubble (Lab Markets, 1988)",
+ "sources": [
+  "https://econometricsociety.org/publications/econometrica/1988/09/01/bubbles-crashes-and-endogenous-expectations-experimental-spot",
+  "https://ideas.repec.org/a/ecm/emetrp/v56y1988i5p1119-51.html",
+  "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+  "https://www.upf.edu/documents/158678433/226673337/AssetPricingExperiments19.pdf/c0150639-7a5d-236d-2102-cb81e608ae07",
+  "https://www.atlantafed.org/-/media/documents/research/publications/wp/2006/wp0606.pdf",
+  "https://core.ac.uk/download/215744558.pdf",
+  "https://pure.uva.nl/ws/files/22060753/Bubble.pdf",
+  "https://ifn.se/media/cyhjwm21/wp588.pdf",
+  "https://fraser.stlouisfed.org/files/docs/historical/frbatl/wp/frbatl_wp_2002-24.pdf"
+ ]
+}

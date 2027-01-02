@@ -6783,5 +6783,45 @@
   "shots": 24,
   "avg_shot_s": 2.17,
   "duration": 52.1
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "2027-01-02-0944",
+  "title": "They Knew the Value",
+  "yt_title": "Everyone Knew What the Share Was Worth. They Still Built a Bubble (Lab Markets, 1988)",
+  "story": "Lab bubbles: Smith, Suchanek & Williams, 'Bubbles, Crashes, and Endogenous Expectations in Experimental Spot Asset Markets' (Econometrica 56(5), Sep 1988; econometricsociety, RePEc). Traders paid in real money traded an asset paying a dividend each of (typically) 15 periods; value = remaining expected dividends, falling every period, common knowledge (Porter & Smith summary, UPF slides, Atlanta Fed WP, core.ac.uk, UvA). Prices rose well above value then crashed to it near the end (Porter & Smith, UvA, FRB Atlanta 2002-24, IFN). With the same traders again bubbles shrank (amplitude 1.21 -> 0.75) and by the third session prices fluctuated around value (Porter & Smith; IFN; core.ac.uk; UPF). Rookie Ray ('you'), all traders, fans and every set are illustrations; the economists are named only in the caption and not depicted; the concert ticket is an illustrative analogy.",
+  "theme": "bubbles even when the value is known / greater-fool buying; experience tames it (experimental asset markets)",
+  "theme_kind": "market",
+  "hook": "Everyone in this market knew what a share was worth.",
+  "sources": [
+   "https://econometricsociety.org/publications/econometrica/1988/09/01/bubbles-crashes-and-endogenous-expectations-experimental-spot",
+   "https://ideas.repec.org/a/ecm/emetrp/v56y1988i5p1119-51.html",
+   "https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/porter-smith03.pdf",
+   "https://www.upf.edu/documents/158678433/226673337/AssetPricingExperiments19.pdf/c0150639-7a5d-236d-2102-cb81e608ae07",
+   "https://www.atlantafed.org/-/media/documents/research/publications/wp/2006/wp0606.pdf",
+   "https://core.ac.uk/download/215744558.pdf",
+   "https://pure.uva.nl/ws/files/22060753/Bubble.pdf",
+   "https://ifn.se/media/cyhjwm21/wp588.pdf",
+   "https://fraser.stlouisfed.org/files/docs/historical/frbatl/wp/frbatl_wp_2002-24.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b38b4fc7dc5efb273b1b9ab",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2027-01-03T08:30:00+02:00",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2027-01-02/2027-01-02-0944.mp4",
+  "voice": "kokoro:am_fenrir (ElevenLabs plan out of characters: 20 of 10,000 left, resets ~2027-01-17)",
+  "cta": "Would you have bought that bubble? Yes or no.",
+  "sets": [
+   "sunny desert campus: adobe ECONOMICS LAB with a wooden door, palms, cacti, boxy tan 1980s car, SESSION 2 board (frame 'THE 1980s')",
+   "beige 1980s computer lab: six desks with green-screen terminals, blue carpet, big wall chart VALUE (gold falling steps) vs PRICE (pink line) with ROUND n/15, LAB MARKET sign, stack of real cash; red 'danger' light for the crash; pink bubble over the traders popped on 'did.' (hook, end shot here)",
+   "purple coin-tower stage (metaphor for value): 15 gold coins on a white pedestal, VALUE = DIVIDENDS LEFT, one coin vanishing per round, tower puffs away on 'nothing.'",
+   "rainy-night brick concert street: SOLD OUT bulb marquee, red TICKETS booth, rope line of fans waving cash ('I'll pay double!') (analogy)",
+   "metaphor: red-and-white relay track in the dark, runners hand a glowing SHARE box toward NEXT BUYER?, the last lane empty (push-through from the ticket)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 1.91,
+  "duration": 49.633333
  }
 ]
