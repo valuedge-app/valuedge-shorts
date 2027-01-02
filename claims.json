@@ -18,5 +18,12 @@
   "story": "WorldCom 2002: $3.8 billion of everyday line costs booked as capital spending; record US bankruptcy",
   "theme": "earnings quality / costs disguised as investments (capitalised expenses)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2027-01-02T09:44:00+02:00",
+  "slug": "2027-01-02-0944",
+  "story": "Lab bubbles: Smith, Suchanek & Williams (Econometrica 1988) 15-round markets with a known, shrinking dividend value still bubbled and crashed; bubbles faded when the same traders returned a second and third time",
+  "theme": "bubbles even when the value is known / greater-fool buying; experience tames it (experimental asset markets)",
+  "theme_kind": "market"
  }
 ]
