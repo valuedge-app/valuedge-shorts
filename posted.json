@@ -6746,5 +6746,42 @@
   "shots": 26,
   "avg_shot_s": 2.16,
   "duration_s": 56.2
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "2027-01-02-0544",
+  "title": "The Busier It Got",
+  "yt_title": "The More This Company Sold, the More It Lost (Pets.com, 2000)",
+  "story": "Pets.com: IPO commenced 11 Feb 2000, 7.5M shares at $11 (SEC 10-K/A, CNN, Wikipedia); high $14 in Q1 2000 (10-K, CNN, whatjobs); Super Bowl ad Jan 2000 (CNN, Wikipedia). 1999 net sales $5.787M vs cost of sales $13.412M; 2000 (to 4 Nov) sales $28.648M vs cost $36.741M, i.e. sales almost 5x while gross loss and net loss ($61.8M -> $94.5M) grew (SEC 10-K/A, whatjobs). Wind-down announced 7 Nov 2000, shares 19 cents (CNN, Wikipedia) / closed 22 cents (CBS): under a quarter. 'You' (Penny), Barkley, Lulu's lemonade stand (illustrative analogy) and all sets are illustrations; the company's sock puppet is not shown; no real person depicted.",
+  "theme": "unit economics / growth that loses money on every sale (negative gross margin)",
+  "theme_kind": "market",
+  "hook": "The more this company sold, the more money it lost.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+   "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt",
+   "https://money.cnn.com/2000/02/11/companies/pets/index.htm",
+   "https://money.cnn.com/2000/11/07/technology/pets/index.htm",
+   "https://www.cbsnews.com/news/petscom-put-to-sleep",
+   "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/",
+   "https://en.wikipedia.org/wiki/Pets.com"
+  ],
+  "buffer": {
+   "instagram": "6b3879b9392b2fb2d312329f",
+   "tiktok": "6b3879ba85d68a419c943262 (30-s cut, 31.0 s)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2027-01-03T00:30:00+02:00",
+  "voice": "kokoro:am_fenrir (ElevenLabs plan out of characters: 20 of 10,000 left, resets ~2027-01-17)",
+  "cta": "Would you buy growth that loses money? Yes or no.",
+  "sets": [
+   "sunny 2000 dot-com street: glass towers, teal ONLINE PET SHOP storefront with a CLOSED shutter, PET SHOP stock billboard, orange PET DELIVERY van throwing parcels (hook)",
+   "night football stadium: green striped field, crowd stands, giant screen flashing PET SHOP AD with confetti",
+   "pet-food warehouse: conveyor of parcels, 40 LB DOG FOOD bags, SALES/LOSSES wall chart, sales bars x5, PAID $13M vs SOLD UNDER $6M scale",
+   "suburban lemonade stand (analogy): yellow house, picket fence, LEMONADE $1 sign, LEMONS $2 A CUP sign, coin jar, queue of kids",
+   "metaphor: a little PET SHOP on the edge of a dirt pit that widens as customers dig with shovels; it drops in on 'deeper.'"
+  ],
+  "shots": 24,
+  "avg_shot_s": 2.17,
+  "duration": 52.1
  }
 ]

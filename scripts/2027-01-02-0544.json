@@ -1,0 +1,141 @@
+{
+ "slug": "2027-01-02-0544",
+ "title": "The Busier It Got",
+ "film": true,
+ "seed": 31,
+ "narrator": "am_fenrir",
+ "theme_kind": "market",
+ "illustrative": "'You' (the viewer's stand-in shareholder, drawn as Penny), Barkley the warehouse boss, the lemonade girl Lulu, the dogs and every set are invented cartoon illustrations. No executive or real person is depicted; no logos or mascots (the company's sock puppet is not shown; Pets.com appears only as plain text in the caption).",
+ "hook": "The more this company sold, the more money it lost.",
+ "tiktok_beats": [
+  0,
+  1,
+  2,
+  5,
+  6,
+  7,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "The more this company sold, the more money it lost."
+  },
+  {
+   "text": "February two thousand. An online pet shop goes public at eleven dollars a share."
+  },
+  {
+   "text": "Imagine you bought in. Super Bowl ads, and the price hits fourteen."
+  },
+  {
+   "text": "Sales grow almost five times over."
+  },
+  {
+   "text": "The warehouse ships boxes faster than a beagle chases a sausage."
+  },
+  {
+   "text": "But the losses get bigger, not smaller."
+  },
+  {
+   "text": "How can a shop lose more the busier it gets?"
+  },
+  {
+   "text": "You see, picture a lemonade stand. Lemons cost two dollars a cup. She charges one."
+  },
+  {
+   "text": "Ten customers, she's down ten dollars. A hundred, she's down a hundred."
+  },
+  {
+   "text": "In its first year, this shop paid thirteen million dollars for goods it sold for under six."
+  },
+  {
+   "text": "Nine months after listing, it shut down. Your eleven-dollar share? Under a quarter."
+  },
+  {
+   "text": "More customers couldn't save it.",
+   "twist": true
+  },
+  {
+   "text": "Each one just dug the hole deeper.",
+   "finale": true
+  },
+  {
+   "text": "Would you buy growth that loses money? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The online pet retailer (Pets.com, Nasdaq IPET) went public in February 2000 (offering commenced 11 Feb 2000) at $11 a share, 7.5 million shares, $82.5 million",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+    "https://money.cnn.com/2000/02/11/companies/pets/index.htm",
+    "https://en.wikipedia.org/wiki/Pets.com"
+   ]
+  },
+  {
+   "claim": "It advertised during the January 2000 Super Bowl",
+   "sources": [
+    "https://money.cnn.com/2000/02/11/companies/pets/index.htm",
+    "https://en.wikipedia.org/wiki/Pets.com",
+    "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/"
+   ]
+  },
+  {
+   "claim": "The share price high was $14 (Q1 2000, high for the year)",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt",
+    "https://money.cnn.com/2000/11/07/technology/pets/index.htm",
+    "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/"
+   ]
+  },
+  {
+   "claim": "Net sales $5.787M (17 Feb-31 Dec 1999) and $28.648M (1 Jan-4 Nov 2000): almost five times",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+    "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/"
+   ]
+  },
+  {
+   "claim": "Losses got bigger: gross margin -$7.6M (1999) and -$8.1M (2000); net loss $61.8M (1999) and $94.5M (2000 to 4 Nov)",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+    "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/"
+   ]
+  },
+  {
+   "claim": "First year (1999): cost of sales $13.412M for net sales $5.787M (thirteen million paid for goods sold for under six)",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+    "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/",
+    "https://en.wikipedia.org/wiki/Pets.com"
+   ]
+  },
+  {
+   "claim": "Wind-down announced 7 Nov 2000 (about nine months after the February listing); shares fell to 19 cents (CNN, Wikipedia) / closed at 22 cents (CBS), i.e. under a quarter",
+   "sources": [
+    "https://money.cnn.com/2000/11/07/technology/pets/index.htm",
+    "https://www.cbsnews.com/news/petscom-put-to-sleep",
+    "https://en.wikipedia.org/wiki/Pets.com"
+   ]
+  },
+  {
+   "claim": "Lemonade stand numbers are an illustrative analogy (cost about twice the price, like 1999's $13.4M cost for $5.8M of sales)",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm"
+   ]
+  }
+ ],
+ "caption": "The more this company sold, the more money it lost.\nPets.com listed in February 2000 at $11 a share and touched $14. In its first year it paid $13.4 million for goods it sold for $5.8 million. Sales grew almost fivefold in 2000, but the losses got bigger. Nine months after the listing it shut down, with the shares under 25 cents.\nGrowth only helps when each sale makes money.\n#investing #stockmarket #longterminvesting #dotcom #unitEconomics #valueinvesting\nWould you buy growth that loses money? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The More This Company Sold, the More It Lost (Pets.com, 2000)",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/1100683/000089161802003177/f82778ae10vkza.htm",
+  "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt",
+  "https://money.cnn.com/2000/02/11/companies/pets/index.htm",
+  "https://money.cnn.com/2000/11/07/technology/pets/index.htm",
+  "https://www.cbsnews.com/news/petscom-put-to-sleep",
+  "https://www.whatjobs.com/news/the-business-mistake-that-cost-pets-com/",
+  "https://en.wikipedia.org/wiki/Pets.com"
+ ]
+}
